@@ -1,0 +1,9907 @@
+
+
+
+
+
+
+
+/Sac atendimento sem interação 1	Percebi que você não está mais online no momento. Encerrarei nosso atendimento por 					agora, mas caso precise de algo, é só nos chamar por aqui. Estaremos à 							disposição!💙
+ 
+/Sac atendimento sem interação 2	Ops! Vi que você não está mais por aqui. Vou encerrar nosso atendimento por enquanto, mas caso precise, é só chamar por aqui! 😊
+ 
+/sac bem vindo				Olá,👋 Seja bem-vindo (a) ao SAC Panvel, sou o(a) [nome do agente]! Como posso te 					ajudar hoje? 😊
+ 
+/sac confirma endereço			Poderia confirmar o endereço de entrega para este pedido, por gentileza? Rua/Av.: 					Número: Complemento (se houver): Bairro: Cidade/UF: CEP:
+ 
+/sac confirma nome e data		Por favor, confirme para mim seu nome completo e sua data de nascimento?
+ 
+/sac confirmar dados			[Nome do Cliente], para garantir a segurança das suas informações, preciso confirmar 					alguns dados, tudo bem?
+ 
+/saccpf					Para prosseguir com sua solicitação/consulta, você poderia me informar o seu CPF, 					por favor?
+ 
+/sac Finalização com avaliação		Foi um prazer te atender [nome_cliente] ! 😊 Em breve, você poderá receber uma 						mensagem para avaliar meu atendimento com uma nota de 1 a 5. Sua opinião é muito 					importante pra gente! A Panvel agradece.💙😊
+ 
+ 
+/sac Finalização com avaliação 2	Obrigado pelo contato! Em breve, você poderá avaliar meu atendimento com uma nota de 					1 a 5. A Panvel agradece.💙
+ 
+/Sac Vacina Gripe			A Panvel confirma a alta procura do público pela vacina da gripe em suas lojas. Em 					função disso, atua em contato constante com a indústria para o reabastecimento. A 					chegada de novas doses, porém, ainda está sem data confirmada.
+ 
+/Sac nota fiscal			Normalmente, o link da nota fiscal eletrônica (DANFE/NFe) é enviado para o seu e-					mail cadastrado logo após a entrega do pedido. Você também pode acessar as notas 					fiscais pelo histórico de pedidos no site ou app da Panvel, onde os links para 						download ficam disponíveis. No site da Panvel, siga este passo a passo: 1. Acesse o 					site: https://www.panvel.com 2. Clique em "Entrar" e faça login com seu CPF e senha. 					3. No menu superior, clique em "Meus Pedidos". 4. Encontre o pedido desejado na 					lista. 5. Clique sobre o pedido para ver os detalhes. 6. Procure pela opção "Nota 					Fiscal" ou "Baixar Nota Fiscal" e clique para fazer o download do arquivo 						(geralmente em PDF). 😊
+ 
+/sac obrigado				Obrigado pelas confirmações! 👍
+ 
+/sac obrigado aguardar			Obrigado(a) por aguardar!
+ 
+/sac parceiro marketplace		Percebi que este atendimento é referente a um parceiro da área de Marketplace. Nesse 					caso, o suporte é feito diretamente pelo time responsável, por meio do grupo no 					WhatsApp com a equipe. Peço, por gentileza, que entre em contato por lá, pois este 					canal é exclusivo para atendimento ao cliente. Agradeço a compreensão! 😊
+ 
+/sac finalização filial			Verifiquei que este atendimento se refere a uma de nossas filiais. Nesses casos, o 					suporte é realizado diretamente pelo time responsável, via WhatsApp, com a equipe do 					Elliot. Peço, por gentileza, que entre em contato pelo número (51) 99920-8888 na 					opção 2, que é o canal exclusivo para esse tipo de atendimento. Agradeço desde já 					pela compreensão e fico à disposição caso precise de algo mais! 😊
+ 
+/sac posso ajudar			Posso te ajudar em mais alguma coisa?
+ 
+/sac protocolo				Seu atendimento gerou o número de protocolo: [informar número]. Guarde este número para futuras consultas.
+ 
+/sac retorno solitação			Caso seja necessário um retorno sobre sua solicitação, qual o melhor telefone e e-					mail para contato? 📞📧
+ 
+/sac status pedido			[Nome do Cliente], verifiquei em nosso sistema e seu pedido está com o status: 						[situação do pedido, ex: em separação, a caminho, entregue].
+ 
+/sac verificando			Um momento, por favor. Vou verificar as informações em nosso sistema. Assim que 					tiver uma atualização, te informo por aqui. ⏳
+ 
+/Sac atualização data de nascimento	Notei que a data de nascimento no seu cadastro está diferente. Posso atualizar essa 					informação? Isso vai ajudar bastante na hora de fazer novas compras e acompanhar 					seus pedidos por aqui! 🛍️📦
+ 
+/Sac atualização nome			Notei que seu nome no seu cadastro está diferente. Posso atualizar essa informação? 					Isso vai ajudar bastante na hora de fazer novas compras e acompanhar seus pedidos 					por aqui! 🛍️📦
+
+ 
+
+/SAC [Cancelamento Pedido Cartão]	Foi solicitado o cancelamento do seu pedido nº [inserir número]. O prazo para o 					estorno do valor é de até 2 faturas. O status do pedido no site/app não será 						alterado imediatamente, pois a tratativa está sendo realizada internamente.
+					O protocolo da sua solicitação é [inserir número].
+/SAC [Cancelamento Pedido PIX]		Foi solicitado o cancelamento do seu pedido nº [inserir número]. O prazo para o 					estorno do valor é de até 72 horas úteis. O status do pedido no site/app não será 					alterado imediatamente, pois a tratativa está sendo realizada internamente. O 						protocolo da sua solicitação é [inserir número].
+ 
+ 
+Estorno Parcial Online	
+/sac Estorno Parcial Online		Foi solicitado apenas o cancelamento do item [inserir o item] do seu pedido nº 						[inserir número]. O prazo para o estorno do valor é de até 2 faturas. O status do 					pedido no site/app não será alterado imediatamente, pois a tratativa está sendo 					realizada internamente. O protocolo da sua solicitação é [inserir número].🙂
+ 
+Estorno Parcial Pix	
+/sac Estorno Parcial Pix		Foi solicitado apenas o cancelamento do item [inserir o item] do seu pedido nº 						[inserir número]. O prazo para o estorno do valor é de até 72 horas úteis. O status 					do pedido no site/app não será alterado imediatamente, pois a tratativa está sendo 					realizada internamente. O protocolo da sua solicitação é [inserir número].🙂
+ 
+ 
+Verificação 1	
+/sac Verificando 1			Entendo a sua preocupação e já estou em contato com o setor responsável. Assim que 					tiver uma atualização, volto por aqui. Obrigada pela compreensão!
+Verificação 2	
+/sac Verificando 2			Seguimos com a verificação interna e em breve retorno por aqui com um 							posicionamento, tudo bem? Agradeço pela paciência! 💙
+Acompanhamento 1	
+/Sac Acompanhamento			Vi todas as suas mensagens, e não se preocupe: seguimos acompanhando com atenção. 					Assim que tiver um retorno completo, te aviso por aqui! 😊
+
+
+Sua requisição foi devidamente processada.
+
+Sistema iris vai encerrar o sistema, cliente colocado em espera.
+
+
+Olá,👋 Seja bem-vindo ao SAC Panvel, sou o Jonathan! Como posso te ajudar hoje? 😊
+
+
+/saccpf
+
+
+Por favor, confirme para mim seu nome completo e sua data de nascimento?
+
+
+Por favor, confirme para mim seu telefone, e-mail e endereço completo?
+
+
+Seu atendimento gerou o número de protocolo: [informar número]. Guarde este número para futuras consultas.
+
+
+A senhora pode me informar o número do cartão utilizado na compra (6 primeiros / 4 últimos dígitosS) ? 
+
+
+/sac posso ajudar
+
+
+
+Um momento, por favor
+
+
+
+Para que eu possa te ajudar da melhor forma e localizar seu pedido, você pode me informar, por gentileza:
+📌 CPF
+📌 Nome completo
+📌 Data de nascimento
+📌 Telefone
+📌 E-mail
+📌 Endereço completo
+
+
+
+
+
+
+100787 Protetor De Ouvido Esponja Panvel 2 Pares
+
+
+
+043.782.200-16
+Luísa Niederauer Moser
+51995454313
+
+
+
+
+luisamoser@hotmail.com 
+
+
+
+PROTETOR DE OUVIDO ESPONJA PANVEL 2 PARES
+100787
+
+
+
+
+Cliente (Luísa), informa que recebeu pedido com item/produto errado.
+Pedido:
+Item incorreto:
+Item correto:
+Telefone / e-mail:
+Observação: [cliente informa que o produto recebido está fechado/lacrado]
+F Registro no Ubots:
+Tipo de Ticket: Erro de Digitação
+Time de Atendimento: Nível 2
+Status: Aberto
+
+
+896020
+Protetor Auditivo Nexcare Com 2 Pares
+
+----------------
+
+35047299880
+Michelle Liang 
+
+
+
+
+
+FRALDA PAMPERS CONFORT SEC JUMBO G 128 UNIDADES
+
+
+FRALDA PAMPERS CONFORT SEC BAG G COM 60 UNIDADES
+
+
+A troca agora seria da  pacote de fralda Pampers confort sec Jumbo g 128 unidades pela pacote de fralda Pampers pants premium care jumbo g 112 unidades?
+
+
+
+pacote de fralda Pampers confort sec Jumbo g 128 unidades
+
+
+FRALDA PAMPERS PANTS PREMIUM CARE JUMBO G 112 UNIDADES
+104273
+
+
+Cliente (Michelle), informa que recebeu pedido com item/produto errado.
+Pedido:	320397164
+
+Item incorreto:	104278 Fralda Pampers Confort Sec Jumbo G 128 Unidades
+Item correto:	104273 Fralda Pampers Pants Premium Care Jumbo G 112 Unidades
+
+Horário para entrega:	Pode ser no período da manhã 
+Telefone / e-mail:	11 995904890  / michellesliang@gmail.com
+
+
+
+
+
+
+
+Observação: [cliente informa que o produto recebido está fechado/lacrado]
+F Registro no U-Bots:
+Tipo de Ticket: Erro de Separação
+Time de Atendimento: Nível 2
+Status: Aberto
+
+
+A troca agora seria da  pacote de fralda Pampers confort sec Jumbo g 128 unidades pela pacote de fralda Pampers pants premium care jumbo g 112 unidades?
+
+
+Cliente (Michelle), solicitou troca do item [pacote de fralda Pampers confort sec Jumbo g 128 unidades] pelo motivo [Produto enviado errado]. Pedido: [XXXX]
+Ciente solicitou que a troca seja realizada por entrega, ciente da cobrança da taxa de entrega.
+Cliente informa que o produto está fechado/lacrado.
+Informe abaixo se terá valor de diferença entre os produtos para ser realizada a troca:
+
+Produto recebido: [Código / Nome do Item / Valor]
+Produto solicitado: [Código / Nome do Item / Valor]
+
+104273 Fralda Pampers Pants Premium Care Jumbo G 112 Unidades
+
+
+Total de diferença a ser paga pelo cliente: [XXXX]
+Tipo de entrega: Rápida/Programada - Valor da Entrega: XXXX
+Forma de pagamento da diferença: [Dinheiro / Cartão POS]
+Dia/Horário para a entrega:
+Telefone/E-mail:
+Registro no U-Bots:
+Tipo de Ticket: Troca de Item
+Time de Atendimento: Nível 2
+Status: Aberto
+
+
+
+
+
+---------------
+
+360.238.410-15 
+
+
+Paulo Ricardo da Silva 
+
+
+
+
+
+2897261
+
+
+
+
+
+
+
+Cpf: 360.238.410-15
+Nome completo: Paulo Ricardo da Silva
+Data de Nascimento: 08/12/1960
+Telefone: (51) 99679-0236
+E-mail: matheus.sunshine.12@gmail.com
+Endereço completo: Rua dos Maias, 420 Residencial Barcelona Apartamento 133 Bloco J - CEP: 91170-200 Porto Alegre
+
+
+
+
+
+
+Cliente (Paulo), formaliza reclamação de divergência de valores na filial 031 
+Paulo está aguardando o ressarcimento de R$32 de um troco errado e já havia aberto um protocolo sobre isso. Ele forneceu seus dados para que uma reclamação sobre o 
+ocorrido seja aberta, incluindo o fato de que o motoboy não permitiu a conferência do troco. Paulo também informou horários de disponibilidade para entrega e solicitou 
+que outro motoboy realize a entrega.
+Telefone/E-mail cliente:	(51) 99679-0236 / matheus.sunshine.12@gmail.com
+
+
+
+
+Ticket de atendimento:
+F Registro no U-Bots:
+Tipo de Ticket: Reclamação de Atendimento
+Time de Atendimento: BKO
+Status: Aberto
+
+
+
+
+
+
+
+
+
+
+
+--------------------
+
+
+
+Cliente (Nome), formaliza reclamação de divergência de valores na filial XXX / Endereço: XXXX
+**** colar reclamação ajustada e formatada ****
+Telefone/E-mail cliente:
+Ticket de atendimento:
+F Registro no U-Bots:
+Tipo de Ticket: Reclamação de Atendimento
+Time de Atendimento: BKO
+Status: Aberto
+
+
+-----------------
+
+Cliente (NOME) informa que não recebeu seu pedido. No sistema consta: ENDEREÇO ERRADO ou CLIENTE AUSENTE.
+Cliente deseja reagendar seu pedido.
+Pedido nº XXXXXX reagendado para entrega no dia XX e horário XX no OnHere.
+Endereço completo e ponto de referência:
+Telefone/E-mail:
+F Registro no U-Bots:
+Tipo de Ticket: Reagendar Entrega
+Time de Atendimento: Suporte
+Status Ticket: Fechado
+
+
+
+
+
+03502165092 
+
+
+
+Maria Helena da Silva 
+
+
+51 998702455 
+
+
+
+
+
+Cliente (Maria), deseja alterar endereço do pedido 320285113.
+Envio tele entrega, pedido já em rota de entrega. Endereço para o qual cliente quer a entrega:
+CEP:	91920001
+Rua:	Padre João Batista Réus
+Número:	3347
+Complemento:	Apto 257
+Bairro:	CAMAQUA 
+Cidade:	Porto Alegre
+Estado:	RS
+Telefone/e-mail:	51 998702455 / marii.leninha@gmail.com
+
+
+
+
+F Registro no U-Bots:
+Tipo de Ticket: Endereço Errado
+Times de Atendimento: Nível 2
+Status Ticket: Aberto
+
+
+
+
+03502165092 
+
+
+Maria Helena da Silva 
+
+51 998702455 
+
+
+O endereço para correto para envio? 
+
+
+
+
+91920001 
+
+
+Padre João Batista Réus, 3347. Apto 257
+
+
+Edifício Ilhas do Sul 
+
+
+
+
+
+----------------
+
+
+
+359.070.459-49
+Paulo Cesar Souza Cropolato
+41 99919-8650
+paulocropola@gmail.com 
+
+
+
+
+Cliente (Paulo), deseja cancelar pedido devido [Medicamento precisa de receita].
+Chave PIX:	359.070.459-49
+Data do Pagamento:	17/07/2025 - 20:59h
+Valor:	R$ 488.02
+Número do Pedido: 320284604
+Forma de pagamento do Pedido: PIX
+Status: [Não Entregue]
+Telefone/E-mail:	41 99919-8650 / paulocropola@gmail.com 
+
+
+
+
+F Registro no U-Bots:
+Tipo de Ticket: Cancelamento PIX
+Motivos de Cancelamentos: [incluir o motivo mais adequado informado pelo cliente]
+Times de Atendimento: BKO PIX
+Status Ticket: Aberto
+
+
+
+
+
+
+
+
+
+
+------------------
+
+
+73983276920 
+
+
+
+
+CPF 73983276920
+Valdireni rigueira Manarin 
+47988469913 
+valdirenimanarin@gmail.com. 
+rua Carlos Kretz 309 
+
+
+
+
+------------------------------
+
+320139844
+
+
+
+Cliente (Claudia) solicita alterar pedido de retirada balcão para tele-entrega. 
+Pedido original: 320139844 / Efetuada consulta de estoque no sistema [constam] todos os itens do pedido na
+filial 325 que fará a entrega no endereço Rua Princesa Isabel, 175, Guarani, Novo Hamburgo 
+
+Obs.: Cliente comprou na filial 495, mas a filial de entrega no endereço da cliente é a 325 e possui estoque.
+
+
+F Registro no U-Bots:
+Tipo de Ticket: Retirada Balcão
+Motivo do Contato: Cliente solicita trocar a retirada balcão por tele-entrega
+Time de Atendimento: Nível 2/Suporte
+Status Ticket: Aberto/Fechado 
+
+
+020280560-37 
+
+
+Claudia Krindges Dias 
+
+
+(51) 996301932 
+
+
+Claudiakdias@gmail.com 
+
+
+Rua Princesa Isabel, 175, Guarani, Novo Hamburgo 
+
+
+
+
+
+18/07 sexta-feira das 9h às 13h
+
+
+320266482
+
+
+
+---------------
+
+Fiz um pedido de profenid e veio solução injetável e eu queria gotas. 
+
+
+Cpf 00193564041 
+
+
+
+
+
+
+
+01402732040 
+
+
+
+
+
+
+
+
+
+----------------
+
+001.158.660-51 
+
+
+
+
+
+
+alexsandropedrollo@gmail.com 
+
+alexsandropedrollo@gmail.com
+
+
+
+
+
+
+
+
+--------------
+
+Cliente (LEONARDO ), formaliza reclamação de atendimento na filial 464
+O cliente, após ser atendido pela Sofia (IA da Panvel), enviou um áudio reclamando das entregas, pois o motoboy 
+não sobe até seu apartamento. O cliente solicitou o encaminhamento para um atendente do SAC Panvel. Para abrir o 
+protocolo de reclamação, o atendente solicitou o CPF e a rua da reclamação por escrito.
+Telefone/E-mail cliente:	(51) 98334-1230 / chefeleiria@gmail.com
+
+
+Ticket de atendimento:
+F Registro no U-Bots:
+Tipo de Ticket: Reclamação de Atendimento
+Time de Atendimento: BKO
+Status: Aberto
+
+
+
+
+
+O cliente, após ser atendido pela Sofia (IA da Panvel), enviou um áudio reclamando das entregas, pois o motoboy não sobe até seu apartamento. O cliente solicitou o encaminhamento para um atendente do SAC Panvel. Para abrir o protocolo de reclamação, o atendente solicitou o CPF e a rua da reclamação por escrito.
+
+
+
+
+Por motivos de segurança do cliente e do motoboy, o motoboy não tem a orientação de subir, mas não significa que o senhor não posso abrir um protocolo de reclamação
+
+O cliente, após ser atendido pela Sofia (IA da Panvel), enviou um áudio reclamando das entregas, pois o motoboy não sobe até seu apartamento. O cliente solicitou o encaminhamento para um atendente do SAC Panvel. Para abrir o protocolo de reclamação, o atendente solicitou o CPF e a rua da reclamação por escrito.
+
+
+-------------------
+
+
+
+
+Normelio Boeira Paim 
+
+
+
+
+
+54 981310815 
+
+
+23264705087 
+
+
+normeliodamasiopaim@gmail.com 
+
+
+Rua Rosana Prezzi Batisti, 615 
+
+
+Bela Vista 
+
+
+95076360 
+
+Sobre o pedido 320086400 
+
+
+Cliente (Normelio), solicitou troca do item [RIVAROXABANA 15MG 30 COMPRIMIDOS REVESTIDOS BRAINFARMA GENERICO] pelo motivo [XXXX]. Pedido: [XXXX]
+Ciente solicitou que a troca seja realizada por entrega, ciente da cobrança da taxa de entrega.
+Cliente informa que o produto está fechado/lacrado.
+Informe abaixo se terá valor de diferença entre os produtos para ser realizada a troca:
+
+Produto recebido: [105247 / RIVAROXABANA 15MG 30 COMPRIMIDOS REVESTIDOS BRAINFARMA GENERICO / 54.49]
+
+Produto solicitado: [105247 / Rivaroxabana 20mg 30 Comprimidos Revestidos Brainfarma Genérico / 	R$78.49]
+Total de diferença a ser paga pelo cliente: [XXXX]
+Tipo de entrega: Rápida/Programada - Valor da Entrega: XXXX
+Forma de pagamento da diferença: [Dinheiro / Cartão POS]
+Dia/Horário para a entrega:
+Telefone/E-mail:
+Registro no U-Bots:
+Tipo de Ticket: Troca de Item
+Time de Atendimento: Nível 2
+Status: Aberto
+
+
+
+--------
+
+015.534.780-29 
+
+
+25/08/1992 
+
+
+Marina Soares Scomazzon 
+
+
+
+
+51 99916-5874 
+
+
+marinascomazzon@gmail.com 
+
+
+
+
+
+
+
+
+349	Porto Alegre	RS	Avenida Doutor Nilo Peçanha, 69
+
+
+
+
+
+
+
+
+
+
+
+
+11853315907
+Yohanna Vitoria Rosa Pereira
+44 99880-8649
+yohannav12@gmail.com
+Rua Mario Monteschio, 420 vila morangueira, Maringa 
+
+
+
+
+
+
+
+
+Cliente (Yohanna), deseja cancelar pedido devido [atraso na entrega].
+Chave PIX:	11853315907
+Data do Pagamento:	16/07/2025 - 18:39h
+Valor:	R$ 10.99
+Número do Pedido: 320082046
+Forma de pagamento do Pedido: PIX
+Status: [Não Entregue]
+Telefone/E-mail:	44 99880-8649 / yohannav12@gmail.com
+
+
+
+
+
+
+F Registro no U-Bots:
+Tipo de Ticket: Cancelamento PIX
+Motivos de Cancelamentos: [incluir o motivo mais adequado informado pelo cliente]
+Times de Atendimento: BKO PIX
+Status Ticket: Aberto
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+94380503372 
+
+Igor de Sousa Farias 
+
+85-991139191 
+
+igor_fari@hotmail.com 
+
+
+João Olinger, 110. Apto 505 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+621.160.273-14 
+
+Thalya Kathly de Matos Silva
+(49) 98904-8230
+Rua Ivo Lang, 150 Cibrazem Videira-SC
+
+
+lya.kathly16@gmail.com
+
+
+
+
+Cliente (Thalya), deseja cancelar pedido devido [Status ficou em análise manual].
+Forma de pagamento do Pedido: Pagamento Online
+Pedido: 320064297
+Valor: R$ 189.8
+Telefone/E-mail:	(49) 98904-8230 / lya.kathly16@gmail.com
+Status: [Entregue/Não Entregue]
+
+
+
+F Registro no U-Bots:
+Tipo de Ticket: Cancelamento
+Motivos de Cancelamentos: [incluir o motivo mais adequado informado pelo cliente]
+Times de Atendimento: Nível 2
+Status Ticket: Aberto
+
+
+
+
+Daiane Elisa Wilsmann Szczepaniak
+51 996053376
+wilsmanndaia@gmail.com 
+
+
+
+
+
+
+Rivaroxabana 20mg
+
+
+
+Cliente (Daiane), informa que recebeu pedido com item/produto errado.
+Pedido:	319882161
+Item incorreto:	Rivaroxabana 20mg
+
+Item correto:	DENPRYX 500MG 42 COMPRIMIDOS REVESTIDOS
+Horário para entrega:	16/07/2025 17:25:43
+Telefone / e-mail:	51 996053376 / wilsmanndaia@gmail.com 
+
+
+Observação: [cliente informa que o produto recebido está fechado/lacrado]
+F Registro no U-Bots:
+Tipo de Ticket: Erro de Separação
+Time de Atendimento: Nível 2
+Status: Aberto
+
+
+
+
+
+
+
+Cliente (Isadora), deseja cancelar pedido devido [Não entregaram].
+Número do Pedido: 319734059
+Forma de pagamento do Pedido: Convênio
+Telefone/E-mail:	(51) 99515-8557 / isadorameregalli@gmail.com
+Status: [Não Entregue]
+
+
+
+
+F Registro no U-Bots:
+Tipo de Ticket: Cancelamento
+Motivos de Cancelamentos: [incluir o motivo mais adequado informado pelo cliente]
+Times de Atendimento: Nível 2
+Status Ticket: Aberto
+
+
+
+
+Cliente (Isadora), deseja cancelar pedido devido [Faltou item no estoque].
+Forma de pagamento do Pedido: Pagamento Online
+Pedido: 319734059
+Valor: R$ 200.65
+
+
+Autorização:
+Telefone/E-mail:	(51) 99515-8557 / isadorameregalli@gmail.com
+Status: [Não Entregue]
+
+
+
+F Registro no U-Bots:
+Tipo de Ticket: Cancelamento
+Motivos de Cancelamentos: [incluir o motivo mais adequado informado pelo cliente]
+Times de Atendimento: Nível 2
+Status Ticket: Aberto
+
+
+
+Isadora Meregalli Stankievich
+60037404008
+isadorameregalli@gmail.com
+
+
+
+
+
+
+
+04041501016
+Joyce Ferreira da Rocha
+51 995166576
+joyce.rocha.ferreira@gmail.com 
+
+
+Cliente (Joyce), deseja cancelar pedido devido [Endereço errado].
+Forma de pagamento do Pedido: Pagamento Online
+Pedido: 320020746
+Valor: R$ 99.58
+Telefone/E-mail:	51 995166576 / joyce.rocha.ferreira@gmail.com 
+
+
+Status: [Entregue/Não Entregue]
+F Registro no U-Bots:
+Tipo de Ticket: Cancelamento
+Motivos de Cancelamentos: [incluir o motivo mais adequado informado pelo cliente]
+Times de Atendimento: Nível 2
+Status Ticket: Aberto
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Cliente (Sandro), deseja cancelar pedido devido [Endereço errado].
+Chave PIX:	763.677.620-00
+Data do Pagamento:
+Valor:	R$ 37.57
+Número do Pedido: 319057505
+Forma de pagamento do Pedido: PIX
+Status: [Não Entregue]
+Telefone/E-mail:	51998064180 / Sandrocpr.ramos2@gmail.com
+
+
+
+
+F Registro no U-Bots:
+Tipo de Ticket: Cancelamento PIX
+Motivos de Cancelamentos: [incluir o motivo mais adequado informado pelo cliente]
+Times de Atendimento: BKO PIX
+Status Ticket: Aberto
+
+
+763.677.620-00
+Sandro Cesar Pereira de ramos
+51998064180
+Sandrocpr.ramos2@gmail.com
+Av Getúlio Vargas 6584 canoas RS 
+
+
+
+--------------------
+
+
+
+
+
+Porém no intervalo das 18:00 até as 21 não estarei em casa 
+
+
+
+
+
+
+02002785090
+Priscila Silveira da Silva
+54 991846556
+prisila.silveira.s@gmail.com
+Josué tessari, 89 ap 102 
+
+95030431 
+
+
+
+
+Cliente (Priscila) solicita informações sobre seu pedido. Informa que não poderá receber o pedido na data/horário agendados e
+solicita o Reagendamento do Pedido.
+Pedido nº XXXXXX reagendado para entrega no dia XX e horário XX no OnHere.
+Endereço completo e ponto de referência:
+F Registro no U-Bots:
+Tipo de Ticket: Reagendar Entrega
+Time de Atendimento: Suporte
+Status Ticket: Fechado
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+087.916.189-24 
+
+
+Lorena fontana de Souza 
+
+
+44 998826993 
+
+
+Lorenafontanasouza@gmail.com
+
+
+Cliente (Lorena), deseja cancelar pedido devido [Cópia da receita não foi aceitação].
+Chave PIX:	087.916.189-24 
+Data do Pagamento:	16/07/2025 - 14:12h
+Valor:	R$ 36.3
+Número do Pedido: 320009508
+Forma de pagamento do Pedido: PIX
+Status: [Não Entregue]
+Telefone/E-mail:	44 998826993  / Lorenafontanasouza@gmail.com
+
+
+
+
+F Registro no U-Bots:
+Tipo de Ticket: Cancelamento PIX
+Motivos de Cancelamentos: [incluir o motivo mais adequado informado pelo cliente]
+Times de Atendimento: BKO PIX
+Status Ticket: Aberto
+
+
+--------------
+
+Nome: Leonardo da Silva Lima
+CPF: 104.213.179-14
+Data de nascimento: 31/03/1998 
+
+
+Telefone: 47 996672423
+E-mail: leobgs3@gmail.com 
+
+
+
+Cliente (Leonardo), deseja cancelar pedido devido [Demora para chegar].
+Chave PIX:	104.213.179-14
+Data do Pagamento:	16/07/2025 - 08:22h
+Valor:	R$ 25.38
+Número do Pedido: 319938270
+Forma de pagamento do Pedido: PIX
+Status: [Não Entregue]
+Telefone/E-mail:	47 996672423 / leobgs3@gmail.com 
+
+
+
+
+
+F Registro no U-Bots:
+Tipo de Ticket: Cancelamento PIX
+Motivos de Cancelamentos: [incluir o motivo mais adequado informado pelo cliente]
+Times de Atendimento: BKO PIX
+Status Ticket: Aberto
+
+
+
+
+
+
+
+
+
+
+
+
+
+918.789.180-87 
+
+
+Cristiane Machado Rumpel 
+
+
+51992560194 
+
+
+cristianerumpel1@gmail.com 
+
+DD
+Rua Frederico Barletta Celia 150 
+
+
+Mario quintana 
+
+
+91250-167 
+
+
+
+
+
+Cliente (Cristiane) reclama da entrega em atraso, verificado pedido está atrasado.
+Pedido: 319897870
+Data e horário para entrega:	15/07/2025 21:15:11	
+
+Endereço completo e ponto de referência:	Rua Frederico Barletta Celia 150 Mario quintana 91250-167 
+						Na esquina tem uma serralheria chamada MV serralheria
+Telefone/E-mail:	51992560194 / cristianerumpel1@gmail.com 
+
+
+Pedido nº 319897870 reagendado para entrega no dia XX e horário XX no OnHere.
+Endereço completo e ponto de referência:
+
+
+Obs.: Cliente afirma que não houve tentativa de entrega na residência.
+
+
+
+
+
+
+
+
+F Registro no U-Bots:
+Tipo de Ticket: Atraso na Entrega
+Time de Atendimento: Nível 2
+Status Ticket: Aberto
+
+Pedido nº XXXXXX reagendado para entrega no dia XX e horário XX no OnHere.
+Endereço completo e ponto de referência:
+
+
+
+
+Na esquina tem uma serralheria chamada MV serralheria
+
+---------------
+
+834.385.640-68 
+
+
+
+
+Jonathan d carlo da Silva mota vieira
+51 99500-3674
+Jonathan.dcarlo@hotmail.com
+Rua David cherman 4969
+Restinga
+Porto Alegre RS 
+
+
+
+Cliente (Jonathan), informa que aguarda pedido com receita.
+Pedido: 319762638 [não entregue]
+Medicamento: PROSOY 30MG 6 COMPRIMIDOS REVESTIDOS
+
+
+Obs.: Durante atendimento receita foi enviado e encaminhada para a loja
+
+---------------
+
+319891769
+
+
+03098216069
+Douglas Silveira de Oliveira 
+
+
+51-985927187 
+
+
+Oliveira.douglas93@gmail.com 
+
+
+
+Cliente (Douglas) reclama da entrega em atraso, verificado pedido está atrasado.
+Pedido: 319891769
+Data e horário para entrega:	15/07/2025 19:43:00
+Endereço completo e ponto de referência:	AV. ALEGRETE, 50 - apto 502-
+Telefone/E-mail:	51-985927187 / Oliveira.douglas93@gmail.com 
+
+
+F Registro no U-Bots:
+Tipo de Ticket: Atraso na Entrega
+Time de Atendimento: Nível 2
+Status Ticket: Aberto
+
+
+
+
+
+
+---------------
+
+ESTR BRANQUINHA, 922  - VIAMAO - RS - 94455000
+
+
+Cliente (Viviane), deseja alterar endereço do pedido 319905175.
+Envio tele entrega, pedido ainda em loja. Endereço para o qual cliente quer a entrega:
+CEP:	94455000
+Rua:	Estrada da branquinha  
+Número:	922
+Complemento:
+Bairro:	LOMBA DO PINHEIRO
+Cidade:	VIAMAO
+Estado:	RS
+Telefone/e-mail:	51 984578717 / vivianecamila@yahoo.com.br
+
+
+
+
+F Registro no U-Bots:
+Tipo de Ticket: Endereço Errado
+Times de Atendimento: Nível 2
+Status Ticket: Aberto
+
+
+
+
+008 432 760 02
+Viviane Camila deporte
+51 984578717
+vivianecamila@yahoo.com.br
+Estrada da branquinha 922 
+
+
+
+
+
+----------------------
+
+
+Cliente (Matheus), deseja cancelar pedido devido [Endereço errado].
+Número do Pedido: 319883154
+Forma de pagamento do Pedido:	CARTAO DE DEBITO
+Telefone/E-mail:	(55)98177-7030 / matheusgomesalmeida@gmail.com 
+Status: [Não Entregue]
+
+
+F Registro no U-Bots:
+Tipo de Ticket: Cancelamento
+Motivos de Cancelamentos: [incluir o motivo mais adequado informado pelo cliente]
+Times de Atendimento: Nível 2
+Status Ticket: Aberto/Fechado
+
+
+
+184.120.897-31
+Matheus Gomes de Almeida
+(55)98177-7030
+matheusgomesalmeida@gmail.com 
+
+
+
+
+
+
+
+
+
+930.075.660-53 
+
+
+
+Samanta Dias DellAglio Salvi 
+
+
+20/09/77 
+51-998826872
+
+samantadellaglio@hotmail.com 
+
+
+
+
+
+
+
+
+
+Estorno parcial - Segue as regras de cada tipo de pagamento
+
+
+Cliente (Samanta), informa que deseja o estorno parcial devido [Receita enviada permite retirar 2 caixas]
+Forma de pagamento do Pedido: Pagamento Online
+Pedido: 319821995
+Medicamento: 2 caixas de RECONTER 15MG 60 COMPRIMIDOS REVESTIDOS C1[não entregue]
+Valor: R$321,80
+Número do Cartão (6 primeiros / 7815 ):
+Telefone/E-mail:    51-998826872 / samantadellaglio@hotmail.com 
+
+Obs.: Cliente quer continuar com a compra de 2 caixas e o estorno das outras duas, e continuar com a entrega rápida para hoje.
+
+
+
+
+
+-------------
+
+053.276.540-01
+Rhiã Alves Oliveira
+55 9984256358
+Rhiaalvesoliveira354@gmail.com 
+
+
+
+Cliente (Rhiã), deseja cancelar pedido devido [Pedido reagendado não foi entregue].
+Chave PIX:	053.276.540-01
+Data do Pagamento:	15/07/2025 - 10:27h
+Valor:	R$ 53.24
+Número do Pedido: 319764544
+Forma de pagamento do Pedido: PIX
+Status: [Não Entregue]
+Telefone/E-mail:	55 9984256358 / Rhiaalvesoliveira354@gmail.com 
+
+
+F Registro no U-Bots:
+Tipo de Ticket: Cancelamento PIX
+Motivos de Cancelamentos: [incluir o motivo mais adequado informado pelo cliente]
+Times de Atendimento: BKO PIX
+Status Ticket: Aberto
+
+
+
+
+
+
+
+---------------
+
+Gostaria de autorizar a retirada de pedido 319869617 para Rosana da Silva Alves Coelho CPF 00297792008 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+---------------
+
+
+ADRIANO DOS SANTOS COELHO
+98460307034
+adrianocoelhos@gmail.com
+(51) 99188-3259
+
+
+
+Cliente (ADRIANO) solicita autorizar retirada balcão por outra pessoa.
+Ciente que será repassada a autorização de retirada de pedido por terceiros para a loja.
+Pedido: 319869617
+Nome do Cliente: ADRIANO DOS SANTOS COELHO
+Nome de quem retira:  Rosana da Silva Alves Coelho
+CPF autorizado a retirar o pedido: 00297792008 
+
+
+
+
+F Registro no U-Bots:
+
+Tipo de Ticket: Retirada Balcão
+Motivo do Contato: Autorizar terceiros a retirar
+Time de Atendimento: Nível 2
+Status Ticket: Aberto 
+
+
+
+
+cpf 00297792008 
+
+
+Gostaria de autorizar a retirada de pedido 319869617 para Rosana da Silva Alves Coelho CPF 00297792008 
+
+
+
+
+
+
+
+
+
+
+---------------------
+
+
+06955485903
+Marilda kleinschmidt
+47992594887
+Costamari702@gmail.com 
+
+
+
+Cliente (Marilda), deseja cancelar pedido devido [Pedido foi cancelado].
+Chave PIX:	06955485903
+Data do Pagamento:	15/07/2025 - 17:29h
+Valor:		R$ 88.29
+Número do Pedido: 319867389
+Forma de pagamento do Pedido: PIX
+Status: [Não Entregue]
+Telefone/E-mail:	47992594887 / Costamari702@gmail.com 
+
+F Registro no U-Bots:
+Tipo de Ticket: Cancelamento PIX
+Motivos de Cancelamentos: [incluir o motivo mais adequado informado pelo cliente]
+Times de Atendimento: BKO PIX
+Status Ticket: Aberto
+
+
+
+
+
+---------------
+Portaria 5 com a Aline
+
+
+
+Cristiane Regina Rodrigues
+Cpf 036.693.489-99
+04/01/1979
+44 991364747
+bfinezi@hotmail.com 
+
+
+Cliente (Cristiane) reclama da entrega em atraso, verificado pedido está atrasado.
+Pedido: 319726089
+Data e horário para entrega:	15/07/2025 13:00:00
+Endereço completo e ponto de referência:
+Telefone/E-mail:	44 991364747 / bfinezi@hotmail.com 
+
+Obs.: Cliente saiu do local da entrega e entrou em contato para que entregassem para a Aline na portaria 5, mas durante o atendimento o produto foi entregue.
+
+F Registro no U-Bots:
+Tipo de Ticket: Atraso na Entrega
+Time de Atendimento: Nível 2
+Status Ticket: Aberto
+
+
+
+----------------
+
+erro de separação
+
+pedido 319800423
+
+
+02776429061
+Caroline Elisabete Dallé Ceriotti
+(54)996656359
+Carolinedalle90@gmail.com 
+
+
+Cliente (Caroline), informa que recebeu pedido com item/produto errado.
+Pedido:	319800423
+Item correto:	Faltou o item  KIT ESCOVA DENTAL COLGATE ZIGZAG CARVÃO 4 UNIDADES
+Horário para entrega:	15/07/2025 13:43:00
+Telefone / e-mail:	(54)996656359 / Carolinedalle90@gmail.com 
+
+
+F Registro no U-Bots:
+Tipo de Ticket: Erro de Separação
+Time de Atendimento: Nível 2
+Status: Aberto
+IMPORTANTE:
+
+---------------
+
+
+
+Realizei uma compra pelo iFood hoje mais cedo na loja da Panvel loja 806.
+Comprei duas fraldas, da Pampers e da Huggies supreme care.
+Me mandaram somente uma da Hugggies e ainda me mandaram errado. Pelo iFood. Estou tentando todas as formas de contato com a farmácia para resolver o problema e não resolvem. Estou tentando contato com o iFood também. Se eles não tinham o produto, era só ter cancelado o pedido. Agora me enviar um pacote errado, é muita falta de responsabilidade com o cliente e estão agindo de má fé. Estou me sentindo lesada com essa atitude da loja. Preciso que me ajudem a resolver essa situação, ou tomarei outras medidas. 
+
+
+
+
+
+
+47490302870 
+
+
+Cliente (SAYURI ), entra em contato referente ao pedido [Seller (ifood)].
+Sinalizou: [erro de separação].
+Nº Pedido na plataforma ifood: 9282
+CPF (que foi feito o pedido):	47490302870
+E-mail (atualizado):	sayuriribeirogaya@gmail.com
+Telefone ou WhatsApp:	11 940491784
+
+
+Obs.: Enviaram um item, mas eram dois e enviaram outro produto, mas durante o protocolo o cliente informou que resolveu pela plataforma do ifood.
+
+
+F Registro no U-Bots:
+Tipo de Ticket: [incluir a natureza conforme a situação do contato feito pelo cliente]
+Times de Atendimento: Marketplace Out
+Status Ticket: Aberto
+
+
+
+
+
+-----------
+
+091.832.339-89
+04/10/1992
+49999449932
+cristianoschultzmartins@gmail.com 
+
+
+
+
+
+
+Cliente (cristiano), deseja cancelar pedido devido [Não vai mais precisar deste medicamento].
+Chave PIX:	091.832.339-89
+Data do Pagamento:	11/07/2025 - 17:51h
+Valor:	R$ 63.48
+Número do Pedido: 319177837
+Forma de pagamento do Pedido: PIX
+Status: [Não Entregue]
+Telefone/E-mail:	49999449932 / cristianoschultzmartins@gmail.com 
+
+
+F Registro no U-Bots:
+Tipo de Ticket: Cancelamento PIX
+Motivos de Cancelamentos: [incluir o motivo mais adequado informado pelo cliente]
+Times de Atendimento: BKO PIX
+Status Ticket: Aberto
+
+
+
+
+
+-------------
+
+
+73966886987
+joelma herondina de souza
+27/11/70
+48988028655
+jhssouza@gmail.com
+o endereço da entrega era 
+
+16:15
+rua Campos novos numero 30, Bela Vista, São José 
+
+
+
+Cliente (joelma) reclama da entrega em atraso, verificado pedido está atrasado.
+Pedido: 319820984
+Data e horário para entrega:	15/07/2025 16:38:00
+Endereço completo e ponto de referência:
+Telefone/E-mail:
+F Registro no U-Bots:
+Tipo de Ticket: Atraso na Entrega
+Time de Atendimento: Nível 2
+Status Ticket: Aberto
+
+
+Cliente (joelma) entra em contato para verificar entrega de pedido, verificado que o pedido está dentro do prazo de entrega.
+Pedido: 319820984
+Data e horário para entrega:	15/07/2025 16:38:00
+
+Obs.: A cliente entrou em contato pois está próximo ao prazo de entrega, e vai sair do endereço onde receberá o pedido.
+
+F Registro no U-Bots:
+Tipo de Ticket: Acompanhar Entrega do Meu Pedido
+Time de Atendimento: Suporte
+Status Ticket: Fechado
+
+
+-----------------
+
+Jessica
+
+
+Preciso cancelar um pedido 
+
+
+Pedido de número: 319607621 
+
+
+
+Cliente (Jessica), deseja cancelar pedido devido [Farmacêutica não liberou o medicamento].
+Chave PIX:	02292046008
+Data do Pagamento:	14/07/2025 - 13:13h
+Valor:	R$ 51.68
+Número do Pedido: 319607621
+Forma de pagamento do Pedido: PIX
+Status: [Não Entregue]
+Telefone/E-mail:	51999615764 / jessica.barraca@gmail.com 
+
+
+
+F Registro no U-Bots:
+Tipo de Ticket: Cancelamento PIX
+Motivos de Cancelamentos: [incluir o motivo mais adequado informado pelo cliente]
+Times de Atendimento: BKO PIX
+Status Ticket: Aberto
+
+
+CPF: 02292046008
+📌 Nome completo: jessica Barraca Pereira
+📌 Telefone: 51999615764
+📌 E-mail: jessica.barraca@gmail.com 
+
+
+Cliente (Jessica), formaliza reclamação de atendimento na filial 784 / Endereço: Rua Marcílio Dias, 2085
+
+
+
+Telefone/E-mail cliente:	51999615764 / jessica.barraca@gmail.com 
+Ticket de atendimento:	2885667
+
+
+
+
+
+
+F Registro no U-Bots:
+Tipo de Ticket: Reclamação de Atendimento
+Time de Atendimento: BKO
+Status: Aberto
+
+
+
+
+--------------------
+
+reagendar
+
+
+
+
+04952289079 
+
+
+
+
+06 09 1999 
+
+
+
+
+carolinadematos06@gmail.com 
+
+
+54999449930 
+
+
+
+Cliente (CAROLINA ) informa que não recebeu seu pedido. No sistema consta:  CLIENTE AUSENTE.
+Cliente deseja reagendar seu pedido.
+Pedido nº 319740537 reagendado para entrega no dia XX e horário XX no OnHere.
+Endereço completo e ponto de referência:
+Telefone/E-mail:	54999449930 / carolinadematos06@gmail.com 
+
+F Registro no U-Bots:
+Tipo de Ticket: Reagendar Entrega
+Time de Atendimento: Suporte
+Status Ticket: Fechado
+
+
+
+
+
+
+
+
+
+
+
+------------
+454.312.130-91
+Sergio Damiani
+01.01.60
+99985-8026
+Nilo Peçanha 2660 ap 502 
+
+
+
+
+
+
+
+
+----------------------------------
+
+Cliente (Gabriela) reclama da entrega em atraso, verificado pedido está atrasado.
+Pedido: 319709336
+Data e horário para entrega:	14/07/2025 19:58:00
+Endereço completo e ponto de referência:	Serv São Patrício n36 canasvieiras 
+Telefone/E-mail:	48 998446556 / Gabidearaujo27@gmail.com
+
+
+F Registro no U-Bots:
+Tipo de Ticket: Atraso na Entrega
+Time de Atendimento: Nível 2
+Status Ticket: Aberto
+
+
+13514012970
+Gabriela de Araújo
+27/05/2001
+48 998446556
+Gabidearaujo27@gmail.com
+Serv São Patrício n36 canasvieiras 
+
+
+
+
+
+
+
+
+
+
+-------------------------
+
+
+
+
+Nathalia da Silva Fernandez
+85766577087
+15/09/1999
+51984829024
+ns8642399@gmail.com 
+
+
+
+
+
+Cliente (Nathalia), deseja cancelar pedido devido [Cliente afirma que não retirou o pedido].
+Número do Pedido: 315796898
+Forma de pagamento do Pedido: Convênio
+Telefone/E-mail:	51984829024 / ns8642399@gmail.com 
+Status: [Não Entregue]
+
+
+
+
+F Registro no U-Bots:
+Tipo de Ticket: Cancelamento
+Motivos de Cancelamentos: [incluir o motivo mais adequado informado pelo cliente]
+Times de Atendimento: Nível 2
+Status Ticket: Aberto
+
+
+
+
+
+
+
+
+----------------
+
+
+
+
+
+
+Rua Carlos Afonso Moreira 258 
+
+
+
+05104401936 
+
+
+Khalil Hassan roa saleh 
+
+
+28 04 1984 
+
+
+47991504005 
+
+
+Khalilgvt@gmail.com 
+
+
+
+
+
+
+Cliente (Nome), deseja cancelar pedido devido [Mandou um terceiro retirar o produto, mas a pessoa não conseguiu retirar].
+Chave PIX:	05104401936
+Data do Pagamento:	14/07/2025 - 20:19h
+Valor:	R$ 189.99
+Número do Pedido: 319719304
+Forma de pagamento do Pedido: PIX
+Status: [Não Entregue]
+Telefone/E-mail:	47991504005 / Khalilgvt@gmail.com 
+
+
+Obs.: Informei que é necessário abrir um protocolo para autorizar um terceiro, mas a cliente quis cancelar.
+
+
+F Registro no U-Bots:
+Tipo de Ticket: Cancelamento PIX
+Motivos de Cancelamentos: [incluir o motivo mais adequado informado pelo cliente]
+Times de Atendimento: BKO PIX
+Status Ticket: Aberto
+
+
+
+
+
+
+
+Cliente (Khalil) reclama da entrega em atraso, verificado pedido está atrasado.
+Pedido: 319719304
+Data e horário para entrega:	14/07/2025 20:50:00
+Endereço completo e ponto de referência:
+Telefone/E-mail:	47991504005 / Khalilgvt@gmail.com 
+
+
+
+
+
+F Registro no U-Bots:
+Tipo de Ticket: Atraso na Entrega
+Time de Atendimento: Nível 2
+Status Ticket: Aberto
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+-------------
+
+Cliente (Jorge) entra em contato para verificar entrega de pedido, verificado que o pedido está dentro do prazo de entrega.
+Pedido: 319595489
+Data e horário para entrega:	14/07/2025 22:00:00
+
+F Registro no U-Bots:
+Tipo de Ticket: Acompanhar Entrega do Meu Pedido
+Time de Atendimento: Suporte
+Status Ticket: Fechado
+
+
+
+CPF 00833283006
+DN 14/01/1986
+jorgeeduardomennabarreto@gmail.com 
+
+
+Jorge Eduardo Menna Barreto 
+
+
+Seu atendimento gerou o número de protocolo:2882382 Guarde este número para futuras consultas. 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+----------------------
+
+O pedido realizado pelo app ainda não foi entregue. Deveria ter sido até às 18h 
+
+
+
+
+
+cpf 00742636844
+Dalva Andrade Santana
+19/03/1959
+11 995659503 
+
+
+dalvaasant@gmail.com
+Rua Santos Neto,155/402 - Petrópolis, Porto Alegre RS 
+
+
+
+
+Cliente (Dalva) reclama da entrega em atraso, verificado pedido está atrasado.
+Pedido: 319665696
+Data e horário para entrega:	14/07/2025 17:47:00
+Endereço completo e ponto de referência:	Rua Santos Neto,155/402 - Petrópolis, Porto Alegre RS 
+Telefone/E-mail:	11 995659503 / dalvaasant@gmail.com
+
+
+F Registro no U-Bots:
+Tipo de Ticket: Atraso na Entrega
+Time de Atendimento: Nível 2
+Status Ticket: Aberto
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+----------------
+
+02874484016 
+
+
+Cliente (NOME), solicitou troca do item [XXXX] pelo motivo [XXXX]. Pedido: [XXXX]
+Ciente solicitou que a troca seja realizada por entrega, ciente da cobrança da taxa de entrega.
+Cliente informa que o produto está fechado/lacrado.
+Informe abaixo se terá valor de diferença entre os produtos para ser realizada a troca:
+Produto recebido: [Código / Nome do Item / Valor]
+Produto solicitado: [Código / Nome do Item / Valor]
+Total de diferença a ser paga pelo cliente: [XXXX]
+Tipo de entrega: Rápida/Programada - Valor da Entrega: XXXX
+Forma de pagamento da diferença: [Dinheiro / Cartão POS]
+Dia/Horário para a entrega:
+Telefone/E-mail:
+Registro no U-Bots:
+Tipo de Ticket: Troca de Item
+Time de Atendimento: Nível 2
+Status: Aberto
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+--------
+
+
+
+
+70065829972 
+
+
+CASSIO MANOEL LOPES DE QUADROS 
+
+
+19/03/1972 
+
+49 991054898 
+
+
+quadrosfb@hotmail.com 
+
+
+
+
+Cliente (CASSIO), deseja cancelar pedido devido [Loja não tinha o produto].
+Chave PIX: 70065829972
+Data do Pagamento:	12/07/2025 - 12:17h
+Valor:	R$ 41.99
+Número do Pedido: 319286813
+Forma de pagamento do Pedido: PIX
+Status: [Não Entregue]
+Telefone/E-mail:	49 991054898 / quadrosfb@hotmail.com 
+
+ 
+Obs.: O status no omni está como entregue, mas o cliente afirma que não retirou o produto por que não havia no estoque.
+
+
+
+F Registro no U-Bots:
+Tipo de Ticket: Cancelamento PIX
+Motivos de Cancelamentos: [incluir o motivo mais adequado informado pelo cliente]
+Times de Atendimento: BKO PIX
+Status Ticket: Aberto
+
+
+
+
+
+----------------------
+
+08071222976
+
+Vanessa pryjmak docs
+11/12/1999
+41997010544
+Vanessapryjmak1@gmail.com
+Paulo zillioto, 85
+Curitiba
+80740310 
+
+
+
+
+14/07/2025 18:46:22
+
+
+
+
+Cliente (Vanessa) informa que não recebeu seu pedido, verifico sistema e consta Finalizado/Entregue.
+Pedido: 319693160
+Informar data efetiva da entrega: [14/07/2025 18:46:22]
+Endereço confirmado está [correto].
+Observação: [Foi enviado uma mensagem via teams para a loja]
+Telefone/E-mail:	41997010544 / Vanessapryjmak1@gmail.com
+
+
+
+F Registro no U-Bots:
+Tipo de Ticket: Pedido Finalizado Sem entrega
+Time de Atendimento: Nível 2
+Status Ticket: Aberto 
+
+
+
+
+
+
+------------
+
+
+Cliente (DENISE ), informa que recebeu pedido com item/produto errado.
+Pedido:	319623695
+Item correto: Faltou o produto CONDICIONADOR BABY DOVE HIDRATAÇÃO ENRIQUECIDA CABELOS CLAROS 200ML código 838550
+Horário para entrega:	14/07/2025 22:00:00
+Telefone / e-mail:	48 991572292 / Diblasiolara92@gmail.com 
+
+ 
+Observação: [cliente informa que o produto recebido está fechado/lacrado]
+F Registro no U-Bots:
+Tipo de Ticket: Erro de Separação
+Time de Atendimento: Nível 2
+Status: Aberto
+
+
+
+
+
+
+716.948.161-84
+48 991572292
+Diblasiolara92@gmail.com 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+--------------------
+
+
+040.912.870-85
+Ana caroline burger londero
+26.09.2001
+55981412609
+Rua sargento floriano carrion 105,ap 401
+
+
+
+
+
+Cliente (Ana) reclama da entrega em atraso, verificado pedido está atrasado.
+Pedido: 319551043
+Data e horário para entrega:	14/07/2025 18:00:00
+Endereço completo e ponto de referência:	Rua sargento floriano carrion 105,ap 401
+Telefone/E-mail:	55981412609 / anaburger89@yahoo.com
+
+
+
+
+
+F Registro no U-Bots:
+Tipo de Ticket: Atraso na Entrega
+Time de Atendimento: Nível 2
+Status Ticket: Aberto
+
+
+
+
+-------------------------
+
+pedido 319663841
+
+
+
+05448465919 
+
+
+Ricardo Augusto nisiide 
+
+
+19/07/1987 
+
+45998030133 
+
+
+Av Iguaçu 1325 apto 305-b 80250190 
+
+
+Cliente (Ricardo), deseja alterar endereço do pedido 319663841.
+Envio tele entrega, pedido ainda em loja. Endereço para o qual cliente quer a entrega:
+CEP:	80250190 
+Rua:	Av Iguaçu  
+Número:	1325	
+Complemento:	apto 305-b 80250190 
+Bairro:	Rebouças
+Cidade:	Curitiba
+Estado:	Paraná (PR)
+Telefone/e-mail:	45998030133 / rnisiide@gmail.com
+
+
+
+
+F Registro no U-Bots:
+Tipo de Ticket: Endereço Errado
+Times de Atendimento: Nível 2
+Status Ticket: Aberto
+
+
+
+
+Endereço de entrega
+
+R. LOTHARIO BOUTIN, 220 - BL 5 AP 304-
+CURITIBA - PR
+
+
+------------------
+
+
+03752075031
+Luiza Fortes Assoni Dullius Fontanella
+
+
+15/10/1999
+51993196466
+Av padre cacique 220, ap 107
+
+E-mail: luizaffontanella@gmail.com 
+
+
+
+--------------
+
+
+Ana Glória Queiroz Vieira
+06925817150
+24/03/2000 
+
+
+Cliente (Ana) reclama da entrega em atraso, verificado pedido está atrasado.
+Pedido: 311869395
+Data e horário para entrega:	13/06/2025 14:39:00
+Endereço completo e ponto de referência:	Rua Dário Alves de Paiva número 1510 setor central 
+Telefone/E-mail:	64 99230 2205 / anaqueirozv@gmail.com 
+
+
+
+
+F Registro no U-Bots:
+Tipo de Ticket: Atraso na Entrega
+Time de Atendimento: Nível 2
+Status Ticket: Aberto
+
+
+
+
+
+------------------------
+
+
+805.523.660-72
+Mariana Bandeira de Oliveira Velloso
+03/05/1979
+mariana.velloso@gmail.com
+(51) 993068378 
+
+Cliente (Mariana) informa que não recebeu seu pedido, verifico sistema e consta Finalizado/Entregue.
+Pedido: 319492382 
+Endereço confirmado está [correto].
+
+
+Obs.: Consta como finalizado 14/07/2025 13:15:02, durante o preenchimento do protocolo a entrega foi feita.
+
+
+F Registro no U-Bots:
+Tipo de Ticket: Pedido Finalizado Sem entrega
+Time de Atendimento: Nível 2
+Status Ticket: Aberto
+
+
+319492382 
+
+O protocolo é 2881757
+
+-------------
+
+Cliente (CRISTINA ) entra em contato para verificar entrega de pedido, verificado que o pedido está dentro do prazo de entrega.
+Pedido: 319298240
+Data e horário para entrega:	12/07/2025 14:09:00
+
+Obs.: Cliente ligou para informar que o produto estava com status reagendado, mais havia sido entregue.
+
+
+
+F Registro no U-Bots:
+Tipo de Ticket: Acompanhar Entrega do Meu Pedido
+Time de Atendimento: Suporte
+Status Ticket: Fechado
+
+
+86094572904
+
+
+
+
+
+
+
+------------------
+
+Cliente (Jacqueline), informa que recebeu pedido com item/produto errado.
+Pedido:	319330982
+Item correto:	WEGOVY 2,4MG SEMAGLUTIDA 3ML + 4 AGULHAS GELADEIRA
+Horário para entrega:	12/07/2025 16:29:00
+Telefone / e-mail:	(43) 99969-0659 / (43) 99969-0659
+
+
+Obs.: Cliente afirma: "Ao recebermos a encomenda, verificamos que a medicação não estava na caixa, apenas a bula e as agulhas."
+
+
+F Registro no U-Bots:
+Tipo de Ticket: Erro de Separação
+Time de Atendimento: Nível 2
+Status: Aberto
+
+
+
+
+Jacqueline Cristiane dos Santos
+02172503940
+04/09/1974 
+
+weshiley.francesco@ufpr.br
+(43) 99969-0659
+
+
+Obs.: Cliente afirma: "Ao recebermos a encomenda, verificamos que a medicação não estava na caixa, apenas a bula e as agulhas."
+
+
+
+
+
+
+---------------
+cancelar
+
+Sandro Figueiredo Schmitz 
+
+
+62477099000 
+
+gauchoschmitz@hotmail.com
+(53) 98136-1134
+15/11/1971 
+
+
+Cliente (Sandro), deseja cancelar pedido devido [Não retirou o produto].
+Forma de pagamento do Pedido: Pagamento Online
+Pedido: 319343647
+Valor: R$ 40.28
+Número do Cartão (520048 / 7744):
+Telefone/E-mail:	(53) 98136-1134 / gauchoschmitz@hotmail.com
+Status: [Não Entregue]
+
+
+
+
+F Registro no U-Bots:
+
+Tipo de Ticket: Cancelamento
+Motivos de Cancelamentos: [incluir o motivo mais adequado informado pelo cliente]
+Times de Atendimento: Nível 2
+Status Ticket: Aberto
+
+
+
+------------------
+cancelar
+
+maide@ienh.com.br
+(51) 98932-3925
+
+Maide Verdum da Silva
+02141152089
+11/091987 
+
+Cliente (Maide), deseja cancelar pedido devido [Não tem no estoque].
+Forma de pagamento do Pedido: Pagamento Online
+Pedido: 319380274
+Valor: R$ 53.99
+Número do Cartão (6 primeiros / 4 últimos dígitos):
+Telefone/E-mail:	(51) 98932-3925 / maide@ienh.com.br
+Status: [Não Entregue]
+
+
+
+F Registro no U-Bots:
+Tipo de Ticket: Cancelamento
+Motivos de Cancelamentos: [incluir o motivo mais adequado informado pelo cliente]
+Times de Atendimento: Nível 2
+Status Ticket: Aberto
+
+
+-------------
+
+
+Fiz um pedido com entrega agendada para hoje das 9:00 às 14:00 
+
+20:00
+O pedido não chegou 
+
+
+
+
+Monique Bonancio
+059165959-05
+04/04/1986 
+
+
+
+Cliente (Monique) reclama da entrega em atraso, verificado pedido está atrasado.
+Pedido: 318693014
+Data e horário para entrega:	12/07/2025 14:00:00
+Endereço completo e ponto de referência:	 R. FULVIO MORGANTI, 669 - Ap 111-
+SAO PAULO
+Telefone/E-mail:	(47) 96588-5372 / mobonancio@hotmail.com
+
+Obs.: Cliente está ciente do atraso devido a loja estar aguardando remessa cd, tentei contato com a loja, mas não tive resposta, a cliente quer ser informada quando houver alguma informação da entrega.
+
+mobonancio@hotmail.com
+(47) 96588-5372
+F Registro no U-Bots:
+Tipo de Ticket: Atraso na Entrega
+Time de Atendimento: Nível 2
+Status Ticket: Aberto
+
+
+
+
+
+-------------------
+
+47997480971
+elisa-costa@outlook.com
+
+Rua: Coronel Vieira, 2275. Jardim Iririú.
+
+
+
+
+
+
+
+
+
+
+
+Elisa cidral da Costa Godinho 
+
+
+09299027935 
+
+
+
+
+Cliente (Elisa), informa que fez pedido 319315179 e a filial 435 está fechada.
+Observação: A cliente não consegue retirar os produtos porque a filial está fechada, gostaria de retirar em outra loja porque precisa com urgência de alguns produtos.
+Telefone/E-mail:	47997480971 / Rua: Coronel Vieira, 2275. Jardim Iririú.
+
+F Registro no U-Bots:
+Tipo de Ticket: Filial Fechada
+Times de Atendimento: Nível 2
+Status Ticket: Aberto
+
+
+
+
+
+
+
+--------------
+
+09299027935 
+
+
+
+Elisa cidral da Costa Godinho 
+
+09299027935 
+
+
+19/01/1994 
+
+
+
+
+Meu novo número é 997480971 
+67676103053
+
+67676103053 
+
+Cliente (Elisa) entra em contato para verificar entrega de pedido, verificado que o pedido está dentro do prazo de entrega.
+Pedido: 319292466
+Data e horário para entrega:	12/07/2025 22:00:00
+
+F Registro no U-Bots:
+Tipo de Ticket: Acompanhar Entrega do Meu Pedido
+Time de Atendimento: Suporte
+Status Ticket: Fechado
+
+
+---------------
+
+
+Felipe Escouto dos Santos Nascimento
+014.474.620-41
+11/04/1998 
+
+
+
+Cliente (Felipe), informa que recebeu pedido com produto [avariado]
+Pedido:
+Código e Nome do Produto:	119302 / TADALAFILA 20MG 4 COMPRIMIDOS REVESTIDOS NEO QUIMICA GENERICO
+Detalhe do item recebido: [Cliente afirma que a caixa veio lacrada sem o medicamento e a bula dentro da caixa]
+Telefone/E-mail:51989636042 / felipe.s@edu.pucrs.br 
+Endereço: rua sao francisco, 39, santana, poa 
+
+
+Obs.: Cliente retirou o medicamento na loja, mas não pode retornar a loja e quer que seja feita uma tele entrega.
+
+Telefone / e-mail:
+F Registro no U-Bots:
+Tipo de Ticket: Produto Avariado
+Time de Atendimento: Nível 2
+Status: Aberto
+
+
+
+
+-------------
+
+Olá, sou a Rebeca, gostaria de cancelar esse pedido código 319302281 
+
+Rebeca Pedroso Barbosa
+84968729049
+17/10/1998 
+
+rebecapedrosobarbosa@gmail.com
+51989388130 
+
+
+Cliente (Rebeca), deseja cancelar pedido devido [Pedido não foi entregue].
+Número do Pedido: 319302281
+Forma de pagamento do Pedido: Dinheiro
+Telefone/E-mail:	51989388130 / rebecapedrosobarbosa@gmail.com
+Status: [Não Entregue] 
+
+
+F Registro no U-Bots:
+Tipo de Ticket: Cancelamento
+Motivos de Cancelamentos: [incluir o motivo mais adequado informado pelo cliente]
+Times de Atendimento: Nível 2
+Status Ticket: Aberto/Fechado
+
+------------------
+
+Velci Appel Parise 
+
+
+91205093087 
+
+
+27/01/1957 
+
+
+https://acrobat.adobe.com/id/urn:aaid:sc:VA6C2:b622de4d-d92d-434e-a4d5-bf79f950f640
+
+
+
+
+Cliente (Velci) informa que não recebeu seu pedido, verifico sistema e consta Finalizado/Entregue.
+Pedido: 319334492
+Informar data efetiva da entrega: [12/07/2025 17:10:00]
+Endereço confirmado está [correto].
+Observação: [Enviei mensagem via teams]
+Telefone/E-mail:	(51) 98409-3772 / appelvelci@gmail.com
+
+Obs.: A cliente possui um receita online com token.
+
+
+
+
+
+F Registro no U-Bots:
+Tipo de Ticket: Pedido Finalizado Sem entrega
+Time de Atendimento: Nível 2
+Status Ticket: Aberto
+
+
+
+
+
+
+
+
+
+
+
+
+
+Cliente (Giana) informa que não recebeu seu pedido. No sistema consta:CLIENTE AUSENTE.
+Cliente deseja reagendar seu pedido.
+Pedido nº 319357759 reagendado para entrega no dia XX e horário XX no OnHere.
+Endereço completo e ponto de referência:	Osvaldo França Júnior, 15 
+Telefone/E-mail:(51) 99741-2317 / gianavasconcellos@gmail.com
+
+
+
+gianavasconcellos@gmail.com
+(51) 99741-2317
+
+F Registro no U-Bots:
+Tipo de Ticket: Reagendar Entrega
+Time de Atendimento: Suporte
+Status Ticket: Fechado
+
+
+
+
+
+pedido 319357759 
+
+
+Giana Barbosa Vasconcellos
+82582270091
+25/04/1985 
+
+
+
+
+
+
+
+
+
+
+
+
+
+-------------------
+
+
+Valene pérola orione 
+
+
+53637160110 
+
+
+16/07/1971 
+
+
+
+319278752 
+
+
+valene.orione@hotmail.com
+(48) 99606-7981
+
+
+Cliente (Valene), deseja cancelar pedido devido [A loja não aceitou a receita].
+Forma de pagamento do Pedido: Pagamento Online
+Pedido: 319278752
+Valor: R$ 1229.32
+Número do Cartão (4998 18 8984 ):
+Telefone/E-mail:	(48) 99606-7981 / valene.orione@hotmail.com
+Status: [Não Entregue]
+
+
+
+F Registro no U-Bots:
+Tipo de Ticket: Cancelamento
+Motivos de Cancelamentos: [incluir o motivo mais adequado informado pelo cliente]
+Times de Atendimento: Nível 2
+Status Ticket: Aberto
+
+
+
+
+
+
+
+------------
+
+Cliente (Leandro), entra em contato referente ao pedido [Seller (FARMACIAS APP)].
+Sinalizou: [atraso na entrega].
+Nº Pedido na plataforma OmniAlô: 319236532
+CPF (88969207953):
+E-mail (erpfapp@fapp.com.br):
+Telefone ou WhatsApp:	47991158975 
+
+
+F Registro no U-Bots:
+Tipo de Ticket: [incluir a natureza conforme a situação do contato feito pelo cliente]
+Times de Atendimento: Marketplace Out
+Status Ticket: Aberto
+
+
+Leandro Acedo Pitocco 
+
+
+88969207953 
+
+
+18/12/1974 
+
+
+
+
+
+
+
+
+---------------------
+
+
+
+Lidiane Wattes Ceroni
+99664305049
+12/06/81 
+
+
+
+Cliente (Lidiane) solicita autorizar retirada balcão por outra pessoa.
+Ciente que será repassada a autorização de retirada de pedido por terceiros para a loja.
+Pedido: 319348451
+Nome do Cliente: Lidiane Wattes Ceroni
+Nome de quem retira:Gerson Pinheiro Ramos 
+CPF autorizado a retirar o pedido: 80934927049 .
+
+
+F Registro no U-Bots:
+Tipo de Ticket: Retirada Balcão
+Motivo do Contato: Autorizar terceiros a retirar
+Time de Atendimento: Nível 2
+Status Ticket: Aberto
+
+
+
+Gerson Pinheiro Ramos 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+780.821.702-63 
+
+
+
+Veronica Avelar Machado 
+
+
+15/10/1982 
+
+
+
+---------------
+
+cpf 00770898041
+
+
+pedido 319229337 
+
+
+
+Elisa Oliveira de Borba 
+
+
+22/10/85 
+
+
+Elisajonatas7@gmail.com 
+
+
+
+
+51 981594572 
+
+
+
+Cliente (Elisa), solicitou troca do item [FRALDA HUGGIES SUPREME CARE XG MAX 82 UNIDADES] pelo motivo [Tamanho errado]. Pedido: [319229337]
+Ciente solicitou que a troca seja realizada por entrega, ciente da cobrança da taxa de entrega.
+Cliente informa que o produto está fechado/lacrado.
+Informe abaixo se terá valor de diferença entre os produtos para ser realizada a troca:
+Produto recebido: [92759 FRALDA HUGGIES SUPREME CARE XG MAX 82 UNIDADES R$105.99]
+Produto solicitado: [92760 FRALDA HUGGIES SUPREME CARE XXG MAX 80 UNIDADES R$105.99]
+Total de diferença a ser paga pelo cliente: [R$0,00]
+Tipo de entrega: Programada
+Forma de pagamento da diferença: [Dinheiro / Cartão POS]
+Dia/Horário para a entrega: 12/07/25 das 18h às 22h
+Telefone/E-mail:	51 981594572 / Elisajonatas7@gmail.com 
+
+
+
+
+Registro no U-Bots:
+Tipo de Ticket: Troca de Item
+Time de Atendimento: Nível 2
+Status: Aberto
+
+
+
+
+
+92759 FRALDA HUGGIES SUPREME CARE XG MAX 82 UNIDADES R$105.99
+
+
+
+Rua Washington Luiz 302, B. Presidente em Imbé 
+
+
+95625-000 
+
+
+
+
+
+
+
+
+-----------------
+
+Pedido 319229337 
+
+
+ Huggies Xxg
+
+
+
+FRALDA HUGGIES SUPREME CARE HIPER XXG COM 54 UNIDADES
+100423
+
+
+
+
+
+-----------------
+Cliente (Emir) ciente de produto em falta.
+Aceitou envio do item/produto alternativo.
+Pedido: 309094094
+Enviar pedido entre (9) e (14) horas.
+
+Obs.: Cliente quer o receber o que foi encomendado no pedido, afirma que seu pedido foi cancelado.
+
+
+
+F Registro no U-Bots:
+Tipo de Ticket: Produto em Falta
+Código do Item em Falta: [incluir o código do item em falta]
+Nome do Item em Falta: [incluir nome do item em falta, se houver mais de um incluir nome ao lado e também quantidade] - retirar do sistema OmniAlô
+Time de Atendimento: Nível 2
+Status: Aberto
+
+
+Horário são paulo
+
+9 as 14 
+14 as 19
+18 as 23
+
+
+
+
+
+309094092
+309094094
+
+
+
+Cliente (Emir Dosani), entra em contato referente ao pedido [Seller (Lojas Rede)].
+Sinalizou: [atraso na entrega].
+Nº Pedido na plataforma OmniAlô: 309094092
+CPF (90071909893):
+E-mail (emir.dosani@gmail.com):
+Telefone ou WhatsApp:	5511914142037
+
+Obs.: A cliente prefere que a entrega seja feita na parte da manhã.
+
+
+F Registro no U-Bots:
+Tipo de Ticket: [incluir a natureza conforme a situação do contato feito pelo cliente]
+Times de Atendimento: Marketplace In N2
+Status Ticket: Aberto
+
+
+
+
+90071909893 
+
+Cpf: 90071909893
+Contacto: +5511914142037
+Nome: Emir Dosani
+Data de nascimento: 07/06/2000
+Email: emir.dosani@gmail.com 
+
+
+
+
+---------------
+
+09336553984 
+
+
+
+João Ary Passamani Sandri 
+
+20031996 
+
+
+
+44991115188 
+
+
+joaoary_ps@hotmail.com 
+
+
+Rua lapa 1670 
+
+
+Tapira pr 
+
+
+87830000 
+
+
+Cliente (João), deseja cancelar pedido devido [Desconto não aplicado].
+Forma de pagamento do Pedido: Pagamento Online
+Pedido: 319209498
+Valor: R$ 286.54
+Número do Cartão (6 primeiros / 5379 ):
+Telefone/E-mail:	44991115188 / joaoary_ps@hotmail.com 
+Status: [não registrado pela filial]
+
+
+
+F Registro no U-Bots:
+Tipo de Ticket: Cancelamento
+Motivos de Cancelamentos: [incluir o motivo mais adequado informado pelo cliente]
+Times de Atendimento: BKO
+Status Ticket: Aberto
+
+
+
+
+
+
+
+-------------------
+
+Cliente (Thaís), informa que fez pedido em loja.
+Cliente comprou em loja, mas foi vendido uma caixa de  METRONIDAZOL 250MG 20 COMPRIMIDOS PRATI GENERICO com 20 comprimidos, 
+mas na receita consta 28 comprimidos para tratamento com 2 comprimidos a cada 12h por 7 dias totalizando 28 dias.
+
+Pedido: 319166041
+Data e horário para entrega: 12/07/2025 13:00:00
+
+
+Obs.: A cliente ainda tem parte da medicação para receber em casa.
+
+
+
+F Registro no U-Bots:
+Tipo de Ticket: Pedido PIP (Recebe em Casa)
+Time de Atendimento: Suporte
+Status: Fechado
+
+
+319166041
+
+
+O número do pedido é esse. Data da compra 11/07/2025 
+
+Thaís Ferreira De Oliveira
+81672063000
+17/05/1984 
+
+51985344768 
+thaisgaston@gmail.com 
+
+
+
+
+
+
+
+---------------------
+
+
+
+
+
+
+
+
+
+Mariana Ramos Gonçalves
+CPF 009.892.000-60
+Nascimento 10/11/1996
+E-mail marianarg076@gmail.com
+Fone 54 99125-5706 
+
+
+metronidazol 250mg
+
+
+
+---------------
+
+
+
+
+
+
+Cliente (Thaís), informa que recebeu pedido com item/produto errado.
+Pedido:	319166041
+Item incorreto:
+Item correto:
+Horário para entrega:
+Telefone / e-mail:	51985344768 / thaisgaston@gmail.com 
+Observação: [cliente informa que o produto recebido está fechado/lacrado]
+
+
+
+F Registro no U-Bots:
+Tipo de Ticket: Erro de Separação
+Time de Atendimento: Nível 2
+Status: Aberto
+
+
+----------------------
+
+
+RODRIGO DA SILVA OLIVEIRA
+
+cpf 05581263914
+
+rodrigo.oliveira.fono@gmail.com
+(43) 99908-8167
+
+5543999088167 
+
+
+
+era pra esse pedido 319022600 já ter sido entregue, eu reagendei hoje de manhã
+
+
+pedido 319022600
+
+
+
+319022600 
+
+
+
+Cliente (RODRIGO) reclama da entrega em atraso, verificado pedido está atrasado.
+Pedido: 319022600
+Data e horário para entrega:
+Endereço completo e ponto de referência:	Ernani Lacerda de Athayde, 400 ap 101, ponto de referência Edifício Almeria 
+Telefone/E-mail:	5543999088167 / rodrigo.oliveira.fono@gmail.com
+
+F Registro no U-Bots:
+Tipo de Ticket: Atraso na Entrega
+Time de Atendimento: Nível 2
+Status Ticket: Aberto
+
+
+
+
+-------------------
+
+
+325.069.178-02 
+
+
+Camila Matias da Silva 
+
+29/03/1984
+
+11 994756767 
+
+
+Rua francisco jose da silva 287, apto 95 
+
+
+camila_ms2002@hotmail.com 
+
+
+
+
+Cliente (Camila) entra em contato para verificar entrega de pedido, verificado que o pedido está dentro do prazo de entrega.
+Pedido: 319151616
+Data e horário para entrega:	11/07/2025 23:00:00
+
+Obs.: O pedido está dentro do horário de entrega, mas cliente afirma que fez pedido às 16 hs, com prazo de entrega de 90 minutos.
+
+
+
+F Registro no U-Bots:
+Tipo de Ticket: Acompanhar Entrega do Meu Pedido
+Time de Atendimento: Suporte
+Status Ticket: Fechado
+
+
+
+
+
+
+
+
+-----------------
+Fernando
+
+
+
+59587520068 
+
+
+Fernando de Brida furlan 
+
+
+12/08 1974 
+
+
+
+Cep 9703200
+Av Paulo lauda 921
+Tancredo Neves
+Casa das rações 
+
+
+
+AV PAULO LAUDA, 921 (casa das raçoes) TANCREDO NEVES - SANTA MARIA - RS - 97032000
+
+
+
+Cliente (Fernando), deseja cancelar pedido devido [Não entregaram o produto].
+Forma de pagamento do Pedido: Pagamento Online
+Pedido: 318865750
+Valor: R$ 80.46
+Telefone/E-mail:	59587520068 / fernandoferragens@yahoo.com.br
+Status: [Não Entregue]
+
+
+
+F Registro no U-Bots:
+Tipo de Ticket: Cancelamento
+Motivos de Cancelamentos: [incluir o motivo mais adequado informado pelo cliente]
+Times de Atendimento: Nível 2
+Status Ticket: Aberto
+
+
+
+--------------------------
+04168841057 
+
+
+
+
+11112003 
+
+
+thuanemoraes2@gmail.com 
+
+
+51998105997 
+
+
+
+
+
+Rua da pedreira 1505 
+Casa 30 C5 
+
+
+
+
+Cliente (thuane) informa que não recebeu seu pedido. No sistema consta: ENDEREÇO ERRADO ou CLIENTE AUSENTE.
+Cliente deseja reagendar seu pedido.
+Pedido nº 319032383 reagendado para entrega no dia XX e horário XX no OnHere.
+Endereço completo e ponto de referência:	Rua da pedreira 1505 Casa 30 C5 
+Telefone/E-mail:	51998105997 / thuanemoraes2@gmail.com 
+
+F Registro no U-Bots:
+Tipo de Ticket: Reagendar Entrega
+Time de Atendimento: Suporte
+Status Ticket: Fechado
+
+
+
+
+
+
+---------------
+
+Cliente (Rodrigo), informa que recebeu pedido com item/produto errado.
+Pedido:	319137294
+Horário para entrega:	11/07/2025 17:28:00
+Telefone / e-mail:	54999316091 / rodrigo.brombatti@gmail.com 
+Observação: [cliente informa que o produto recebido está fechado/lacrado]
+
+
+Obs.: Enquanto cliente entrava em contato para dizer que os produtos entregues não eram dele, o motoboy retornou e entregou os corretos.
+
+
+F Registro no U-Bots:
+Tipo de Ticket: Erro de Separação
+Time de Atendimento: Nível 2
+Status: Aberto
+IMPORTANTE:
+Se pedido foi enviad
+
+
+
+
+
+
+
+
+
+--------------
+
+02825351016 
+
+
+Rodrigo dos Santos Brombatti 
+
+
+14/05/1992 
+
+
+
+rodrigo.brombatti@gmail.com 
+
+16:17
+54999316091 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+--------------
+
+Gabriela Garcia Hening 
+
+
+025.759.950-94 
+
+
+03/09/1991 
+
+
+
+
+
+#317736696 
+
+269.78 
+
+
+
+
+Rua Júlio de castilhoS 1021 
+
+Lenir schwantes 
+
+70262055015 
+
+14011973 
+
+
+
+
+
+
+
+
+
+
+
+
+
+------------------
+
+Cliente (Mateus), solicita alteração de e-mail.
+Nome Completo:	Mateus de Vargas
+CPF:	02003818065
+Data de Nascimento:	01/04/1990
+E-mail novo: mvargas.pessoal@gmail.com 
+Telefones:51993933702
+
+
+F Registro no U-Bots:
+Tipo de Ticket: Alteração de e-mail
+Time de Atendimento: Nível 2
+Status Ticket: Aberto
+
+
+
+
+
+
+02003818065
+Mateus de Vargas
+01/04/1990
+mvargas.pessoal@gmail.com 
+
+51993933702 
+
+
+
+
+
+
+
+
+---------------
+
+032.768.780-03 
+
+
+Roberta Wachholz 
+
+
+15/09/2003 
+
+
+
+
+Telefone: (53) 98107-1784
+E-mail: robertawachholz.rw@gmail.com
+Endereço: rua Paulo guilayn, 742 
+
+
+
+
+
+
+
+
+
+Cliente (Roberta), deseja cancelar pedido devido [Produto não tinha no estoque].
+Forma de pagamento do Pedido: Pagamento Online
+Pedido: 318689252
+Valor: R$ 78.99
+Número do Cartão (6 primeiros / 4267):
+Telefone/E-mail:	(53) 98107-1784 / robertawachholz.rw@gmail.com
+Status: [Não Entregue]
+
+
+F Registro no U-Bots:
+Tipo de Ticket: Cancelamento
+Motivos de Cancelamentos: [incluir o motivo mais adequado informado pelo cliente]
+Times de Atendimento: Nível 2
+Status Ticket: Aberto
+
+
+
+
+
+
+
+
+-------------------
+
+Pedido 319129989
+
+
+
+Gabriel martins curth 
+
+95065741034 
+
+
+
+
+55996065223 
+
+
+Rua jose do patrocinio 45 vila nova alegrete 
+
+
+Gmcurth@yahoo.com.br 
+
+
+
+
+
+
+
+Cliente (Gabriel), deseja cancelar pedido devido [Total de comprimidos que o cliente queria não pode ser vendido].
+Forma de pagamento do Pedido: Pagamento Online
+Pedido: 319129989
+Valor: R$ 187.15
+Número do Cartão (6 primeiros / 4 últimos dígitos):
+Telefone/E-mail:	Rua jose do patrocinio 45 vila nova alegrete / Gmcurth@yahoo.com.br 
+Status: [não registrado pela filial]
+
+
+
+
+F Registro no U-Bots:
+Tipo de Ticket: Cancelamento
+Motivos de Cancelamentos: [incluir o motivo mais adequado informado pelo cliente]
+Times de Atendimento: BKO
+Status Ticket: Aberto
+
+
+
+
+
+
+
+
+--------------------
+
+85986682068 
+
+
+
+Lahanna da Silva Ribeiro
+06/12/1997 
+
+
+51991836161
+Lahannas@gmail.com
+Plínio Brasil milano 2199 ao 211 
+
+
+
+Cliente (Lahanna), deseja cancelar pedido devido [Comprou com dosagem errada].
+Forma de pagamento do Pedido: Pagamento Online
+Pedido: 	319092170
+Valor: 	R$ 27.49
+Número do Cartão (498408  / 8706 ):
+Telefone/E-mail:	51991836161 / Lahannas@gmail.com
+Status: [Não Entregue]
+
+
+
+
+
+
+F Registro no U-Bots:
+Tipo de Ticket: Cancelamento
+Motivos de Cancelamentos: [incluir o motivo mais adequado informado pelo cliente]
+Times de Atendimento: Nível 2
+Status Ticket: Aberto
+
+
+
+
+
+
+
+
+n. Pedido nº 319092170 
+
+
+
+
+
+
+
+
+
+------------------
+
+00881867098 
+
+
+
+
+
+
+Cliente (LISIANE), solicitou informações referente ao vale troca.
+
+
+
+
+
+-------------
+
+JAYBERÊ QUINTÃO DE OLIVEIRA
+05751411153
+31/08/1952
+khyrah52@hotmail.com
+61982222980 
+
+
+
+Cliente (JAYBERÊ), solicita a devolução da taxa devido a atraso na entrega do pedido: 318981598
+
+Telefone/E-mail:61982222980 / khyrah52@hotmail.com
+
+
+Obs.: Pedido sendo tratado no protocolo 2874128 
+
+
+F Registro no U-Bots:
+Tipo de Ticket: Frete / Taxa de Entrega
+Times de Atendimento: Nível 2
+Status Ticket: Aberto
+
+Pedido 318981598 
+
+15:11
+
+
+
+
+--------------
+
+05831979903 
+
+
+Adriane Cataluna 
+
+
+18/06/1987 
+
+
+
+
+
+pedido 316781651
+
+
+
+45 991265378 
+
+adrianecataluna@gmail.com 
+
+
+Avenida comil 488 Veneza 
+
+
+
+Da rua sete de setembro 
+
+569	Cascavel	PR	Rua Sete de Setembro, 2704 - Sala 01
+
+
+
+
+
+
+Cliente (Adriane) solicita alterar filial de pedido com retirada balcão.
+Pedido original: 316781651 / Efetuada consulta de estoque no sistema [constam ] todos os itens do pedido
+na filial 569.
+Observação: [Foi para o nível 2]
+
+
+
+F Registro no U-Bots:
+Tipo de Ticket: Retirada Balcão
+Motivo do Contato: Cliente solicita retirar em outra filial
+Time de Atendimento: Nível 2/Suporte
+Status Ticket: Aberto/Fechado 
+
+
+
+
+
+
+
+
+
+
+
+
+------------------
+
+Thayna Dantas de Araújo
+
+10/01/1996 
+
+
+
+016.957.144-07 
+
+
+
+5498149-7853
+Dantas.thayna@hotmail.com
+Rua Piauí, 116 apto 101 Dutra Gramado/RS
+
+
+
+
+
+Cliente (Thayna) informa que não recebeu seu pedido, verifico sistema e consta Finalizado/Entregue.
+Pedido: 318814179
+Informar data efetiva da entrega: [09/07/2025 21:08:00]
+Endereço confirmado está [correto].
+Observação: [registrar informações se conseguiu contato com loja / se resolvido ou não]
+Telefone/E-mail:	5498149-7853 / Dantas.thayna@hotmail.com
+
+
+F Registro no U-Bots:
+Tipo de Ticket: Pedido Finalizado Sem entrega
+Time de Atendimento: Nível 2
+Status Ticket: Aberto 
+
+
+
+
+
+
+
+
+------------------
+
+
+Robson da Silva Reis 
+
+
+05 05 1983 
+
+
+009.141.289-73 
+
+
+
+
+
+
+
+
+
+-----------------
+
+
+Rua Uruguai, 905 ap 21 cep 99010110, centro 
+
+
+Pedido 318827160 
+
+
+
+96111453068 
+
+
+
+
+Ádamo Block Azambuja dos Santos, 18/12/1979 
+
+
+
+Cliente (Ádamo) informa que não recebeu seu pedido. No sistema consta: ENDEREÇO ERRADO
+Cliente deseja reagendar seu pedido.
+Endereço completo e ponto de referência:	Rua Uruguai, 905 ap 21 cep 99010110, centro 
+Telefone/E-mail:	(54) 99932-8200 / adamobas@yahoo.com.br
+
+Obs.: Cliente ligou alegando que entregaram no endereço errado, mas logo depois recebeu o pedido.
+
+
+
+F Registro no U-Bots:
+Tipo de Ticket: Reagendar Entrega
+Time de Atendimento: Suporte
+Status Ticket: Fechado
+
+
+
+
+
+---------------
+
+
+Cliente (Isabella) reclama da entrega em atraso, verificado pedido está atrasado.
+Pedido: 318477765
+Data e horário para entrega:	08/07/2025 22:00:00
+Endereço completo e ponto de referência:	Quintino Bocaiuva 996, Bottega Del Mare Loja e restaurante 
+Telefone/E-mail:	51- 998070152 / isascatto10@gmail.com
+
+
+
+F Registro no U-Bots:
+Tipo de Ticket: Atraso na Entrega
+Time de Atendimento: Nível 2
+Status Ticket: Aberto
+
+
+
+
+
+
+CPF : 28873661068
+Isabella Scattolin
+01/07/1953
+51- 998070152
+Algum dado mais você precisa ??? 
+
+
+
+
+
+
+Cliente (Nome) solicita alterar filial de pedido com retirada balcão.
+Pedido original: XXXXXXXXX / Efetuada consulta de estoque no sistema [constam / não constam] todos os itens do pedido
+na filial XXX.
+Observação: [informe se gerou pedido, ou se direcionou para N2 (neste caso informar melhor contato do cliente se
+necessário for contatá-lo)]
+F Registro no U-Bots:
+Tipo de Ticket: Retirada Balcão
+Motivo do Contato: Cliente solicita retirar em outra filial
+Time de Atendimento: Nível 2/Suporte
+Status Ticket: Aberto/Fechado 
+
+
+
+
+
+--------------------
+
+Atendimento é relativo à nf519339 
+
+
+Cpf 55080154004 
+
+Joceanetrapp@hotmail.com 
+
+19:56
+51 998973507 
+
+
+
+Cliente (ILGA TRAPP DA SILVA), formaliza reclamação referente de atendimento [Alô Panvel / SAC].
+Atendente: Karoline  / Informar nº do Pedido ou Ticket: 318776714
+
+(Qual seria a reclamação?)
+Minha mãe é beneficiária do governo e no mês retiramos 120 fraldas, sendo 40 fraldas ou 05 pacotes a cada 10 dias 
+A atendente Karoline fez a entrega de 04 e ainda teimou que estava correto 
+Consta nesta NF 04 pacotes de 8 fraldas G, totalizando 32 
+(Quantas fraldas a senhora recebeu?)
+4 pacotes com 8 unidades 
+32 fraldas 
+Deveria ser 5 pacotes, a cada 10 dias 
+O que soma as 120 subsidiadas pelo governo 
+
+Telefone/E-mail cliente: 	51 998973507 / Joceanetrapp@hotmail.com 
+
+
+Ticket de atendimento:
+
+
+F Registro no U-Bots:
+Tipo de Ticket: Reclamação de Atendimento
+Time de Atendimento: BKO
+Status: Aberto
+
+
+
+
+Cliente (ILGA TRAPP DA SILVA), formaliza reclamação de atendimento na filial 20 / Endereço: Avenida João Pessoa, 1831 – Loja 1A
+
+(Qual seria a reclamação?)
+Minha mãe é beneficiária do governo e no mês retiramos 120 fraldas, sendo 40 fraldas ou 05 pacotes a cada 10 dias 
+A atendente Karoline fez a entrega de 04 e ainda teimou que estava correto 
+Consta nesta NF 04 pacotes de 8 fraldas G, totalizando 32 
+(Quantas fraldas a senhora recebeu?)
+4 pacotes com 8 unidades 
+32 fraldas 
+Deveria ser 5 pacotes, a cada 10 dias 
+O que soma as 120 subsidiadas pelo governo 
+
+
+Telefone/E-mail cliente:	51 998973507 / Joceanetrapp@hotmail.com 
+
+
+
+
+
+Ticket de atendimento:
+F Registro no U-Bots:
+Tipo de Ticket: Reclamação de Atendimento
+Time de Atendimento: BKO
+Status: Aberto
+
+
+
+
+
+
+
+
+
+----------------
+31608434087 
+
+
+Eliana Duarte Ehlers
+17/11/1951 
+
+18:30
+Por favor, confirme para mim seu telefone, e-mail e endereço completo? 
+
+
+18:34
+Enviada por Jonathan Souza da Silva
+51980569220
+elianaehlers@gmail.com
+Rua Francisco Petuco, 45 804B2 
+
+
+
+Cliente (Eliana), deseja cancelar pedido devido [Não vai poder buscar os produtos].
+Forma de pagamento do Pedido: Pagamento Online
+Pedido: 318771257
+Valor: R$ 81.42
+Número do Cartão (6 primeiros / 4 últimos dígitos):
+Telefone/E-mail:	51980569220 / elianaehlers@gmail.com
+Status: [Não Entregue]
+
+
+
+F Registro no U-Bots:
+Tipo de Ticket: Cancelamento
+Motivos de Cancelamentos: [incluir o motivo mais adequado informado pelo cliente]
+Times de Atendimento: Nível 2
+Status Ticket: Aberto
+
+
+
+
+
+
+
+
+
+
+
+Cliente (Eliana) solicita alterar filial de pedido com retirada balcão.
+Pedido original: 318771257 / Efetuada consulta de estoque no sistema [constam / não constam] todos os itens do pedido
+na filial XXX.
+Observação: [informe se gerou pedido, ou se direcionou para N2 (neste caso informar melhor contato do cliente se
+necessário for contatá-lo)]
+
+
+
+
+F Registro no U-Bots:
+Tipo de Ticket: Retirada Balcão
+Motivo do Contato: Cliente solicita retirar em outra filial
+Time de Atendimento: Nível 2/Suporte
+Status Ticket: Aberto/Fechado 
+
+
+
+------------------
+
+Pedido
+
+#318752775 
+
+17:46
+01785763016 
+
+
+
+Nome: Lariana Stefanello 
+
+17:51
+DN 30/11/1988 
+
+
+
+47997491938 
+
+17:57
+E-mail larianastefanello@gmail.com 
+
+17:57
+Endereço Rua São Paulo,1196 /apto 1002 
+
+17:57
+CEP 89012000 
+
+17:57
+Blumenau SC
+
+
+
+
+Cliente (Lariana), deseja cancelar pedido devido [solicitado retirada na loja, para estar disponível em 30 minutos e já faz 2 h e ainda consta em preparação].
+Forma de pagamento do Pedido: Pagamento Online
+Pedido: 318752775
+Valor: R$ 50.66
+Número do Cartão (5200 / 6671 ):
+Telefone/E-mail:	47997491938 / larianastefanello@gmail.com 
+Status: [Não Entregue]
+
+Tipo de Ticket: Cancelamento
+Motivos de Cancelamentos: [incluir o motivo mais adequado informado pelo cliente]
+Times de Atendimento: Nível 2
+Status Ticket: Aberto
+
+
+
+
+
+
+-------------------
+Gostaria de alterar meu pedido 
+
+
+084.027.229-46 
+
+
+
+
+Leandro luis zaparoli 
+
+
+01/07/1992 
+
+Rua São Gonçalo 311, Jardim iririu, 
+
+
+
+
+
+Cliente (Leandro), solicitou troca do item [FRALDA PAMPERS PANTS PREMIUM CARE XXG COM 60 UNIDADES] pelo motivo [XXXX]. Pedido: [XXXX]
+Ciente solicitou que a troca seja realizada por entrega, ciente da cobrança da taxa de entrega.
+Cliente informa que o produto está fechado/lacrado.
+Informe abaixo se terá valor de diferença entre os produtos para ser realizada a troca:
+Produto recebido: [110777 / FRALDA PAMPERS PANTS PREMIUM CARE XXG COM 60 UNIDADES / R$ 129.8]
+Produto solicitado: [Código / Fralda Pampers Pants Premium Care Jumbo Xg 96 Unidades / 177,90]
+Total de diferença a ser paga pelo cliente: [48,10]
+Forma de pagamento da diferença: [Cartão POS]
+
+
+
+Dia/Horário para a entrega:
+Telefone/E-mail:
+Registro no U-Bots:
+Tipo de Ticket: Troca de Item
+Time de Atendimento: Nível 2
+Status: Aberto
+
+
+
+
+
+
+------------------
+
+
+Preciso alterar o responsável pela retirada de uma compra feita pelo site 
+
+
+
+
+01059097931
+
+Rafael Melverstet Calixto, 20/05/1988
+
+
+Cliente (Rafael) solicita autorizar retirada balcão por outra pessoa.
+Ciente que será repassada a autorização de retirada de pedido por terceiros para a loja.
+Pedido: 318784307
+Nome do Cliente: Rafael Melverstet Calixto
+Nome de quem retira: 	João Vitor Cardoso Melverstet
+CPF autorizado a retirar o pedido: 137.460.009-12 
+
+
+
+
+F Registro no U-Bots:
+Tipo de Ticket: Retirada Balcão
+Motivo do Contato: Autorizar terceiros a retirar
+Time de Atendimento: Nível 2
+Status Ticket: Aberto
+
+
+
+João Vitor Cardoso Melverstet, 137.460.009-12 
+
+
+
+
+
+
+------------
+
+
+BELA
+
+Gostaria de cancelar meu pedido 
+
+
+
+
+
+01887013970 
+
+
+
+
+
+
+
+
+
+
+
+(Cancelamento PIX)
+
+Cliente (ISABELA), deseja cancelar pedido devido [motivo do cancelamento].
+Chave PIX:
+Data do Pagamento:	09/07/2025 - 12:19h
+Valor:	R$ 102.82
+Número do Pedido: 318703744
+Forma de pagamento do Pedido: PIX
+Status: [Não Entregue]
+Telefone/E-mail:	(48) 99966-8767 / (48) 99966-8767
+
+
+
+Tipo de Ticket: Cancelamento PIX
+Motivos de Cancelamentos: [incluir o motivo mais adequado informado pelo cliente]
+Times de Atendimento: BKO PIX
+Status Ticket: Aberto
+
+
+isabelakonellsilva@gmail.com
+(48) 99966-8767
+
+
+--------------
+
+
+
+Giselle
+
+
+318528863 
+
+
+
+
+027.793.939-98
+
+
+Cliente (GISELLE) informa que não recebeu seu pedido, verifico sistema e consta Finalizado/Entregue.
+Pedido: 318528863
+Informar data efetiva da entrega: [09/07/2025 15:39:00]
+Endereço confirmado está [correto].
+Telefone/E-mail:	(41) 99515-7584 / gisellecarolinedepauladerosso@gmail.com
+
+
+F Registro no U-Bots:
+Tipo de Ticket: Pedido Finalizado Sem entrega
+Time de Atendimento: Nível 2
+Status Ticket: Aberto 
+
+GISELLE CAROLINE DE PAULA
+02779393998
+gisellecarolinedepauladerosso@gmail.com
+(41) 99515-7584
+
+
+-----
+
+
+
+39362124068 
+
+
+
+Cliente (Claudio) solicita autorizar retirada balcão por outra pessoa.
+Ciente que será repassada a autorização de retirada de pedido por terceiros para a loja.
+Pedido: 318763084
+Nome do Cliente:  Claudio de Araújo Regis
+Nome de quem retira: Marcia Isaltina de souza Porto
+CPF autorizado a retirar o pedido: 57859213087.
+
+
+
+F Registro no U-Bots:
+Tipo de Ticket: Retirada Balcão
+Motivo do Contato: Autorizar terceiros a retirar
+Time de Atendimento: Nível 2
+Status Ticket: Aberto 
+
+
+
+
+
+
+
+39362124068 
+
+
+Claudio de Araújo Regis
+21 11 1964 
+
+Marcia Isaltina de souza Porto 
+
+
+57859213087 
+
+
+
+
+
+------------------
+
+
+Cliente (Aline) solicita fazer retirada balcão .
+Pedido: 317815558
+
+Obs.: Cliente irá fazer a retirada na loja.
+
+
+
+
+
+F Registro no U-Bots:
+Tipo de Ticket: Retirada Balcão
+Motivo do Contato: Autorizar terceiros a retirar
+Time de Atendimento: Nível 2
+Status Ticket: Aberto 
+
+
+
+
+
+
+02797284925
+Aline Pimenta Anselmo 
+
+
+Rua Anu Branco, 87. Portal das flores. Arapongas-PR 
+
+86701530 
+
+
+
+
+
+
+Cliente (Aline) informa que não recebeu seu pedido. No sistema consta: ENDEREÇO ERRADO
+Cliente deseja reagendar seu pedido.
+Pedido nº 317815558 reagendado para entrega no dia XX e horário XX no OnHere.
+Endereço completo e ponto de referência:	Rua Anu Branco, 87. Portal das flores. Arapongas-PR 
+Telefone/E-mail:	(43) 99993-8432 / alinepanselmo@hotmail.com
+
+Obs.: Informei a cliente que os estoques de monjaro e
+
+
+
+F Registro no U-Bots:
+Tipo de Ticket: Reagendar Entrega
+Time de Atendimento: Suporte
+Status Ticket: Fechado
+
+
+
+
+--------------
+
+08665691979 
+
+
+Jessica souza rocha
+16/04/1996 
+
+
+
+47999951412
+Mauricioienke26@gmail.com
+rua crux 209 Jardim paraíso 
+
+Cliente (Jessica) informa que não recebeu seu pedido, verifico sistema e consta Finalizado/Entregue.
+Pedido: 318576004
+Informar data efetiva da entrega: [08/07/2025 19:56:00]
+Endereço confirmado está [correto].
+Observação: [Enviei mensagem via teams para a loja]
+Telefone/E-mail:	47999951412 / Mauricioienke26@gmail.com
+
+
+
+F Registro no U-Bots:
+Tipo de Ticket: Pedido Finalizado Sem entrega
+Time de Atendimento: Nível 2
+Status Ticket: Aberto 
+
+
+
+
+
+--------------
+
+87573750030 
+
+Larissa Fernandes Rodrigues 
+
+
+
+10/09/2002 
+
+
+
+51998979916
+rodrigueslarissafernandes@gmail.com
+Av economista Nilo wulff 3577 
+
+
+
+
+
+
+(Cancelamento PIX)
+
+Cliente (Larissa), deseja cancelar pedido devido [Demora na entrega].
+Chave PIX:	87573750030
+Data do Pagamento:	08/07/2025 - 19:46h
+Valor:	R$ 23.18
+Número do Pedido: 318626316
+Forma de pagamento do Pedido: PIX
+Status: [Não Entregue]
+Telefone/E-mail:	51998979916 / Av economista Nilo wulff 3577 
+
+
+Tipo de Ticket: Cancelamento PIX
+Motivos de Cancelamentos: [incluir o motivo mais adequado informado pelo cliente]
+Times de Atendimento: BKO PIX
+Status Ticket: Aberto
+
+
+
+
+
+
+
+
+
+----------------
+
+92117120091 
+
+Carla Gabardo Reginato 
+
+
+04/10/76 
+
+
+
+
+
+
+
+Cliente (Carla) reclama da entrega em atraso, verificado pedido está atrasado.
+Pedido: 318623234
+Data e horário para entrega:	08/07/2025 20:31:00
+Endereço completo e ponto de referência:
+Telefone/E-mail:
+
+
+Obs.: Enquanto a cliente validava os dados do cliente, liguei para a loja na qual informou que o pedido foi entregue para a cliente.
+
+
+
+F Registro no U-Bots:
+Tipo de Ticket: Atraso na Entrega
+Time de Atendimento: Nível 2
+Status Ticket: Aberto
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+----------------
+
+
+Cliente (Asher), solicita alteração de e-mail.
+Nome Completo: Asher Ramos da Silva Figueira 
+CPF:	299.321.288-56 
+Data de Nascimento:	21/12/1981 
+
+Obs.: Email e telefone atualizados.
+
+
+
+Tipo de Ticket: Alteração de e-mail
+Time de Atendimento: Nível 2
+Status Ticket: Aberto
+
+
+
+CPF 29932128856 
+    
+
+11979887977 
+
+
+
+
+
+
+
+----------------
+
+08073710927 
+
+Kathulin Galuppo Tanan 
+
+
+16/08/1993 
+
+
+43998071332 
+
+
+kathulin@gmail.com 
+
+Rua Humberto de Campos 118 apto 302 
+
+Londrina-PR 
+
+
+
+
+
+Cliente (Kathulin) reclama da entrega em atraso, verificado pedido está atrasado.
+Pedido: 318612190
+Data e horário para entrega:	08/07/2025 19:49:00
+Endereço completo e ponto de referência:	Rua Humberto de Campos 118 apto 302 
+Telefone/E-mail:	43998071332 / kathulin@gmail.com 
+
+Obs.: Tentei fazer uma ligação pelo teams, mas não consegui contato.
+
+F Registro no U-Bots:
+Tipo de Ticket: Atraso na Entrega
+Time de Atendimento: Nível 2
+Status Ticket: Aberto
+
+
+
+
+
+
+
+
+
+----------------
+
+61351083015
+Jaime Weimer
+06.02.1969 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+(Cancelamento PIX)
+
+Cliente (Júlia), deseja cancelar pedido devido [Pedido aguardando remessa do cd].
+Chave PIX:	49700781810
+Data do Pagamento:	11/07/2025 13:30:00
+Valor:	R$ 26.27
+Número do Pedido: 	318605785
+Forma de pagamento do Pedido: PIX
+Status: [Não Entregue]
+Telefone/E-mail:	11988707234 / Julia.grandini@gmail.com 
+
+
+
+
+Tipo de Ticket: Cancelamento PIX
+Motivos de Cancelamentos: [incluir o motivo mais adequado informado pelo cliente]
+Times de Atendimento: BKO PIX
+Status Ticket: Aberto
+
+
+
+
+
+
+
+
+49700781810 
+
+
+
+Júlia Grandini 
+
+
+06/03/2003 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+--------------
+
+
+Cliente (Mariana) informou cobrança indevida no cartão de crédito. Localizada a cobrança no SITEF.
+Data da cobrança/Data do pedido:
+Pedido (se gerou no sistema): 318547022
+Valor: R$ 834.87
+Telefone/E-mail:	51999557097 / Froener.mf@gmail.com 
+
+
+Obs.: Cliente afirma que fez a compra, recebeu a tele entrega, mas a compra feita no cartão aparece como valor estornado.
+
+
+
+
+
+Ê Registro no U-Bots:
+Tipo de Ticket: Cobrança Indevida no Cartão de Crédito
+Time de Atendimento: BKO
+Status: Aberto
+
+02763638090
+Mariana fiuza froener
+08/08/1995
+51999557097
+Froener.mf@gmail.com 
+
+
+
+
+
+
+---------------------
+
+01317010027 
+
+
+
+arthur dos santos amaro da silveira 
+
+
+25/08/1995 
+
+
+
+
+a.amarodasilveira@gmail.com 
+
+
+53991360969 
+
+
+Cliente (arthur), solicita alteração de e-mail e telefone.
+Nome Completo:	arthur dos santos amaro da silveira 
+CPF:	01317010027 
+Data de Nascimento:	25/08/1995 
+Telefones: 53991360969
+
+
+Obs.: As alterações já foram feitas.
+
+
+
+
+
+
+
+F Registro no U-Bots:
+Tipo de Ticket: Alteração de e-mail
+Time de Atendimento: Nível 2
+Status Ticket: Aberto
+
+
+
+
+
+
+
+
+--------------
+
+Fiz uma compra ontem, deveria ter recebido até as 14hs 
+
+
+Status ainda em preparação 
+
+
+Segunda vez que isso acontece 
+
+
+Para prosseguir com sua solicitação/consulta, você poderia me informar o seu CPF, por favor? 
+
+
+318.415.938-85 
+
+
+Márcia da Silva Nascimento
+17/10/1983 
+
+11 970679017
+eme_marcia@hotmail.com
+Rua Eng Jorge oliva, 433 ap 42 
+
+
+Cliente (Márcia) reclama da entrega em atraso, verificado pedido está atrasado.
+Pedido: 318386968
+Data e horário para entrega:	08/07/2025 14:00:00
+Endereço completo e ponto de referência:	Rua Eng Jorge oliva, 433 ap 42 
+Telefone/E-mail:	11 970679017 / eme_marcia@hotmail.com
+
+
+
+
+F Registro no U-Bots:
+Tipo de Ticket: Atraso na Entrega
+Time de Atendimento: Nível 2
+Status Ticket: Aberto
+
+
+
+
+
+
+-------------
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+-------------
+
+
+
+Zelinda Bentinha Ribeiro 
+
+
+09/04/1975 
+
+
+Pedido: 305367887
+Não consegui retirar o zolpidem porque o atendente explicou-me que a receita estava vencida. Até agora não tive estorno do valor 
+
+
+
+
+48984190129 
+
+
+zelribeiro04@gmail.com 
+
+
+Rua Petúnia, 324 - Jardim Eldorado Palhoça 
+
+
+
+
+
+
+
+
+
+
+
+313170566
+
+
+
+
+
+
+Cliente (Zelinda), informa que deseja o estorno parcial devido [Receita não foi aceita para retirar o produto]
+Forma de pagamento do Pedido: Pagamento Online
+Pedido: 305367887 
+Medicamento: HEMITARTARATO ZOLPIDEM 10MG 30 CP REVESTIDOS NOVARTIS GENÉRICO B1 [não entregue]
+Número do Cartão (6 primeiros / 4 últimos dígitos):
+Telefone/E-mail:	48984190129  / zelribeiro04@gmail.com 
+
+
+
+
+
+
+
+
+
+F Registro no U-Bots:
+Tipo de Ticket: Receita
+Motivos de Contato do Cliente: [inserir o motivo de acordo com o informado em ligação]
+Time de Atendimento: Nível 2
+Status: Aberto
+
+
+Cliente (Zelinda), informa que deseja o estorno parcial devido [Receita não foi aceita para retirar o produto]
+Forma de pagamento do Pedido: Pagamento Online
+Pedido: 305367887
+Medicamento: HEMITARTARATO ZOLPIDEM 10MG 30 CP REVESTIDOS NOVARTIS GENÉRICO B1 [não entregue]
+Valor: R$34.23
+Número do Cartão (6 primeiros / 4 últimos dígitos):
+Telefone/E-mail:    48984190129 / zelribeiro04@gmail.com
+
+
+
+Cliente (Nome), deseja cancelar pedido devido [motivo do cancelamento].
+Forma de pagamento do Pedido: Pagamento Online
+Pedido: XXXXXXXX
+Valor: R$XXXX
+Número do Cartão (6 primeiros / 4 últimos dígitos):
+Autorização:
+Telefone/E-mail:
+Status: [Entregue/Não Entregue]
+
+
+
+
+
+028.347.920-54 
+
+
+
+
+Letícia Fernandes da Rocha 
+
+05/04/1992 
+
+
+51 99954-3212 
+
+
+Leticiafdr@hotmail.com 
+
+
+rua francisco ferrer 282 ap 201
+
+
+Cliente (Letícia) informa que não recebeu seu pedido. No sistema consta: CLIENTE AUSENTE.
+Cliente deseja reagendar seu pedido.
+Pedido nº 318543149 reagendado para entrega no dia XX e horário XX no OnHere.
+Endereço completo e ponto de referência: rua francisco ferrer 282 ap 201
+Telefone/E-mail:	51 99954-3212 / Leticiafdr@hotmail.com 
+
+
+F Registro no U-Bots:
+Tipo de Ticket: Reagendar Entrega
+Time de Atendimento: Suporte
+Status Ticket: Fechado
+
+
+
+
+
+--------------
+
+Pedido nro #305367887 
+
+
+
+80811094987 
+
+
+
+
+
+HEMITARTARATO ZOLPIDEM 10MG 30 CP REVESTIDOS NOVARTIS GENÉRICO B1
+
+875480
+
+Cliente (Nome), informa que aguarda pedido com receita.
+Pedido: XXXXXXXXX [entregue / não entregue]
+Medicamento: XXXXXXXXXXXXX
+Situação com a receita: [inserir motivo]
+Cliente enviou receita por e-mail: receita@grupopanvel.com.br: [Sim / Não, vai encaminhar]
+Contato com filial [Realizado / Não Realizado]
+Telefone/E-mail:
+F Registro no U-Bots:
+Tipo de Ticket: Receita
+Motivos de Contato do Cliente: [inserir o motivo de acordo com o informado em ligação]
+Time de Atendimento: Nível 2
+Status: Aberto
+
+
+
+---------------------------
+
+
+596.465.000-72 
+
+
+
+Cliente (Nome), informa que recebeu pedido com produto [avariado]
+Pedido:	318482033
+Código e Nome do Produto:	90430 / BATOM LÍQUIDO MATTE VULT SUPER FIX VERMELHO PROFUNDO 5ML
+Detalhe do item recebido: [lote Y335 validade 11/28]
+Horário para entrega:	08/07/2025 11:23:00
+Observação: [cliente informa que o produto recebido está fechado/lacrado]
+Telefone / e-mail:	51999516838 / simone@lckm.com.br
+
+
+
+
+
+F Registro no U-Bots:
+Tipo de Ticket: Produto Avariado
+Time de Atendimento: Nível 2
+Status: Aberto
+
+
+
+
+
+
+
+
+--------------
+
+135.816.270-00 
+
+
+02/07/45 
+
+
+656.919.200-06
+29/12/1971 
+
+
+tramontinlisi@gmail.com
+(51) 98019-6928 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+-----------
+
+51993914718 
+
+
+giovana.schwaab@outlook.com 
+
+
+Rua coronel sarmento
+1035
+Ap 804
+centro
+Gravatai 
+
+
+
+
+
+83805249004 
+
+
+Giovana Luísa Schwaab 
+
+
+19/06/1993 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+---------------
+
+Cliente (Ariel), entra em contato referente ao pedido [Seller (IFOOD.COM AGENCIA DE RESTAURANTES ONLINE S.A.)].
+Sinalizou: [devolução].
+Nº Pedido na plataforma OmniAlô: 318422904
+CPF (04599617059):
+E-mail (pachecomullerariel@gmail.com ):
+Telefone ou WhatsApp:	51995471140
+
+
+F Registro no U-Bots:
+Tipo de Ticket: [incluir a natureza conforme a situação do contato feito pelo cliente]
+Times de Atendimento: Marketplace Out
+Status Ticket: Aberto
+
+
+
+
+
+
+
+
+04599617059
+Ariel Pacheco Müller
+51995471140
+pachecomullerariel@gmail.com 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Cliente (Ariel), solicitou troca do item [BICO PARA MAMADEIRA AVENT ANTI-COLIC N4 COM 2 UNIDADES] pelo motivo [comprou errado]. Pedido: [318422904] realizado em loja.
+Ciente de que poderá efetuar a troca direto em uma loja mediante apresentação do cupom fiscal.
+Cliente informa que o produto está fechado/lacrado.
+
+
+
+Registro no U-Bots:
+Tipo de Ticket: Troca de Item
+Time de Atendimento: Suporte
+Status: Fechado
+
+
+
+
+
+
+
+04599617059
+Ariel Pacheco Müller
+51995471140
+pachecomullerariel@gmail.com 
+
+
+
+
+
+
+
+
+
+
+
+
+--------------------
+
+47812460010 
+
+
+
+Suria Cristiane Nunes de Liz 
+
+
+08/04/1967 
+
+Suria.liz@gmail.com
+51984747808 
+
+
+
+Rua Otávio Santos 410 ap 606
+
+
+
+
+
+Cliente (NOME) reclama da entrega em atraso, verificado pedido está atrasado.
+Pedido: XXXXXXX
+Data e horário para entrega:
+Endereço completo e ponto de referência:
+Telefone/E-mail:
+F Registro no U-Bots:
+Tipo de Ticket: Atraso na Entrega
+Time de Atendimento: Nível 2
+Status Ticket: Aberto
+
+
+
+
+
+
+
+
+Cliente (Suria) reclama da entrega em atraso, verificado pedido está atrasado.
+Pedido: 318400845
+Data e horário para entrega:	07/07/2025 20:13:00
+Endereço completo e ponto de referência:	Rua Otávio Santos 410 ap 606
+Telefone/E-mail:	51984747808 / Suria.liz@gmail.com
+
+Obs.: A cliente afirma que estava na residência esperando a entrega , e que avisou durante a compra que 
+o interfone estava estragado, logo o motoboy deveria ligar para o telefone da cliente.
+
+ 
+
+F Registro no U-Bots:
+Tipo de Ticket: Atraso na Entrega
+Time de Atendimento: Nível 2
+Status Ticket: Aberto
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+--------------------
+
+90295293187 
+
+
+Taíssa silva Granja Zempulski
+25/07/1980 
+
+
+(62)99606-9954
+taissa.granja@gmail.com 
+
+
+Rua neo Alves Martins, 1421 Ed. Mirante do inga apt.1501 
+
+
+Maringa-PR 
+
+
+
+Cliente (Taíssa), deseja cancelar pedido devido [atraso na entrega].
+Chave PIX:	902.952.931-87 
+Data do Pagamento:	07/07/2025 - 17:11h
+Valor:	R$ 35.61
+Número do Pedido: 318381062
+Forma de pagamento do Pedido: PIX
+Status: [Não Entregue]
+Telefone/E-mail:	(62)99606-9954 / taissa.granja@gmail.com 
+
+
+
+
+
+
+
+F Registro no U-Bots:
+Tipo de Ticket: Cancelamento PIX
+Motivos de Cancelamentos: [incluir o motivo mais adequado informado pelo cliente]
+Times de Atendimento: BKO PIX
+Status Ticket: Aberto
+
+
+
+
+
+Cliente (Taíssa) reclama da entrega em atraso, verificado pedido está atrasado.
+Pedido: 318381062
+Data e horário para entrega:	07/07/2025 19:11:00
+Endereço completo e ponto de referência:	Rua neo Alves Martins, 1421 Ed. Mirante do inga apt.1501 
+Telefone/E-mail:	(62)99606-9954 / taissa.granja@gmail.com 
+
+
+F Registro no U-Bots:
+Tipo de Ticket: Atraso na Entrega
+Time de Atendimento: Nível 2
+Status Ticket: Aberto
+
+
+
+
+
+
+
+
+
+--------------------
+
+Cliente (Matheus) reclama da entrega em atraso, verificado pedido está atrasado.
+Pedido: 318421503
+Data e horário para entrega:	07/07/2025 20:07:00
+Endereço completo e ponto de referência:	Alameda princesa izabel 1398 
+Telefone/E-mail:	(41) 99698-9022 / Matheusbernert@gmail.com 
+
+
+
+
+
+F Registro no U-Bots:
+Tipo de Ticket: Atraso na Entrega
+Time de Atendimento: Nível 2
+Status Ticket: Aberto
+
+
+
+
+
+
+05597045938 
+
+
+Matheus detzel bernert 
+
+
+16/07/1986 
+
+
+
+
+Matheusbernert@gmail.com 
+
+
+
+
+
+
+Cliente (NOME) reclama da entrega em atraso, verificado pedido está atrasado.
+Pedido: XXXXXXX
+Data e horário para entrega:
+Endereço completo e ponto de referência:
+Telefone/E-mail:
+F Registro no U-Bots:
+Tipo de Ticket: Atraso na Entrega
+Time de Atendimento: Nível 2
+Status Ticket: Aberto
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+--------------------------
+
+
+
+71386106020 
+
+
+
+
+
+318115422
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+---------------------
+
+
+07777289829 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+------------------
+
+Cliente (Ana) reclama da entrega em atraso, verificado pedido está atrasado.
+Pedido: 318309631
+Data e horário para entrega:	07/07/2025 18:00:00
+Endereço completo e ponto de referência:	Jardel filho 430 , bairro santo Inácio , Esteio
+Telefone/E-mail:	51 981633316 / anaelisaleite@yahoo.com.br 
+
+
+Tipo de Ticket: Atraso na Entrega
+Time de Atendimento: Nível 2
+Status Ticket: Aberto
+
+
+
+
+00389849030 
+
+
+
+
+Ana Elisa Pereira Leite 
+
+
+01/06/1983 
+
+
+
+51 981633316 
+
+
+anaelisaleite@yahoo.com.br 
+
+
+Jardel filho 430 , bairro santo Inácio , Esteio
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+------------------------------
+
+
+
+Eu fiz uma compra pelo site 
+
+
+Só q não tinha ninguém em casa na hora da entrega 
+
+
+Aí ali no site diz q tem q reagendar a entrega 
+
+
+Queria ver c tem como botar pra amanhã 
+
+
+
+
+cpf 02661509003
+
+Jonata Reinaldo Aguiar dos Santos 
+
+
+31/03/1995 
+
+
+51992465685 
+
+
+
+
+
+
+
+C der pra ser amanhã entre as 11:30 e 13 q é o horário que estarei em casa 
+
+
+
+
+Cliente (Jonata) informa que não recebeu seu pedido. No sistema consta: CLIENTE AUSENTE.
+Cliente deseja reagendar seu pedido.
+Pedido nº 318350183 reagendado para entrega no dia XX e horário XX no OnHere.
+Endereço completo e ponto de referência: R 55, 95 (Casa ) PARQUE ANTARTIDA - CAPAO DA CANOA - RS - 95555000
+Telefone/E-mail:	51992465685 / jonatatj31@gmail.com
+
+
+
+
+
+F Registro no U-Bots:
+Tipo de Ticket: Reagendar Entrega
+Time de Atendimento: Sup fechado
+
+
+
+
+
+
+
+
+
+
+---------------------------
+
+lopeskarina498@gmail.com
+(51) 98028-1899
+
+
+
+cpf 04955863078 
+
+
+
+
+
+Cliente (Nome), deseja cancelar pedido devido [Demora na entrega].
+Forma de pagamento do Pedido: Pagamento Online
+Pedido: 316989174
+Valor: R$141,25
+Telefone/E-mail:	(51) 98028-1899 / lopeskarina498@gmail.com
+Status: [Não Entregue]
+
+
+F Registro no U-Bots:
+Tipo de Ticket: Cancelamento
+Motivos de Cancelamentos: [incluir o motivo mais adequado informado pelo cliente]
+Times de Atendimento: Nível 2
+Status Ticket: Aberto
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+-----------
+
+Roberta
+
+Troca de carregador
+
+cpf 01692557009 
+
+
+-------------------
+
+
+
+
+
+Não chegou este item máscara de cílios 
+
+
+Que constrangimento eu ter q entrar em contato dois dias seguidos 
+
+
+Por causa disso 
+
+
+Pq não vou pagar um item que não recebi 
+
+Pode ser que tenha extraviado na viagem 
+
+
+Caído 
+
+
+Mas não recebi o item faltante 
+
+
+Fiz uma compra no aplicativo, veio faltando o item 877920 
+
+
+
+
+
+
+03511440050 
+
+
+03511440050
+Gabriela Aparecida Soldá 
+
+
+12/09/1994 
+
+
+gabrielasolda@hotmail.com 
+
+(54) 99234-4552 
+
+
+
+
+
+
+
+MÁSCARA MEGA CÍLIOS PANVEL MAKE UP 6G
+
+Código
+
+877920
+
+
+
+
+
+Cliente (Gabriela), informa que recebeu pedido com item/produto errado.
+Pedido:	317945556
+Item correto:	MÁSCARA MEGA CÍLIOS PANVEL MAKE UP 6G / 877920 Não foi entregue
+Horário para entrega:	05/07/2025 18:00:00
+Telefone / e-mail:	(54) 99234-4552 / gabrielasolda@hotmail.com 
+
+Obs.: Faltou produto na entrega.
+
+
+
+
+
+
+
+F Registro no U-Bots:
+Tipo de Ticket: Erro de Separação
+Time de Atendimento: Nível 2
+Status: Aberto
+
+
+
+
+
+
+
+
+
+
+
+
+
+------------------------
+
+cpf 03511440050 
+
+
+
+
+36680036020 
+
+
+
+CPF 455.149.330-91
+Fátima Beatriz Freitas de Oliveira
+DN 17/12/1967
+fatimabfyz@hotmail.com
+51 996831493 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+----------------------------
+
+
+cpf 81124279091 
+
+
+
+Leonardo Nascimento 
+
+
+04/02/85 
+
+
+
+51 997389616 
+
+
+leomusclefit@gmail.com 
+
+
+
+
+
+
+
+
+Cliente (Leonardo), deseja cancelar pedido devido [Cliente não recebeu o pedido].
+Chave PIX:	81124279091
+Data do Pagamento:	27/06/2025 - 16:48h
+Valor:	R$ 74.47
+Número do Pedido: 316594516
+Forma de pagamento do Pedido: PIX
+Status: [Não Entregue]
+Telefone/E-mail:	51 997389616 / leomusclefit@gmail.com 
+
+
+F Registro no U-Bots:
+Tipo de Ticket: Cancelamento PIX
+Motivos de Cancelamentos: [incluir o motivo mais adequado informado pelo cliente]
+Times de Atendimento: BKO PIX
+Status Ticket: Aberto
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+CPF 455.149.330-91
+Fátima Beatriz Freitas de Oliveira
+DN 17/12/1967
+fatimabfyz@hotmail.com
+51 996831493 
+
+
+
+
+
+
+
+
+------------------
+
+559140
+
+https://www.panvel.com/panvel/candesartana-cilexetila-16mg-30-comprimidos-sandoz-generico/p-559140
+
+
+
+Preciso alterar dia de entrega 
+
+
+Escolhi errado 
+
+
+057.583.689-03 
+
+
+Era pra ser hoje a entrega 
+
+
+Athauyara Lopes Valença de Melo
+10/01/1986 
+
+
+Athauyara Lopes Valença de Melo
+10/01/1986 
+
+42 99965-4717
+athauyara@hotmail.com
+
+Endereço para entrega é R. Saint Hilaire, 275 - Oficinas, Ponta Grossa - PR, 84035-350, Brasil 
+
+
+
+
+
+Cliente (Athauyara), solicitou troca do item [CANDESARTANA CILEXETILA 16MG 60 COMPRIMIDOS SANDOZ] pelo motivo [Não tem na loja]. Pedido: [318305192]
+Ciente solicitou que a troca seja realizada por entrega, ciente da cobrança da taxa de entrega.
+Informe abaixo se terá valor de diferença entre os produtos para ser realizada a troca:
+Produto recebido: [104096 / CANDESARTANA CILEXETILA 16MG 60 COMPRIMIDOS SANDOZ / R$144.99]
+Produto solicitado: 2 caixas [559140 / CANDESARTANA CILEXETILA 16MG 30 COMPRIMIDOS SANDOZ GENÉRICO / R$75.99]
+Forma de pagamento da diferença: [Dinheiro / Cartão POS]
+Dia/Horário para a entrega:	10/07/2025 18:00:00
+Telefone/E-mail:	42 99965-4717 / athauyara@hotmail.com
+
+
+Obs.: Cliente quer que a entrega seja reagendada para hoje, a partir das 18h15 no novo endereço que foi cadastrado e marcado como preferencial.
+
+
+
+Registro no U-Bots:
+Tipo de Ticket: Troca de Item
+Time de Atendimento: Nível 2
+Status: Aberto
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+---------------
+
+Cliente (GRACIANE ) reclama da entrega em atraso, verificado pedido está atrasado.
+Pedido: 318220076 e 318222972
+Data e horário para entrega: Pedido foi reagendado para 07/07/2025 13:00:00
+Endereço completo e ponto de referência:
+Telefone/E-mail:54992876303 / R ARACA, 201 (casa ) CARNIEL - GRAMADO - RS - 95670878
+
+
+Obs.: Cliente afirma que estava na residência e que prefere fazer a retirada na loja.
+
+
+
+
+
+
+F Registro no U-Bots:
+Tipo de Ticket: Atraso na Entrega
+Time de Atendimento: Nível 2
+Status Ticket: Aberto
+
+
+
+
+
+
+04779623006 
+
+
+
+54992876303 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Telefone: 48 988346487
+Endereço: R LUIZ ZILLI, 905  (casa) JOSE MENDES - FLORIANOPOLIS - SC - 88020270
+Email: igor.s30@aluno.ifsc.edu.br
+
+
+
+
+03217378229 
+
+
+Igor Alves Silva 
+
+
+30/12/1995 
+
+
+igor.s30@aluno.ifsc.edu.br 
+
+
+
+
+pedido 318194971, 318214092
+
+
+
+
+Cliente (Igor), deseja cancelar pedido devido [Arrependimento].
+Número do Pedido: 318194971, 318214092
+Forma de pagamento do Pedido: Convênio
+Telefone/E-mail:	(48) 98834-6487 / igor.s30@aluno.ifsc.edu.br 
+Status: [Não Entregue]
+
+
+
+
+F Registro no U-Bots:
+Tipo de Ticket: Cancelamento
+Motivos de Cancelamentos: [incluir o motivo mais adequado informado pelo cliente]
+Times de Atendimento: Nível 2
+Status Ticket: Aberto
+
+
+
+
+
+
+
+-------------------------------------
+
+
+Cliente (Nome), informa que recebeu pedido com produto [avariado ou vencido]
+Pedido:
+Código e Nome do Produto:
+Detalhe do item recebido: [se avariado o que aconteceu / vencido, qual a data de vencimento]
+Horário para entrega:
+Observação: [cliente informa que o produto recebido está fechado/lacrado]
+Telefone / e-mail:
+F Registro no U-Bots:
+Tipo de Ticket: Produto Avariado
+Time de Atendimento: Nível 2
+Status: Aberto
+
+
+
+
+
+
+
+---------------------------
+
+
+024709700-40 
+
+
+Daniele Canova Maso 
+
+
+09/06/1990 
+
+
+
+
+
+54981460922
+Daniele.maso@hotmail.com
+Morom 2954 apto 401 cep 99010-035 Passo FUNDO 
+
+
+Cliente (Daniele), informa que recebeu pedido com item/produto errado.
+Pedido:	318214643
+Item correto:	Faltou a DIPIRONA SÓDICA 50MG/ML 100ML MEDLEY GENÉRICO L
+Horário para entrega:	06/07/2025 - 18:54h
+Telefone / e-mail:	54981460922 / Daniele.maso@hotmail.com
+
+
+
+
+F Registro no U-Bots:
+Tipo de Ticket: Erro de Separação
+Time de Atendimento: Nível 2
+Status: Aberto
+
+
+
+
+
+
+
+
+
+----------------------------
+
+CPF 051.094.330-62
+Bárbara vitória Coutinho
+12/09/2001
+coutinhobarbara283@gmail.com
+51 9 97500099 
+
+
+
+Cliente (Bárbara), deseja cancelar pedido devido [motivo do cancelamento].
+Forma de pagamento do Pedido: Pagamento Online
+Pedido: 318145486
+Valor: R$ 143.84
+Número do Cartão (6 primeiros / 4 últimos dígitos):
+Telefone/E-mail:	51 9 97500099 / coutinhobarbara283@gmail.com
+Status: [Não Entregue]
+
+
+
+F Registro no U-Bots:
+Tipo de Ticket: Cancelamento
+Motivos de Cancelamentos: [incluir o motivo mais adequado informado pelo cliente]
+Times de Atendimento: Nível 2
+Status Ticket: Aberto
+
+
+
+
+
+
+
+
+
+
+
+
+Cliente (Camila ) entra em contato para verificar entrega de pedido, verificado que o pedido está dentro do prazo de entrega.
+Pedido: 317691576
+
+Obs.: Cliente foi informada que é uma entrega dos correios, que segue padrões de atendimento dos correios.
+
+
+
+
+
+F Registro no U-Bots:
+Tipo de Ticket: Acompanhar Entrega do Meu Pedido
+Time de Atendimento: Suporte
+Status Ticket: Fechado
+
+
+
+
+
+
+--------------------------
+
+317691576 
+
+
+02722237008 
+
+
+Camila Blanco Chagas
+Dn 25/10/1995 
+
+
+51986529311
+kamillablanco.25@gmail.com
+Endereço: Av Cel Lucas de Oliveira 2256/402 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Cliente (Luciana), deseja alterar endereço do pedido 318221052.
+Envio tele entrega, pedido ainda em loja. Endereço para o qual cliente quer a entrega:
+CEP:
+Rua:
+Número:
+Complemento:
+Bairro:
+Cidade:
+Estado:
+Telefone/e-mail:	981152905 / lutipaz72@gmail.com 
+
+Obs.: Cliente entrou em contato porque selecionou o endereço errado, e decidiu que retiraria direto na loja.
+
+
+F Registro no U-Bots:
+Tipo de Ticket: Endereço Errado
+Times de Atendimento: Nível 2
+Status Ticket: Aberto
+
+
+
+56959303087 
+
+
+
+
+
+Luciana paz 
+
+
+17.01.1972 
+
+
+981152905
+lutipaz72@gmail.com 
+
+
+ 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+04786412066 
+
+
+02/11/2000 
+
+18:51
+
+51 989502437 
+
+
+brenda.s.guimaraes@outlook.com 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+-------------------------
+
+
+
+
+Pedido 31814586 
+
+
+CPF 051.094.330-62
+Bárbara vitória Coutinho
+12/09/2001
+coutinhobarbara283@gmail.com
+51 9 97500099 
+
+
+
+
+
+
+
+
+------------------
+
+cpf 00709673000 
+
+
+
+
+Célio André Barboza
+01/07/1982
+
+
+
+55-984041707
+Rua XV de Novembro, 386, Ijuí
+celioandre.barboza@gmail.com 
+
+
+
+
+LEVOTIROXINA SOD. 88MCG 30CP MERCK GEN
+535930
+Valor R$17.18
+Valor no pack R$ 16.49
+
+
+
+
+
+Cliente (Célio), solicitou troca do item [LEVOID 175MCG 30 COMPRIMIDOS] pelo motivo [remédio errado]. Pedido: [316237401] realizado no [25/06/2025 - 18:28h].
+Ciente de que poderá efetuar a troca direto em uma loja mediante apresentação do cupom fiscal.
+Cliente informa que o produto está fechado/lacrado.
+
+Obs.: O cliente quer trocar pelo : LEVOID 88MCG 30 COMPRIMIDOS código 937610
+
+
+Registro no U-Bots:
+Tipo de Ticket: Troca de Item
+Time de Atendimento: Suporte
+Status: Fechado
+
+
+LEVOID 88MCG 30 COMPRIMIDOS
+937610
+
+LEVOID 175MCG 30 COMPRIMIDOS
+
+-----------------------
+
+
+Fiz uma compra errada 
+
+
+Caiu em porto alegre 
+
+
+Sou de marau 
+
+
+cpf 01626572003 
+
+
+
+
+Marau
+
+
+CEP 99150-000 
+
+
+Bairro Santa Lúcia 
+
+Rua B,  876 
+
+
+Cliente (Mariliza), deseja cancelar pedido devido [Fez o pedido em um endereço de outra cidade].
+Chave PIX:	01626572003
+Data do Pagamento:	06/07/2025 - 17:12h
+Valor:	R$ 90.89
+Número do Pedido: 318195123
+Forma de pagamento do Pedido: PIX
+Status: [Não Entregue]
+Telefone/E-mail:	54992668342 / marilizadaveiga63@gmail.com
+
+ 
+
+
+
+
+F Registro no U-Bots:
+Tipo de Ticket: Cancelamento PIX
+Motivos de Cancelamentos: [incluir o motivo mais adequado informado pelo cliente]
+Times de Atendimento: BKO PIX
+Status Ticket: Aberto
+
+
+
+
+
+Mariliza da veiga 
+
+
+02061986 
+
+
+
+54992668342 
+
+marilizadaveiga63@gmail.com
+
+Rua B 876 Santa Lúcia 
+
+
+
+
+
+
+
+
+
+
+
+
+-------------------------------------
+
+CPF: 025.913.170-97
+Bruna Melecardi Zani
+18/10/1989
+brunamzani@hotmail.com
+51 980375593 
+
+
+Meu pedido consta como entregue mas não foi entregue 
+
+
+
+
+Cliente (Bruna) informa que não recebeu seu pedido, verifico sistema e consta Finalizado/Entregue.
+Pedido: 318181029
+Informar data efetiva da entrega: [06/07/2025 16:56:00]
+Endereço confirmado está [correto].
+Observação: [Enviei mensagem via teams para a loja]
+Telefone/E-mail:	51 980375593 / brunamzani@hotmail.com
+
+
+F Registro no U-Bots:
+Tipo de Ticket: Pedido Finalizado Sem entrega
+Time de Atendimento: Nível 2
+Status Ticket: Aberto 
+
+
+
+
+
+-----------------
+
+Gostaria de saber a respeito do pedido 328169479 
+
+
+
+
+
+
+cpf 001.292.850-05 
+
+
+não localizado
+
+
+
+
+
+
+
+
+-----------------------
+
+
+
+
+CPF 00402468090 
+
+
+
+
+
+
+Protocolo nr 2857611 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+------------------
+
+729.961.370-00
+
+
+Cliente (CRISTINA ), deseja cancelar pedido devido [motivo do cancelamento].
+Forma de pagamento do Pedido: Pagamento Online
+Pedido: 318183801
+Valor: R$ 209.6
+Telefone/E-mail:	(51) 99268-5932 / crisbarcellos@gmail.com
+Status: [Não Entregue]
+
+Obs.: Cliente entrou em contato para cancelar pedido, mas ao mesmo tempo estava tentando entrar em contato com a loja, e quis continuar o atendimento direto com a loja.
+
+
+
+
+
+
+
+
+------------------------
+
+Cancelar pedido 
+
+
+318113400 
+
+
+cpf 69372969087 
+
+
+
+Deise Santos da Silva 16/01/1975 
+
+51997387705 
+
+
+
+
+santosdasilvadeise73@gmail.com 
+
+
+Nem vieram aqui e colocaram que houve tentativa de entrega e pediram pra remarcar data ,sendo que pedi pela manhã pq meu menino precisa fazer sondagem daqui a pouco e agora não tem medicamento 
+
+
+Cliente (Deise), deseja cancelar pedido devido [Cliente afirma que não foram fazer a entrega e que informaram que houve tentativa, mas ela estava na residência].
+Número do Pedido: 318113400
+Forma de pagamento do Pedido:	CARTAO DE DEBITO CIELO VISA
+Telefone/E-mail:	51997387705 / santosdasilvadeise73@gmail.com 
+Status: [Não Entregue]
+
+
+
+F Registro no U-Bots:
+Tipo de Ticket: Cancelamento
+Motivos de Cancelamentos: [incluir o motivo mais adequado informado pelo cliente]
+Times de Atendimento: Nível 2
+Status Ticket: Aberto/Fechado
+
+
+
+
+
+
+
+
+
+-----------------
+
+
+cpf 38117151863 
+
+
+Mariana Rodrigues Filipini 
+
+
+05/03/2004 
+
+(18)996908906 
+
+
+marianarfilipini@gmail.com 
+
+
+rua Almirante tamandaré, 1745 - apto 206. bairro juvevê, curitiba 
+
+
+
+
+Cliente (Nome), deseja cancelar pedido devido [não possui a receita física, só foto dela, logo não conseguiu retirar o medicamento].
+Chave PIX:	38117151863
+Data do Pagamento:	05/07/2025 - 15:25h
+Valor:	R$ 59.89
+Número do Pedido: 318011719
+Forma de pagamento do Pedido: PIX
+Status: [Não Entregue]
+Telefone/E-mail:	(18)996908906 / marianarfilipini@gmail.com 
+
+
+F Registro no U-Bots:
+Tipo de Ticket: Cancelamento PIX
+Motivos de Cancelamentos: [incluir o motivo mais adequado informado pelo cliente]
+Times de Atendimento: BKO PIX
+Status Ticket: Aberto
+
+
+
+
+
+
+
+
+------------------------
+
+318095271 número do pedido 
+
+
+
+
+cpf 08081951903 
+
+
+Andressa Euzebio
+09/03/1991 
+
+
+
+47992926437
+andressaeuzebioo@icloud.com
+Rua Progresso número 2220
+Apto 204
+Progresso-Blumenau-sc 
+
+
+
+
+
+Cliente (Andressa), deseja cancelar pedido devido [motivo do cancelamento].
+Chave PIX:	08081951903
+Data do Pagamento:	05/07/2025 - 20:58h
+Valor:	R$ 275.74
+Número do Pedido: 	318095271
+Forma de pagamento do Pedido: PIX
+Status: [Não Entregue]
+Telefone/E-mail:	47992926437 / andressaeuzebioo@icloud.com
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Quero cancelar um pedido 
+
+
+
+
+
+
+cpf 04629148019 
+
+
+
+Wesley Mathias Motta 
+
+
+02/05/2000 
+
+
+Wesleymathias753@gmail.com 
+
+
+53984135057 
+
+
+Rua Leopoldo brod 2279 bl8 ap 205 
+
+
+Cep 96070370 
+
+
+
+
+
+Cliente (Wesley), deseja cancelar pedido devido [motivo do cancelamento].
+Chave PIX:	04629148019
+Data do Pagamento:	06/07/2025 - 15:33h
+Valor:	R$ 45.39
+Número do Pedido: 318173835
+Forma de pagamento do Pedido: PIX
+Status: [Não Entregue]
+Telefone/E-mail:	53984135057 / Wesleymathias753@gmail.com 
+
+	
+
+
+
+F Registro no U-Bots:
+Tipo de Ticket: Cancelamento PIX
+Motivos de Cancelamentos: [incluir o motivo mais adequado informado pelo cliente]
+Times de Atendimento: BKO PIX
+Status Ticket: Aberto
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+-------------------
+
+
+Cliente (Nicolas) reclama da entrega em atraso, verificado pedido está atrasado.
+Pedido: 317884110
+Data e horário para entrega:	04/07/2025 20:59:00
+Endereço completo e ponto de referência:
+Telefone/E-mail:	51 981971565 / nguimaraes2000@gmail.com
+
+
+Obs.: O pedido está atrasado, mas passou pouco tempo do prazo e o pedido consta com status na entrega, logo o motoboy está em rota e o cliente foi informado.
+
+F Registro no U-Bots:
+Tipo de Ticket: Atraso na Entrega
+Time de Atendimento: Nível 2
+Status Ticket: Aberto
+
+
+
+
+cpf 03829560010
+
+
+
+Nicolas Guimarães dos reis 
+
+
+01062000 
+
+
+51981971565 
+
+
+
+
+----------------------
+
+
+00837858097 
+
+Sergio Aristides Castilho venero 
+
+
+
+
+
+06/07/1986 
+
+
+51999591001 
+
+Cliente (Sergio), deseja cancelar pedido devido [A entrega não seria feita hoje].
+Forma de pagamento do Pedido: Pagamento Online
+Pedido: 317868647
+Valor: R$ 1998
+
+Número do Cartão (6 primeiros / 4 últimos dígitos):
+Telefone/E-mail:	51 30853300 / 
+R OLAVO BILAC, 770 (1303) AZENHA - PORTO ALEGRE - RS - 90040310
+Status: [Não Entregue]
+
+
+Obs.: Em contato com a loja, o motoboy já havia saído com a última entrega.
+
+
+
+
+F Registro no U-Bots:
+Tipo de Ticket: Cancelamento
+Motivos de Cancelamentos: [incluir o motivo mais adequado informado pelo cliente]
+Times de Atendimento: Nível 2
+Status Ticket: Aberto
+
+
+
+
+
+
+
+----------------------
+
+
+pedido 317843287 
+
+
+
+03708147979 
+
+
+469-8823-5770 
+
+
+Vanessabrugnera@gmail.com 
+
+
+Rua Itacolomi 935, centro Pato Branco 
+
+Por estar no endereço antigo cadastro ainda também, Rua Tocantins 
+
+Vanessa Cristina Brugnera 
+
+
+
+
+
+(Cancelamento cartão online)
+
+Cliente (Vanessa), deseja cancelar pedido devido [Não aceitaram entregar na farmácia com a receita que a médica mandou].
+Forma de pagamento do Pedido: Pagamento Online
+Pedido: 317843287
+Valor: R$ 66.39
+Número do Cartão (6 primeiros / 4 últimos dígitos):
+Telefone/E-mail:	469-8823-5770 / Vanessabrugnera@gmail.com 
+Status: [não registrado pela filial]
+
+Tipo de Ticket: Cancelamento
+Motivos de Cancelamentos: [incluir o motivo mais adequado informado pelo cliente]
+Times de Atendimento: BKO
+Status Ticket: Aberto
+
+
+
+516292 
+
+
+5200
+
+
+
+
+
+------------------
+
+03821876018
+
+
+
+
+A cliente Geísa Weber entrou em contato porque faltaram produtos na entrega e foi dito a ela que haveria uma nova entrega, a cliente afirmou estar indo até a loja para pegar o produto que falta.
+Pedido: 317766163 Produto: SUPLEMENTO ALIMENTAR GINOBIOTTA 30 CÁPSULAS
+
+
+
+
+Cliente (Geísa), informa que recebeu pedido com item/produto errado.
+Pedido:	317766163
+Item correto: Faltou o SUPLEMENTO ALIMENTAR GINOBIOTTA 30 CÁPSULAS
+Horário para entrega:	04/07/2025 15:11:00
+Telefone / e-mail: 51 989388113	/ geisaweber2@gmail.com
+
+
+
+Observação: [cliente informa que o produto recebido está fechado/lacrado]
+F Registro no U-Bots:
+Tipo de Ticket: Erro de Separação
+Time de Atendiment
+
+
+
+
+
+
+
+
+-----------------
+
+
+Quero cancelar 
+
+Pedido número 317843287 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+--------------------------
+cpf 00562507035 
+
+
+
+Nestor Raul Gil
+27/07/90 
+
+
+
+ - CAXIAS DO SUL - RS - 95098310
+
+Alteração da data de entrega para 05/07/2025 13:00:00
+
+
+
+
+Cliente (Nestor) informa que não recebeu seu pedido. No sistema consta: CLIENTE AUSENTE.
+Cliente deseja reagendar seu pedido.
+Pedido nº 317704640 reagendado para entrega no dia XX e horário XX no OnHere.
+Endereço completo e ponto de referência:	Rua Mansueto Pezzi, 1808. Esplanada, caxias do sul. Cep 95098980 
+Telefone/E-mail:	54 992703808 / nestorraulgil@gmail.com
+
+
+
+
+F Registro no U-Bots:
+Tipo de Ticket: Reagendar Entrega
+Time de Atendimento: Suporte
+Status Ticket: Fechado
+
+
+
+
+
+Alteração da data de entrega para 05/07/2025 13:00:00
+
+
+
+---------------------------
+
+043.464.460-94
+Davi Machado Chaves
+08/02/2004
+Davichaves833@gmail.com
+51981019613 
+
+
+
+
+Cliente (Davi), deseja cancelar pedido devido [Compra cancelada pela empresa].
+Número do Pedido: 317143582
+Forma de pagamento do Pedido: Convênio
+Telefone/E-mail:	Davichaves833@gmail.com / 51981019613
+Status: [não registrado pela filial]
+
+
+F Registro no U-Bots:
+Tipo de Ticket: Cancelamento
+Motivos de Cancelamentos: [incluir o motivo mais adequado informado pelo cliente]
+Times de Atendimento: suporte
+Status Ticket: Fechado
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Estorno
+
+
+
+
+
+
+
+02971853063 
+
+
+
+
+Ana Paula Gomes de Castro 
+
+
+25/09/1998 
+
+
+
+51996060806 
+
+
+Edi Roberto farhion número 41 
+
+anapaulagomescastro8@gmail.com 
+
+
+
+
+Cliente (Ana Paula), deseja cancelar pedido devido [motivo do cancelamento].
+Chave PIX:	02971853063
+Data do Pagamento:	30/06/2025 - 23:08h
+Valor:	R$ 74.9
+Número do Pedido: 317130208
+Forma de pagamento do Pedido: PIX
+Status: [Não Entregue]
+Telefone/E-mail:	51996060806 / anapaulagomescastro8@gmail.com 
+
+F Registro no U-Bots:
+Tipo de Ticket: Cancelamento PIX
+Motivos de Cancelamentos: [incluir o motivo mais adequado informado pelo cliente]
+Times de Atendimento: BKO PIX
+Status Ticket: Aberto
+
+
+
+
+
+
+-------------------
+
+
+
+Foi feita uma compra no aplicativo no convênio, porém a compra foi cancelada por parte da empresa e o valor ainda não retornou 
+
+
+O número do pedido é 317143582 
+
+
+043.464.460-94
+Davi Machado Chaves
+08/02/2004
+Davichaves833@gmail.com
+51981019613 
+
+
+
+
+
+Cliente (Nome), deseja cancelar pedido devido [motivo do cancelamento].
+Número do Pedido: XXXXXXXX
+Forma de pagamento do Pedido: Convênio
+Telefone/E-mail:
+Status: [Entregue/Não Entregue]
+F Registro no U-Bots:
+Tipo de Ticket: Cancelamento
+Motivos de Cancelamentos: [incluir o motivo mais adequado informado pelo cliente]
+Times de Atendimento: Nível 2
+Status Ticket: Aberto
+
+
+
+
+
+----------------------
+
+
+Fiz um pedido hoje, para entrega em até 2 h 
+
+
+Consta como entregue, porém não recebi
+
+
+cpf 06016352993 
+
+
+
+paulozepeta@hotmail.com
+(41) 99223-5691
+
+Engenheiro Alberto Monteiro de Carvalho 1032 
+
+
+
+Cliente (PAULO) informa que não recebeu seu pedido, verifico sistema e consta Finalizado/Entregue.
+Pedido: 317813188
+Informar data efetiva da entrega: [04/07/2025 17:52:00]
+Endereço confirmado está [correto].
+Observação: [Foi enviado um mensagem via teams para a loja]
+Telefone/E-mail:	(41) 99223-5691 / paulozepeta@hotmail.com
+
+F Registro no U-Bots:
+Tipo de Ticket: Pedido Finalizado Sem entrega
+Time de Atendimento: Nível 2
+Status Ticket: Aberto 
+
+
+
+
+
+------------------
+
+
+
+(Cancelamento cartão online)
+
+Cliente (Caren), deseja cancelar pedido devido [motivo do cancelamento].
+Forma de pagamento do Pedido: Pagamento Online
+Pedido: 317728141
+Valor: R$ 188.4
+Número do Cartão (514945 / 9774 ):
+Telefone/E-mail:	55996828205 / 55996828205
+Status: [não registrado pela filial]
+
+Tipo de Ticket: Cancelamento
+Motivos de Cancelamentos: [incluir o motivo mais adequado informado pelo cliente]
+Times de Atendimento: BKO
+Status Ticket: Aberto
+
+
+
+
+
+
+
+
+
+Preciso cancelar um pedido, pois eh com receita controlada e minha receita não está válida 
+
+
+
+Vou precisar solicitar uma nova receita, então prefiro cancelar o pedido 
+
+
+96223294034 
+
+
+Caren Cristiane Moletta Rodrigues 
+
+
+carenmoletta28@gmail.com 
+
+
+55996828205 
+
+
+Irineu bornhausen 811
+Campinas São José
+
+*SC 
+
+
+
+--------------------
+
+cpf  01181518008 
+
+
+Rodrigo Soares Gouvêa
+05/05/1984 
+
+
+
+53991660143
+rodrigogsoares@hotmail.com 
+
+
+
+
+
+Cliente (Rodrigo), solicitou troca do item [FÓRMULA INFANTIL DE PRIMEIRA INFÂNCIA NESTONUTRI 1+ 800G] pelo motivo [Comprou item errado]. Pedido: [317820450]
+Ciente solicitou que a troca seja realizada por entrega, ciente da cobrança da taxa de entrega.
+Cliente informa que o produto está fechado/lacrado.
+Informe abaixo se terá valor de diferença entre os produtos para ser realizada a troca:
+Produto recebido: [Código / Nome do Item / Valor]
+Produto solicitado: [Código / Nome do Item / Valor]
+Total de diferença a ser paga pelo cliente: [XXXX]
+Tipo de entrega: Rápida/Programada - Valor da Entrega: XXXX
+Forma de pagamento da diferença: [Dinheiro / Cartão POS]
+
+
+
+Dia/Horário para a entrega:
+Telefone/E-mail:
+Registro no U-Bots:
+Tipo de Ticket: Troca de Item
+Time de Atendimento: Nível 2
+Status: Aberto
+
+
+
+
+
+
+
+
+-------------------
+
+
+(Cancelamento PIX)
+
+Cliente (Bruna), deseja cancelar pedido devido [motivo do cancelamento].
+Chave PIX:	03817429037 
+Data do Pagamento:	04/07/2025 - 16:24h
+Valor:	R$ 41.88
+Número do Pedido: 317821957s
+Forma de pagamento do Pedido: PIX
+Status: [Não Entregue]
+Telefone/E-mail:	54999305185 / Brunamirandaolegario01@gmail.com 
+
+
+
+Tipo de Ticket: Cancelamento PIX
+Motivos de Cancelamentos: [incluir o motivo mais adequado informado pelo cliente]
+Times de Atendimento: BKO PIX
+Status Ticket: Aberto
+
+
+54999305185 
+
+
+Brunamirandaolegario01@gmail.com 
+
+
+
+
+
+Gostaria de cancelar um pedido 
+
+
+
+
+038.174.290-37 
+
+
+
+Número do pedido
+
+317821957
+
+
+
+
+
+
+
+
+
+--------------------------
+
+
+41015875823 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+-------------
+
+
+Cliente (Sophie) reclama da entrega em atraso, verificado pedido está atrasado.
+Pedido: 317794312
+Data e horário para entrega:	04/07/2025 15:53:00
+Endereço completo e ponto de referência:	Rua costa rica, 1872, bacacheri, Curitiba-pr 
+Telefone/E-mail:	(41) 98535-1234 / sofynnogueira02@gmail.com;
+
+
+
+Obs.: Durante a abertura do chamado o pedido chegou.
+
+
+
+
+F Registro no U-Bots:
+Tipo de Ticket: Atraso na Entrega
+Time de Atendimento: Nível 2
+Status Ticket: Aberto
+
+
+125.576.129-60 
+
+
+Sophie Nicole Nogueira Galiano
+15/03/2002 
+
+
+(41) 98535-1234; sofynnogueira02@gmail.com;
+Rua costa rica, 1872, bacacheri, Curitiba-pr 
+
+
+
+
+
+
+
+
+
+------------------------
+
+
+Estou aguardando o estorno do valor de um pedido cancelado desde 17/06 
+
+
+008.776.050-92 
+
+
+Viviane Chiarelo
+
+13/01/1985 
+
+54-999582080 
+
+
+vivianechiarelo@yahoo.com.br 
+
+Estrada Pinheiro Machado, 51 Coroados - Nova Prata RS 
+
+
+
+
+
+
+-----------------------
+
+021.754.230-18 
+
+
+Fabrine Krzesinski Batickowski 
+
+
+24.09.1990 
+
+
+Cliente (Fabrine) informa que não recebeu seu pedido. No sistema consta: ENDEREÇO ERRADO ou CLIENTE AUSENTE.
+Cliente deseja reagendar seu pedido.
+Pedido nº 317731312 reagendado para entrega no dia XX e horário XX no OnHere.
+Endereço completo e ponto de referência:
+Telefone/E-mail:
+F Registro no U-Bots:
+Tipo de Ticket: Reagendar Entrega
+Time de Atendimento: Suporte
+Status Ticket: Fechado
+
+
+
+
+-----------------------
+
+
+94703469049
+
+
+
+
+
+
+
+--------------------
+
+
+CPF 36827829820 
+
+
+
+Meu nome é Renata Mello Guazzelli
+CPF 36827829820
+
+
+
+Meu nome é Renata Mello Guazzelli
+CPF 36827829820
+17/05/1988 
+
+
+11999750390
+renataguazzelli@hotmail.com
+Av pavão 853 
+Apto 92 Moema 
+
+
+
+
+Número do pedido 317652917 
+
+
+
+
+Cliente (Renata) informa que não recebeu seu pedido, verifico sistema e consta Finalizado/Entregue.
+Pedido: 317652917
+Informar data efetiva da entrega: [03/07/2025 19:29:19]
+Endereço confirmado está [correto].
+Observação: [Não consegui contato com a loja, após a tentativa de ligação enviei mensagem no teams]
+Telefone/E-mail:	11999750390 / renataguazzelli@hotmail.com
+
+
+
+
+F Registro no U-Bots:
+Tipo de Ticket: Pedido Finalizado Sem entrega
+Time de Atendimento: Nível 2
+Status Ticket: Aberto 
+
+
+
+
+
+
+
+
+
+
+--------------------------
+
+
+cpf 90953231968 
+
+
+
+Joselda Tânia Pereira 
+
+
+16/04/73 
+
+
+
+Cliente (Joselda), deseja cancelar pedido devido [Demora na entrega].
+Chave PIX:	90953231968
+Data do Pagamento:	03/07/2025 - 13:29h
+Valor:	R$ 72.87
+Número do Pedido: 317573390
+Forma de pagamento do Pedido: PIX
+Status: [Não Entregue]
+Telefone/E-mail:	47 99197-2850  /  Nilpeta99@gmail.com 
+
+
+
+Tipo de Ticket: Cancelamento PIX
+Motivos de Cancelamentos: [incluir o motivo mais adequado informado pelo cliente]
+Times de Atendimento: BKO PIX
+Status Ticket: Aberto
+
+
+
+
+
+47 99197-2850 
+
+
+Nilpeta99@gmail.com 
+
+Rua Henrique Hoffman 246 
+
+
+
+
+
+
+
+
+
+
+
+---------------
+
+Meu pedido faz mais de duas horas de espera 
+
+
+
+
+
+CPF 51701081091 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+----------------------------------
+
+
+Cliente (Carlos), informa que aguarda pedido com receita.
+Pedido: 316941606 [entregue]
+Medicamento: CEFADROXILA 500MG 8 CÁPSULAS EUROFARMA GENÉRICO
+Situação com a receita: [Utilizou a receita para compra do medicamento, mas faltou uma caixa para o tratamento]
+Telefone/E-mail:	51992570328 / kdununeskreevey@gmail.com
+
+Obs.: Verificar com a filial 31 a possibilidade do cliente conseguir comprar a caixa que falta.
+
+
+
+
+
+
+F Registro no U-Bots:
+Tipo de Ticket: Receita
+Motivos de Contato do Cliente: [inserir o motivo de acordo com o informado em ligação]
+Time de Atendimento: Nível 2
+Status: Aberto
+
+
+
+
+
+
+
+
+
+Carlos Eduardo Nunes da Silv
+
+
+
+cpf 01436666066 
+
+
+01/10/1987 
+
+
+51992570328 
+
+
+Gabriel Franco da luz 888 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+----------------------
+
+Cliente (Carla), informa que fez pedido em loja e receberia em casa [Rua Guilherme Hasse 273 Storch].
+Verificado no sistema OnHere que o pedido está fora do prazo de entrega.
+Pedido: 317619740
+Data e horário para entrega: 03/07/2025 16:49:00
+Contato com filial sem sucesso. Nível 2, favor verificar.
+Telefone/E-mail: 	55999332756 / Carla.trapp.crt@gmail.com 
+
+
+
+F Registro no U-Bots:
+Tipo de Ticket: Pedido PIP (Recebe em Casa)
+Time de Atendimento: Nível 2
+Status: Aberto
+
+
+
+
+cpf 98378686000 
+
+
+Carla Regina Trapp 
+
+
+01/11/1981 
+
+
+
+55999332756 
+
+
+Carla.trapp.crt@gmail.com 
+
+
+Rua Guilherme Hasse 273 Storch
+
+
+
+Cliente (Carla) reclama da entrega em atraso, verificado pedido está atrasado.
+Pedido: 317619740
+Data e horário para entrega:	03/07/2025 16:49:00
+
+Endereço completo e ponto de referência:	Rua Guilherme Hasse 273 Storch
+Telefone/E-mail:	55999332756 / Carla.trapp.crt@gmail.com 
+
+
+
+F Registro no U-Bots:
+Tipo de Ticket: Atraso na Entrega
+Time de Atendimento: Nível 2
+Status Ticket: Aberto
+
+
+
+
+
+
+
+
+
+--------------
+
+R JOSE MONTAURY, 1212 (Sesc) CENTRO - CAXIAS DO SUL - RS - 95020190
+
+
+
+
+
+Cliente (Vinícius), solicitou informações referente à filial 758
+Observação: [Rua João Venzon Netto, 67, loja aberta até as 23h]
+
+
+
+
+F Registro no U-Bots:
+Tipo de Ticket: Informação Telefone / Endereço / Horário Filial
+Time de Atendimento: Suporte
+Status: Fechado
+
+
+
+05417172006
+Vinícius dos Santos Rodrigues
+19/10/2003
+vinikook1@gmail.com
+54991008697 
+
+
+
+
+
+
+
+CEP: 95020-190
+Rua doutor Montaury n°1212
+Complemento: Sesc 
+
+
+
+Cliente (Vinícius) reclama da entrega em atraso, verificado pedido está atrasado.
+Pedido: 317234148
+Data e horário para entrega:	02/07/2025 20:10:00
+Endereço completo e ponto de referência:
+Telefone/E-mail:	54991008697 / vinikook1@gmail.com
+
+Obs.: Cliente decidiu retirar o produto na loja. Endereço Rua João Venzon Netto, 67, loja aberta até as 23h.
+
+
+
+F Registro no U-Bots:
+Tipo de Ticket: Atraso na Entrega
+Time de Atendimento: Nível 2
+Status Ticket: Aberto
+
+
+
+
+
+
+---------------------------------
+
+Cliente (Liana), deseja cancelar pedido devido [motivo do cancelamento].
+Chave PIX:	83149490006
+Data do Pagamento:	03/07/2025 - 16:47h
+Valor:	R$ 69.34
+Número do Pedido: 317626563
+Forma de pagamento do Pedido: PIX
+Status: [Não Entregue]
+Telefone/E-mail:	53981188666 / lianadesallesvdl@hotmail.com 
+
+
+
+
+
+
+
+
+F Registro no U-Bots:
+Tipo de Ticket: Cancelamento PIX
+Motivos de Cancelamentos: [incluir o motivo mais adequado informado pelo cliente]
+Times de Atendimento: BKO PIX
+Status Ticket: Aberto
+
+
+
+
+cpf 83149490006 
+
+
+lianadesallesvdl@hotmail.com 
+
+
+Av general Osorio 1501 apto 404 
+
+
+Liana de Salles van der Linden 
+
+
+03/12/1982 
+
+
+
+Pedido EQUILID 200MG 20 COMPRIMIDOS C1
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+------------------
+
+cpf 52017394823 
+
+
+
+44991488640 
+
+
+
+Kauã oliveira da Silva Pereira 
+
+
+52017394823 
+
+
+
+
+xxkauaxxoliveira@gmail.com 
+
+
+44998449127 
+
+Rua Edir Rodrigues fidalgo 242 
+
+
+
+Jd Bela vista 2 Paiçandu 
+
+
+
+
+
+
+----------------------------
+
+
+cpf 10440455901 
+
+
+
+lorena barbosa de mello 17/01/1996 
+
+
+
+
+lorenamello8@gmail.com 
+
+
+(44) 99845-4585 
+
+
+Av. gastão vidigal 913 
+
+
+
+Cliente (lorena) solicita informações sobre seu pedido. Informa que não poderá receber o pedido na data/horário agendados e
+solicita o Reagendamento do Pedido.
+Pedido nº 317496082 reagendado para entrega no dia 03/07/2025 e horário 19:50 no OnHere.
+Endereço completo e ponto de referência: Av. gastão vidigal 913 
+
+
+Obs.: Cliente não pode receber o produto, e pediu novo agendamento.
+
+
+
+
+F Registro no U-Bots:
+Tipo de Ticket: Reagendar Entrega
+Time de Atendimento: Suporte
+Status Ticket: Fechado
+
+
+
+
+
+
+----------------------------
+
+
+
+Eu pedi um medicento as 14:50 
+
+
+Entrega rápida e não veio ainda 
+
+cpf  03478316057 
+
+Janaina da costa 
+
+
+27/10/1994 
+
+
+
+
+51993467659 
+
+
+jana.costa94@hotmsil.com 
+
+
+Rodolfo Dreher 614 sander três coroas 
+
+
+
+
+Cliente (Janaina) reclama da entrega em atraso, verificado pedido está atrasado.
+Pedido: 317593689
+Data e horário para entrega:	03/07/2025 15:50:00
+Endereço completo e ponto de referência:	Rodolfo Dreher 614 sander três coroas 
+Telefone/E-mail:	51993467659 / jana.costa94@hotmsil.com 
+
+F Registro no U-Bots:
+Tipo de Ticket: Atraso na Entrega
+Time de Atendimento: Nível 2
+Status Ticket: Aberto
+
+
+
+Cliente (Janaina), solicita a devolução da taxa devido a atraso na entrega do pedido: XXXXXXXX
+Horário para devolução: entre 00h00m e 00h00m
+Telefone/E-mail:
+F Registro no U-Bots:
+Tipo de Ticket: Frete / Taxa de Entrega
+Times de Atendimento: Nível 2
+Status Ticket: Aberto
+
+
+
+Cliente (Janaina), solicita a devolução da taxa devido a atraso na entrega do pedido: 317593689
+Telefone/E-mail:	51993467659 / jana.costa94@hotmsil.com 
+
+Obs.: A entrega rápida deveria ser até 03/07/2025 15:50:00, mas a cliente entrou em contato às 17h e quer o estorno da taxa de entrega.
+
+
+
+
+Tipo de Ticket: Frete / Taxa de Entrega
+Times de Atendimento: Nível 2
+Status Ticket: Aberto
+
+
+Compra feita na loja ou pagamento na entrega - A loja que devolve
+
+Compras online vai para nível 2
+
+
+-----------------------------
+
+-
+
+
+
+
+
+
+
+
+
+Cliente (NOME) solicita informações sobre seu pedido. Informa que não poderá receber o pedido na data/horário agendados e
+solicita o Reagendamento do Pedido.
+Pedido nº XXXXXX reagendado para entrega no dia XX e horário XX no OnHere.
+Endereço completo e ponto de referência:
+F Registro no U-Bots:
+Tipo de Ticket: Reagendar Entrega
+Time de Atendimento: Suporte
+Status Ticket: Fechado
+
+
+
+
+
+
+
+------------------------------
+
+
+
+Pedido 317587735 
+
+
+
+
+cpf 82583714015 
+
+
+
+Cliente (LUCIANA) reclama da entrega em atraso, verificado pedido está atrasado.
+Pedido: 317587735
+Data e horário para entrega:	03/07/2025 15:57:00
+Endereço completo e ponto de referência:	Rua São Gabriel, 54
+Telefone/E-mail:	82583714015 / lucianarf@ymail.com
+
+
+Tipo de Ticket: Atraso na Entrega
+Time de Atendimento: Nível 2
+Status Ticket: Aberto
+
+
+
+82583714015
+lucianarf@ymail.com
+
+
+
+
+
+
+
+
+
+
+--------------------
+
+
+
+09217005630 
+
+
+Rafaela Ervilha Linhares
+09217005630
+12/04/1989 
+
+
+
+
+
+--------------------
+
+71863974091 
+
+Roselaine Araújo dos Santos 
+
+
+roselainearaujo2@gmail.com 
+
+
+51-985887845
+
+
+
+
+
+
+Gostaria de verificar o status do meu reembolso 
+
+
+
+
+
+
+
+
+
+
+
+
+
+-------------------
+
+
+
+
+
+cancelar pedido 
+
+
+
+cpf 07127759944 
+
+
+
+
+
+Isabelle Nascimento
+25/08/1994 
+
+41997219877
+Isabelle.nascimento25@hotmail.com 
+
+
+
+Tinha solicitado pra entregar no
+Av. Jaime Reis, 495 - São Francisco 
+
+
+
+
+
+Cliente (Isabelle), deseja cancelar pedido devido [A previsão de entrega é 03/07/2025 18:00:00, mas a cliente alega demora na entrega e quer cancelar].
+Número do Pedido: 317559895
+Forma de pagamento do Pedido: Pagamento Débito Online Banrisul
+Telefone/E-mail:	41997219877 / Isabelle.nascimento25@hotmail.com 
+Status: [Não Entregue]
+
+
+
+F Registro no U-Bots:
+Tipo de Ticket: Cancelamento
+Motivos de Cancelamentos: [incluir o motivo mais adequado informado pelo cliente]
+Times de Atendimento: Nível 2
+Status Ticket: Aberto
+
+
+
+
+
+
+Débito até 15 dias úteis
+
+
+
+--------------------------
+
+
+10338471944 
+
+
+Laura Silva
+12/01/1996 
+
+
+
+48996545402 
+
+
+1996laurasilva@gmail.com 
+
+CEP 88034101
+Rodovia Amaro Antonio Vieira
+Nº 2797 bloco B apto 603
+Itacorubi - Fpolis/SC 
+
+
+
+
+
+
+Pedido 317313666
+
+
+
+
+
+
+Cliente (Laura), deseja cancelar pedido devido [motivo do cancelamento].
+Chave PIX:	10338471944
+Data do Pagamento:	01/07/2025 - 22:55h
+Valor:	R$ 229.49
+Número do Pedido: 317313666
+Forma de pagamento do Pedido: PIX
+Status: [Não Entregue]
+Telefone/E-mail:	48996545402 / 1996laurasilva@gmail.com 
+
+
+
+
+F Registro no U-Bots:
+Tipo de Ticket: Cancelamento PIX
+Motivos de Cancelamentos: [incluir o motivo mais adequado informado pelo cliente]
+Times de Atendimento: BKO PIX
+Status Ticket: Aberto
+
+
+
+
+
+
+
+
+
+
+
+
+------------------
+Bruna
+
+
+Boa noite Jonathan, preciso alterar o endereço do meu pedido 
+
+
+Esse é o número do pedido 317497148
+
+
+48196234864 
+
+
+
+Bruna Albacete Pires
+13/07/2000 
+
+
+
+
+(12)982027829
+bubualbacete@hotmail.com
+CEP 90040372; rua Santana 277, apto 1303 bloco 1 
+
+
+
+
+
+
+
+Cliente (Bruna), deseja alterar endereço do pedido 317497148.
+Envio tele entrega, pedido ainda em loja. Endereço para o qual cliente quer a entrega:
+CEP:	CEP 90040372
+Rua:	rua Santana
+Número:	277
+Complemento:	apto 1303 bloco 1 
+Bairro:	FARROUPILHA 
+Cidade: Porto Alegre
+Estado:	RS
+Telefone/e-mail:	(12)982027829 / bubualbacete@hotmail.com
+
+
+
+
+F Registro no U-Bots:
+Tipo de Ticket: Endereço Errado
+Times de Atendimento: Nível 2
+Status Ticket: Aberto
+
+
+
+
+
+
+
+
+
+
+
+----------------------------
+
+
+Franciele
+
+Estou aguardando um medicamento muito importante desde as 18:00 horas 
+
+
+07984434999 
+
+Franciele dos Santos Ferreira 
+
+
+14/11/89 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Mariya Sergeeva Lukanova 
+
+
+85221139049 
+
+
+23/12/1982 
+
+
+mariyalukanova@hotmail.com 
+
+
+(51)998401880 
+
+
+Eu fiz um pedido número #317479649 
+
+
+
+
+
+
+
+Cliente (Mariya), informa que recebeu pedido com item/produto errado.
+Pedido:	317479649
+Item incorreto:	
+Item correto:	Álcool swab com 100 / código 100750
+Horário para entrega:
+Telefone / e-mail:	(51)998401880 / mariyalukanova@hotmail.com 
+Observação: [Mandaram dois saches do produto]
+
+
+Tipo de Ticket: Erro de Separação
+Time de Atendimento: Nível 2
+Status: Aberto
+
+
+
+
+
+
+
+
+
+
+
+
+
+---------------------
+
+
+Eu fiz uma compra hoje pelo app panvel! Achando que iria receber hoje, porém o medicamento Betrat 500mg 42 
+cápsulas não está disponível, aí trancou meu pedido! Poderei retirar somente na segunda dia 7/7 porém eu preciso dos medicamentos para amanhã 
+
+
+
+
+
+
+048.086.679-16 
+
+
+
+43 98492-7283 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+-------------------
+
+
+YUTI ESTORNO
+
+
+
+Yuri Henrique Silva da Rosa
+
+02383468037
+
+03/02/1995 
+
+
+Yurihenri@hotmail.com
+
+
+
+
+----------------------
+
+MARCELO
+
+
+
+Olá Jonathan eu efetuei uma compra pelo site e um dos medicamentos comprei errado, preciso cancelar a compra 
+
+
+
+
+
+Quero fazer uma reclamação do atendimeto 
+
+
+
+
+
+cpf 83006559053 
+
+
+Marcelo de Moura chagas 
+
+
+28/10/1983 
+
+
+
+
+
+
+
+
+-------------------
+
+
+
+
+
+
+
+
+
+
+
+
+
+05417172006 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+--------------
+
+
+
+
+
+
+
+
+
+Foi feito dia 01.07.25 
+
+
+58263594049 
+
+
+Carla Geovana Bichet de Moraes - data nascimento 31/10/1967 
+
+
+Pedido nº 317196856, esse é o número do pedido no site 
+
+
+
+53 981043600 - e-mail carlabichet@gmail.com endereço Rua São Leopoldo 430 apto 104 A - Bairro Cassino - Rio Grande RS CEP 96205180 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+---------------
+
+
+Cliente (Carla), deseja cancelar pedido devido [Arrependimento].
+Forma de pagamento do Pedido: Pagamento Online
+Pedido: 317196856
+Valor: R$ 322.99
+Número do Cartão (6 primeiros / 4 últimos dígitos):
+Telefone/E-mail:	53 981043600 / carlabichet@gmail.com
+Status: [Não Entregue]
+
+
+
+F Registro no U-Bots:
+Tipo de Ticket: Cancelamento
+Motivos de Cancelamentos: [incluir o motivo mais adequado informado pelo cliente]
+Times de Atendimento: Nível 2
+Status Ticket: Aberto
+
+
+
+
+
+
+
+
+---------------------
+
+
+Erro de digitação
+
+
+Cliente (Clotilde), informa que recebeu pedido com item/produto errado.
+Pedido:	317411173
+Item incorreto:	 KIT MONITOR DE GLICEMIA FREESTYLE FREEDOM LITE
+Item correto:	Free style lite
+Telefone / e-mail:	47 997903126 / clotildejunkes@gmail.com 
+Observação: [Produto foi aberto]
+
+Obs.: A cliente afirma que o produto pedido foi o Free style lite, no sistema não encontrei este produto disponível.
+
+
+F Registro no Ubots:
+Tipo de Ticket: Erro de Digitação
+Time de Atendimento: Nível 2
+Status: Aberto
+
+
+
+
+
+75322226915 
+
+
+Clotilde da luz junkes 10/01/1973 
+
+
+clotildejunkes@gmail.com 
+
+
+Rua Fernandes Marques brinhosa 18 
+
+
+47 997903126 
+
+
+
+
+
+
+
+KIT MONITOR DE GLICEMIA FREESTYLE FREEDOM LITE
+
+
+
+FreeStyle Lite
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+----------------------------
+
+
+
+Preciso do meu pedido até as 18 horas , comprei antes do meio dia 
+
+
+Comprei na panvel colombo 
+
+
+
+025.545.559-31 
+
+
+
+Fátima Aparecida Fiala
+22/11/1977 
+
+4199662-7851
+fatimafiala@gmail.com
+
+
+
+Endereço
+Av Santos Dumont, 2800 
+
+
+
+
+Cliente (Fátima), informa que fez pedido em loja e receberia em casa [endereço correto].
+Verificado no sistema OnHere que o pedido está dentro do prazo de entrega.
+Pedido: 317335486
+Data e horário para entrega: 02/07/25 20:00:00
+
+Obs.: No sistema aparece que seria um PIP retirada balcão, mas conforme contato com o atendente da filial a entrega será até às 20h do dia 02/07
+
+
+
+
+Tipo de Ticket: Pedido PIP (Recebe em Casa)
+Time de Atendimento: Suporte
+Status: Fechado
+
+
+
+
+
+
+------
+
+
+
+Meu pedido faltou informação no endereço e foi devolvidl 
+
+
+Mas preciso c urgências e nao posso esperar p amanhã 
+
+
+009.765.140-01 
+
+
+
+
+
+Dagmar Lucia dos Passos Ripinski
+22/09/1984 
+
+
+luciaripinski@live.com
+(51) 99984-4455
+
+
+
+A cliente Lucia Ripinski, cpf 009.765.140-01 do pedido 317358388 afirma que estava em casa para o recebimento do medicamente, vocês conseguem incluir o pedido na próxima programada, a cliente pediu urgência.
+
+
+
+Cliente (Dagmar Lucia), entra em contato referente ao pedido [Seller (MEVO)].
+Sinalizou: [cancelamento do pedido].
+Nº Pedido na plataforma OmniAlô: 	317358388
+CPF (que foi feito o pedido):	009.765.140-01 
+E-mail (atualizado):	luciaripinski@live.com
+Telefone ou WhatsApp:	(51) 99984-4455
+
+
+
+F Registro no U-Bots:
+Tipo de Ticket: Cancelamento
+Motivos de Cancelamentos: [incluir o motivo mais adequado informado pelo cliente]
+Times de Atendimento: Marketplace / Marketplace BKO
+Status Ticket: Aberto
+
+
+-----------------------
+
+
+
+07412650955 
+
+
+
+
+Julia blagitz oklopcic
+01/04/1999 
+
+
+
+
+
+41996972005 
+
+
+juliablagitzo@gmail.com 
+
+
+Al julia da costa 1967 
+
+
+
+
+
+pedido 317295961 
+
+
+
+Cliente (Julia), deseja cancelar pedido devido [motivo do cancelamento].
+Chave PIX:	07412650955
+Data do Pagamento:	01/07/2025 - 20:06h
+Valor:	R$683.98
+Número do Pedido: 317295961
+Forma de pagamento do Pedido: PIX
+Status: [Não Entregue]
+Telefone/E-mail:	41996972005 / juliablagitzo@gmail.com 
+
+
+
+
+F Registro no U-Bots:
+Tipo de Ticket: Cancelamento PIX
+Motivos de Cancelamentos: [incluir o motivo mais adequado informado pelo cliente]
+Times de Atendimento: BKO PIX
+Status Ticket: Aberto
+
+
+
+
+
+
+-----------------------
+
+
+
+
+Pedido número 317342552 
+
+
+
+
+01282922025 
+
+
+
+
+
+Aline Mariah Bof Santos 
+
+
+31/05/1987 
+
+
+
+
+
+
+(51)999988266 
+
+
+Av dr Sezefredo Azambuja Vieira 2277 apto 1303 torre 4 
+
+
+Canoas 
+
+
+Cep 92020020 
+
+
+
+Cliente (Aline), deseja cancelar pedido devido [Atraso na entrega].
+Forma de pagamento do Pedido: Pagamento Online
+Pedido: 317342552
+Valor: R$ 329.74
+Número do Cartão (6 primeiros / 4 últimos dígitos):
+Telefone/E-mail:	(51)999988266 / alinembof@gmail.com
+Status: [Não Entregue]
+
+
+Obs.: Tentei contato com a loja por teams, mas não tive resposta, no sistema os itens : 870840 - Metamucil Fibra Natural Psyllium Sabor Original 174g
+e 117088 - Bolsa Térmica Para Água Quente Panvel Azul 2 Litros não tem estoque, logo a cliente decidiu cancelar o pedido.
+ 
+
+
+
+
+
+
+
+
+
+
+------------------
+
+
+Gostaria de cancelar um pedido 
+
+
+
+
+02166551025 
+
+
+
+
+
+Graciela Machado Caldas 
+
+
+20/02/1987 
+
+
+
+
+
+(53)984170845 
+
+
+gracielacaldas@hotmail.com 
+
+
+
+pedido 317011175
+
+Cliente (Graciela), deseja cancelar pedido devido [Comprou errado].
+Forma de pagamento do Pedido: Pagamento Online
+Pedido: 317011175
+Valor: R$ 63.98
+Número do Cartão (6 primeiros / 4 últimos dígitos):
+Telefone/E-mail:	(53)984170845 / gracielacaldas@hotmail.com 
+Status: [Não Entregue]
+
+
+F Registro no U-Bots:
+Tipo de Ticket: Cancelamento
+Motivos de Cancelamentos: [incluir o motivo mais adequado informado pelo cliente]
+Times de Atendimento: Nível 2
+Status Ticket: Aberto
+
+
+
+
+
+---------------------------
+
+
+Pedido número 317342552 
+
+
+
+Aline Mariah Bof Santos 
+
+
+31/05/1987 
+
+
+
+
+cpf 01282922025 
+
+
+METAMUCIL FIBRA NATURAL PSYLLIUM SABOR ORIGINAL 174G
+
+
+
+(51)999988266 
+
+
+Av dr Sezefredo Azambuja Vieira 2277 apto 1303 torre 4 
+
+
+Canoas 
+
+
+Cep 92020020 
+
+
+
+
+870840 - Metamucil Fibra Natural Psyllium Sabor Original 174g
+117088 - Bolsa Térmica Para Água Quente Panvel Azul 2 Litros
+
+Cliente (Aline), deseja cancelar pedido devido [Atraso na entrega].
+Forma de pagamento do Pedido: Pagamento Online
+Pedido: 317342552
+Valor: R$ 329.74
+Número do Cartão (6 primeiros / 4 últimos dígitos):
+Telefone/E-mail:	(51)999988266 / alinembof@gmail.com
+Status: [Não Entregue]
+
+
+Obs.: Tentei contato com a loja por teams, mas não tive resposta, no sistema os itens : 870840 - Metamucil Fibra Natural Psyllium Sabor Original 174g
+e 117088 - Bolsa Térmica Para Água Quente Panvel Azul 2 Litros não tem estoque, logo a cliente decidiu cancelar o pedido.
+ 
+
+
+
+
+
+
+F Registro no U-Bots:
+Tipo de Ticket: Cancelamento
+Motivos de Cancelamentos: [incluir o motivo mais adequado informado pelo cliente]
+Times de Atendimento: Nível 2
+Status Ticket: Aberto
+
+
+
+
+
+-------------------------
+
+71643370049 
+
+
+
+
+Loraine Beatriz Acosta Veiga
+loraineveiga@hotmail.com
+10/11/1976
+71 991812373 
+
+
+Uber não consegue entregar
+
+
+
+Moro na rua do hospital, quase em frente ao posto de saúde. Na frente da funerária Santan Clara, impossível não achar
+
+
+Loraine Veiga
+Rua Voluntários da Pátria 2065
+Rosário do Sul - RS
+Cep 97590-000 
+
+
+Cliente (Loraine), deseja alterar endereço do pedido XXXXXXXX.
+Envio tele entrega, pedido já em rota de entrega. Endereço para o qual cliente quer a entrega:
+CEP:
+Rua:
+Número:
+Complemento:
+Bairro:
+Cidade:
+Estado:
+Telefone/e-mail:
+F Registro no U-Bots:
+Tipo de Ticket: Endereço Errado
+Times de Atendimento: Nível 2
+Status Ticket: Aberto
+
+
+
+--------------------
+
+
+600.276.870.07 
+
+----------------
+
+
+068.188.829-60 
+
+
+
+valentine frare batalhao 
+
+
+07/04/2002 
+
+
+
+41 9 9182-9454
+valentine.frare@hotmail.com
+rua mato grosso 401 ap 26 blc a 
+
+
+
+
+
+
+
+Cliente (valentine) informa que não recebeu seu pedido, verifico sistema e consta Finalizado/Entregue.
+Pedido: 317249774
+Informar data efetiva da entrega: [01/07/2025 20:48:00]
+Endereço confirmado está [correto].
+Observação: [Não consegui contato com a loja, mandei mensagem por teams]
+Telefone/E-mail:	41 9 9182-9454 / valentine.frare@hotmail.com
+
+
+
+
+
+
+F Registro no U-Bots:
+Tipo de Ticket: Pedido Finalizado Sem entrega
+Time de Atendimento: Nível 2
+Status Ticket: Aberto 
+
+-------------------
+
+
+
+fiz um pedido e não recebi 
+
+valentine frare batalhao 
+
+
+07/04/2002 
+
+
+41 9 9182-9454
+valentine.frare@hotmail.com
+rua mato grosso 401 ap 26 blc a 
+
+
+
+
+
+
+
+
+
+
+
+
+-------------------
+
+
+
+
+
+
+
+
+06130958986 
+
+
+Ester Camara 24/04/1988 
+
+
+No documento esta Ester Camara Strapasson de Souza 
+
+
+
+estercamara78@gmail.com
+49991748348
+Mansueto Tirelli 20 
+
+
+
+
+
+
+
+Cliente (Ester), deseja cancelar pedido devido [motivo do cancelamento].
+Forma de pagamento do Pedido: Pagamento Online
+Pedido: 317278817
+Valor: R$ 138.14
+Número do Cartão (6 primeiros / 4 últimos dígitos):
+Telefone/E-mail:	49991748348 / estercamara78@gmail.com
+Status: [não registrado pela filial]
+
+
+
+F Registro no U-Bots:
+Tipo de Ticket: Cancelamento
+Motivos de Cancelamentos: [incluir o motivo mais adequado informado pelo cliente]
+Times de Atendimento: BKO
+Status Ticket: Aberto
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+--------------------------
+
+
+86330233004
+Eduarda Pereira
+11/11/99
+Eduardapfagundes@gmail.com
+51 995345036 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+pedido 317207767
+
+Adriana Teresinha da Silva 
+
+
+CPF: 00015038041 
+
+
+
+
+Cliente (Adriana) pede a devolução do valor do item em falta.
+Pedido: 317207767
+Código/Nome do Item em falta:	979900 / JANUMET 50/850MG 56 COMPRIMIDOS REVESTIDOS
+Valor: R$	R$503.55
+Enviar pedido entre (horário) e (horário) horas.
+
+
+
+F Registro no U-Bots:
+Tipo de Ticket: Produto em Falta
+Código do Item em Falta: [incluir o código do item em falta]
+Nome do Item em Falta: [incluir nome do item em falta, se houver mais de um incluir nome ao lado e também quantidade] - retirar do sistema OmniAlô
+Time de Atendimento: Nível 2
+Status: Aberto
+
+
+
+
+
+
+
+317214014 
+
+
+
+
+
+86330233004
+Eduarda Pereira
+11/11/99
+Eduardapfagundes@gmail.com
+51 995345036 
+
+R Visconde Do Herval, 469, Apto 303
+Menino Deus, Porto Alegre - RS, 90130151
+
+
+
+
+
+
+
+Cliente (Eduarda) reclama da entrega em atraso, verificado pedido está atrasado.
+Pedido: 317214014
+Data e horário para entrega:
+Endereço completo e ponto de referência: R Visconde Do Herval, 469, Apto 303 Menino Deus, Porto Alegre - RS, 90130151
+Telefone/E-mail:	51 995345036 / Eduardapfagundes@gmail.com
+
+ 
+F Registro no U-Bots:
+Tipo de Ticket: Atraso na Entrega
+Time de Atendimento: Nível 2
+Status Ticket: Aberto
+
+
+
+
+
+
+
+
+
+
+
+
+--------------------------------
+
+03093790085 
+
+
+
+
+sabrina maria mantese 
+
+
+03/06/2004 
+
+
+mantesesabrina@gmail.com 
+
+
+54981576883 
+
+rua ercilia sgorla luza, 37 
+
+
+
+
+
+
+Cliente (sabrina), deseja cancelar pedido devido [Pedido trancou no sistema].
+Chave PIX:	03093790085
+Data do Pagamento:	01/07/2025 - 08:22h	
+Valor:	R$ 27.88
+Número do Pedido: 317137739
+Forma de pagamento do Pedido: PIX
+Status: [Não Entregue]
+Telefone/E-mail:	54981576883 / mantesesabrina@gmail.com 
+
+
+
+
+
+F Registro no U-Bots:
+Tipo de Ticket: Cancelamento PIX
+Motivos de Cancelamentos: [incluir o motivo mais adequado informado pelo cliente]
+Times de Atendimento: BKO PIX
+Status Ticket: Aberto
+
+
+
+
+
+
+
+
+
+
+-----------------------------------
+
+
+
+
+Sheila, obrigada pela confirmação! Vou encaminhar seu caso para um colega do Sac Panvel, que poderá verificar detalhadamente a situação do xarope de guaco que ficou pendente na sua entrega e te dar um retorno mais completo.
+
+Aguarde um momento, por favor. 😊 
+
+
+
+
+A cliente NATALIA cpf 325.026.868-22 entrou em contato afirmando que o pedido 317131348 não foi entregue e o status do pedido está como finalizado.
+ 
+
+
+
+
+325.026.868-22 
+
+
+Cliente (Natália) informa que não recebeu seu pedido, verifico sistema e consta Finalizado/Entregue.
+Pedido: 317131348
+Informar data efetiva da entrega: [01/07/2025 11:04:00]
+Endereço confirmado está [correto/incorreto].
+Observação: [Não consegui contato com a loja, mas mandei mensagem pelo teams]
+Telefone/E-mail:	11 9 5758-0027 / natcressoni@hotmail.com
+
+
+
+
+F Registro no U-Bots:
+Tipo de Ticket: Pedido Finalizado Sem entrega
+Time de Atendimento: Nível 2
+Status Ticket: Aberto
+
+
+
+
+Natália Cressoni Caldeira Brant 
+
+
+28/08/1985 
+
+
+Por favor, confirme para mim seu telefone, e-mail e endereço completo? 
+
+
+
+Enviada por Jonathan Souza da Silva
+telefone 11 9 5758-0027 
+
+
+Endereço
+Rua Frederico Guarinon 419 ap112
+CEP 05713-460 
+
+
+
+
+Cliente (Natália) reclama da entrega em atraso, verificado pedido está atrasado.
+Pedido: 317131348
+Data e horário para entrega:	01/07/2025 14:00:00
+Endereço completo e ponto de referência:Rua Frederico Guarinon 419 ap112 CEP 05713-460 
+Telefone/E-mail:	11 9 5758-0027 / natcressoni@hotmail.com
+ 
+F Registro no U-Bots:
+Tipo de Ticket: Atraso na Entrega
+Time de Atendimento: Nível 2
+Status Ticket: Aberto
+
+
+
+
+
+
+
+
+----------------------------------
+
+009.610.390-60
+Sheila da Silva Naibert
+10/10/2001
+Sheilanaiberts@gmail.com
+51 98060-8892 
+
+
+
+
+
+
+
+
+Cliente (Sheila), informa que recebeu pedido com item/produto errado.
+Pedido:	316819565
+Item correto:	Faltou 1 XAROPE DE GUACO G500 BALSÂMICO 150 ML
+Horário para entrega:	29/06/2025 22:00:00
+Telefone / e-mail:	51 98060-8892 / Sheilanaiberts@gmail.com
+
+
+
+
+
+F Registro no U-Bots:
+Tipo de Ticket: Erro de Separação
+Time de Atendimento: Nível 2
+Status: Aberto
+
+
+
+
+
+------------------------
+
+
+07670088000106 
+
+
+
+Cliente (VFAIR TRADE COMERCIO), solicitou Nota Fiscal DANFe impressa do pedido 317171497.
+Cliente ciente que será encaminhada para o e-mail:	suellem.bittencourt@veja.fr 
+
+
+
+
+
+F Registro no U-Bots:
+Tipo de Ticket: Nota Fiscal
+Time de Atendimento: Nível 2
+Status: Aberto
+
+
+
+
+--------------
+
+Bruna
+
+
+02241139092 
+
+
+Bruna Parode de Cordova 16/06/1991 
+
+
+brunadecordova@gmail.com 
+
+
+48 991731343 
+
+
+Comprei pelo marketing place mevo 
+
+
+
+
+
+
+
+Cliente (Bruna) reclama da entrega em atraso, verificado pedido está atrasado.
+Pedido: 317209920
+Data e horário para entrega:	01/07/2025 16:37:00
+Endereço completo e ponto de referência:
+Telefone/E-mail:	48 991731343 
+
+Obs.: Cliente entrou em contato para saber do pedido, mas recebeu contato durante o protocolo que o pedido estava a caminho.
+
+
+F Registro no U-Bots:
+Tipo de Ticket: Atraso na Entrega
+Time de Atendimento: Nível 2
+Status Ticket: Aberto
+
+
+
+
+
+
+
+
+
+------------------------
+
+Cliente (LUCINEI ), deseja cancelar pedido devido [arrependimento].
+Chave PIX: 82646694920
+Data do Pagamento: 19/06
+Número do Pedido: 314999039
+Forma de pagamento do Pedido: PIX
+Status: [Não Entregue]
+Telefone/E-mail: lombardilucinei@gmail.com (43) 98488-4703
+
+
+Obs.: Novo protocolo porque afirma que a fonte pagadora foi o itaú, comprovante em anexo.
+
+Meu CPF 826 466 949 20 
+
+
+
+
+
+Meu CPF 826 466 949 20 
+
+Lucinei Aparecida Lombardi 
+
+
+Nascimento 
+
+
+25/10/1973 
+
+Cliente (Lucinei), deseja cancelar pedido devido [motivo do cancelamento].
+Chave PIX:
+Data do Pagamento:
+Valor:
+Número do Pedido: XXXXXXXX
+Forma de pagamento do Pedido: PIX
+Status: [Entregue/Não Entregue]
+Telefone/E-mail:
+F Registro no U-Bots:
+Tipo de Ticket: Cancelamento PIX
+Motivos de Cancelamentos: [incluir o motivo mais adequado informado pelo cliente]
+Times de Atendimento: BKO PIX
+Status Ticket: Aberto
+
+
+
+------------------------------------
+
+
+
+
+
+03093790085
+Sabrina Maria Mantese
+03/06/2004
+mantesesabrina@gmail.com
+54981576883 
+
+
+SABRINA MARIA MANTESE
+03093790085
+mantesesabrina@gmail.com
+(54) 98157-6883
+
+
+
+
+-------------------------
+
+
+
+
+
+
+
+
+RAQUEL
+
+
+96716525068 
+
+
+
+RAQUEL FLORES SOARES DE OLIVEIRA
+96716525068
+raquelflores24@hotmail.com
+(55) 99628-5321
+
+
+
+
+
+R GENTIL MACIEL, 75 NOSSA SENHORA DAS DORES - SANTA MARIA - RS - 97095190
+
+
+
+
+Cliente (RAQUEL), deseja cancelar pedido devido [PROBLEMAS COM RECEITA].
+Forma de pagamento do Pedido: Pagamento Online
+Pedido: 317027015
+Valor: R$ 62.69
+Número do Cartão (6 primeiros / 4 últimos dígitos):
+Telefone/E-mail:	(55) 99628-5321 / raquelflores24@hotmail.com
+Status: [/Não Entregue]
+
+F Registro no U-Bots:
+Tipo de Ticket: Cancelamento
+Motivos de Cancelamentos: [incluir o motivo mais adequado informado pelo cliente]
+Times de Atendimento: Níve
+
+
+
+
+
+
+
+
+
+-----------------
+
+
+Cliente (DESIREE) reclama da entrega em atraso, verificado pedido está atrasado.
+Pedido: 317115365
+Data e horário para entrega:	30/06/2025 21:23:00
+
+Endereço completo e ponto de referência:	R CORONEL CARLOS BARDELLI, 426
+Telefone/E-mail:	(41) 99929-7808 / deediniz@hotmail.com
+
+ 
+F Registro no U-Bots:
+Tipo de Ticket: Atraso na Entrega
+Time de Atendimento: Nível 2
+Status Ticket: Aberto
+
+
+
+
+07901501901 
+
+
+DESIREE DINIZ DE SOUZA SIQUEIRA
+07901501901
+deediniz@hotmail.com
+(41) 99929-7808
+
+
+------------------------------
+
+Cliente (Deise), deseja cancelar pedido devido [comprou errado].
+Forma de pagamento do Pedido: Pagamento Online
+Pedido: 316574097
+Valor: R$59.9
+Telefone/E-mail:
+patzlaffana92@gmail.com
+(55) 99175-5378
+Status: [Não Entregue]
+
+
+
+Status: [Entregue/Não Entregue]
+F Registro no U-Bots:
+Tipo de Ticket: Cancelamento
+Motivos de Cancelamentos: [incluir o motivo mais adequado informado pelo cliente]
+Times de Atendimento: Nível 2
+Status Ticket: Aberto
+
+
+
+Queria saber sobre o estorno ESTORNO
+
+CPF 06015954914 
+
+
+Deise Cristina Patzlaff
+20/02/1987
+deisecristina836@gmail.com 
+
+
+
+
+
+
+
+
+
+
+
+
+-------------------
+
+
+
+
+
+
+
+
+
+------------
+
+
+Acabei de receber um produto que comprei e, pra minha surpresa, ele chegou vencido. Sinceramente, não entendo como é possível uma loja tão reconhecida enviar um item fora da validade.
+
+Estou solicitando a troca do produto por outro com validade a partir de 2026, no mínimo. Aguardo retorno. 
+
+MEDICAMENTO VENCIDO
+
+cpf 71769876103 
+
+
+Xiomara shantel alvarez chapilliquen
+07/09/1994 
+
+
+51997557213 
+
+
+xiomaraa7794@gmail.com 
+
+rua bento martin 702 - a`305 
+
+
+
+EFFACLAR DUO(+) FPS30 LA ROCHE-POSAY 40ML
+
+
+842970
+
+validade está para 09/2024 
+
+
+
+
+Cliente (Xiomara), informa que recebeu pedido com produto [avariado ou vencido]
+Pedido:	317104038
+Código e Nome do Produto:	842970  / EFFACLAR DUO(+) FPS30 LA ROCHE-POSAY 40ML
+Detalhe do item recebido: [ vencido, validade está para 09/2024 ]
+Horário para entrega:	30/06/2025 20:54:00
+Observação: [cliente informa que o produto recebido está fechado/lacrado]
+Telefone / e-mail:	51997557213 / xiomaraa7794@gmail.com 
+
+
+
+
+F Registro no U-Bots:
+Tipo de Ticket: Produto Avariado
+Time de Atendim
+
+
+
+
+
+
+
+
+
+
+
+
+
+----------------------
+
+Pedido 316935017 
+
+
+048104679-88
+Maria Antonieta Sangalli Silva
+14/01/1986
+(48) 98808.6848
+ma_fpolis@yahoo.com.br 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+-------
+
+04051536009 
+
+
+
+
+
+
+Priscila Apolinaria da Silva
+28/04/1997 
+
+
+
+
+
+51981341800
+Pri.apolinaria97@gmail.com
+Roque calage 247, apto 606 
+
+
+
+
+
+Cliente (Priscila) reclama da entrega em atraso, verificado pedido está atrasado.
+Pedido: 317108087
+Data e horário para entrega:	30/06/2025 20:12:00
+Endereço completo e ponto de referência:	Roque calage 247, apto 606
+Telefone/E-mail:	51981341800 / Pri.apolinaria97@gmail.com
+
+F Registro no U-Bots:
+Tipo de Ticket: Atraso na Entrega
+Time de Atendimento: Nível 2
+Status Ticket: Aberto
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+--------------------------
+
+
+
+
+
+JONATAN DIEDRICH VICENTE
+04865966056
+johvicente123@gmail.com
+(51) 92080-111
+
+
+
+
+048.659.660-56
+
+
+
+
+Cliente (JONATAN), deseja cancelar pedido devido [motivo do cancelamento].
+Chave PIX:	048.659.660-56
+Data do Pagamento:	30/06/2025 - 17:23h
+Valor:	R$37.49
+Número do Pedido: 317070862
+Forma de pagamento do Pedido: PIX
+Status: [Entregue]
+Telefone/E-mail:	(51) 92080-111 / johvicente123@gmail.com
+
+ 
+
+
+
+F Registro no U-Bots:
+Tipo de Ticket: Cancelamento PIX
+Motivos de Cancelamentos: [incluir o motivo mais adequado informado pelo cliente]
+Times de Atendimento: BKO PIX
+Status Ticket: Aberto
+
+
+
+
+
+
+
+
+
+
+
+
+
+Oi! Preciso de ajuda, meu pedido está muito atrasado 
+
+
+Pedido 317017059 
+
+
+
+cpf 03209535051 
+
+
+
+
+Julia Hartmann Mozetic 
+
+
+18/10/1996 
+
+
+
+51984341278 
+
+
+mozeticjulia@gmail.com 
+
+
+Rua Santana 466 302 
+
+
+
+
+Cliente (Julia) reclama da entrega em atraso, verificado pedido está atrasado.
+Pedido: 317017059
+Data e horário para entrega:	30/06/2025 16:02:00
+
+Endereço completo e ponto de referência: Rua Santana 466 apto 302
+Telefone/E-mail:	51984341278 / mozeticjulia@gmail.com 
+
+
+
+
+F Registro no U-Bots:
+Tipo de Ticket: Atraso na Entrega
+Time de Atendimento: Nível 2
+Status Ticket: Aberto
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+-------------------
+
+
+96851651068 
+
+
+
+
+
+Cliente (ALINE) reclama da entrega em atraso, verificado pedido está atrasado.
+Pedido: 317079012
+Data e horário para entrega:	30/06/2025 18:51:00
+Endereço completo e ponto de referência:	Rua SAO CARLOS, 621 (101) FLORESTA
+Telefone/E-mail:	96851651068 / alinebranchi@gmail.com
+
+
+
+F Registro no U-Bots:
+Tipo de Ticket: Atraso na Entrega
+Time de Atendimento: Nível 2
+Status Ticket: Aberto
+
+
+ - PORTO ALEGRE - RS - 90220121
+
+ ZELLER BRANCHI
+96851651068
+alinebranchi@gmail.com
+(51) 99316-0435
+
+
+
+
+
+
+
+
+-----------------------------
+
+
+
+
+Cristiano Duarte vaz
+99066491000
+08/06/1980
+cristiano vaz.vz@gmail.com 
+
+19:22
+051981192013 
+
+
+
+
+
+
+-----------------
+
+PAULO CESAR PEREIRA
+
+
+
+
+95146857920
+paullocp@gmail.com
+(47) 99997-4060
+
+
+
+95146857920 
+
+
+
+Cliente (PAULO) reclama da entrega em atraso, verificado pedido está atrasado.
+Pedido: 317078074
+Data e horário para entrega:	30/06/2025 18:48:00
+Endereço completo e ponto de referência:
+Telefone/E-mail:	(47) 99997-4060 / paullocp@gmail.com
+
+ 
+F Registro no U-Bots:
+Tipo de Ticket: Atraso na Entrega
+Time de Atendimento: Nível 2
+Status Ticket: Aberto
+
+
+317078075 cancelado
+
+317078074 entregue
+
+
+
+-------------------
+
+Patricia lovato
+21/07/1990 
+
+
+
+
+
+54991077319
+patylovato@hotmail.com
+Rua jardim botânico 427
+Presidente Vargas 
+
+
+
+Cliente (Patricia), deseja cancelar pedido devido [Troca de endereço, vai comprar em outra farmácia].
+Forma de pagamento do Pedido: Pagamento Online
+Pedido: 317068775
+Valor: R$ 46.09
+Número do Cartão (6 primeiros / 4 últimos dígitos):
+Telefone/E-mail:	54991077319 / patylovato@hotmail.com
+Status: [Não Entregue]
+
+
+F Registro no U-Bots:
+Tipo de Ticket: Cancelamento
+Motivos de Cancelamentos: [incluir o motivo mais adequado informado pelo cliente]
+Times de Atendimento: Nível 2
+Status Ticket: Aberto
+
+
+
+
+
+
+
+
+
+
+
+
+Cliente (Antonio), informa que recebeu item errado, produto diferente do que é apresentado no Site/App.
+Pedido:	316974133
+Código e Nome do Produto:	SABONETE LÍQUIDO EPIDAC OC PELE OLEOSA E ACNEICA 300ML / 110952
+Detalhe da imagem que cliente informou: [desenho / cor / outros detalhes]
+Telefone/E-mail:	51 99126 2818 
+Observação: [cliente informa que o produto recebido está fechado/lacrado]
+
+Obs.: Cliente afirma que o produto não possui aplicador como aparece na imagem
+
+
+F Registro no U-Bots:
+Tipo de Ticket: Imagens Trocadas
+Time de Atendimento: Nível 2
+Status: Aberto
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+593.911.700-72 
+
+
+Antonio Carlos Scharnovski Filhoo 
+
+
+telefone 51 99126 2818 
+
+
+
+
+---------------------------
+
+
+Gostaria de trocar um medicamento que fiz a compra no site hoje, pois não havia percebido que é genérico 
+
+
+2839869
+
+92883737991 
+
+
+
+
+Sandra Mara Candido Pagnoncelli
+01-05-1976 
+
+
+Email: sandra.pagnoncelli@hotmail.com
+Endereço:Linha Ervalzinho Ouro verde/SC
+Telefone:49 988291357 
+
+
+
+Libian 2.5
+
+
+
+Cliente (Sandra), solicitou troca do item [TIBOLONA 2,5MG 30 COMPRIMIDOS EMS GENÉRICO] pelo motivo [Comprou errado]. Pedido: [316969304]
+Ciente solicitou que a troca seja realizada por entrega, ciente da cobrança da taxa de entrega.
+Cliente informa que o produto está fechado/lacrado.
+Informe abaixo se terá valor de diferença entre os produtos para ser realizada a troca:
+Produto recebido: [646310 / TIBOLONA 2,5MG 30 COMPRIMIDOS EMS GENÉRICO / R$419.90]
+Produto solicitado: [409560 / Libiam 2,5 Mg 28 Comprimidos / R$899,00]
+Total de diferença a ser paga pelo cliente: [479,10]
+Forma de pagamento da diferença: [Dinheiro / Cartão POS]
+Dia/Horário para a entrega:
+Telefone/E-mail:	49 988291357 / sandra.pagnoncelli@hotmail.com
+
+ 
+Registro no U-Bots:
+Tipo de Ticket: Troca de Item
+Time de Atendimento: Nível 2
+Status: Aberto
+
+Cliente (Sandra), solicitou troca do item [TIBOLONA 2,5MG 30 COMPRIMIDOS EMS GENÉRICO] pelo motivo [Comprou errado]. Pedido: [316969304]
+Ciente solicitou que a troca seja realizada por entrega.
+Cliente informa que o produto está fechado/lacrado.
+Informe abaixo se terá valor de diferença entre os produtos para ser realizada a troca:
+
+Produto recebido: [Código / Nome do Item / Valor]
+Produto solicitado: [Código / Livial 2,5mg Com 28 Comprimidos / Valor]
+
+Total de diferença a ser paga pelo cliente: [XXXX]
+Tipo de entrega: Rápida/Programada - Valor da Entrega: XXXX
+Forma de pagamento da diferença: [Dinheiro / Cartão POS]
+Dia/Horário para a entrega:
+Telefone/E-mail:
+Registro no U-Bots:
+Tipo de Ticket: Troca de Item
+Time de Atendimento: Nível 2
+Status: Aberto
+
+
+
+
+Cliente (Sandra), deseja cancelar pedido devido [Comprou medicamento errado].
+Chave PIX:	92883737991
+Data do Pagamento:	30/06/2025 - 10:29h
+Valor:	R$419.9
+Número do Pedido: 316969304
+Forma de pagamento do Pedido: PIX
+Status: [Não Entregue]
+Telefone/E-mail:49 988291357 / sandra.pagnoncelli@hotmail.com
+
+
+
+
+F Registro no U-Bots:
+Tipo de Ticket: Cancelamento PIX
+Motivos de Cancelamentos: [incluir o motivo mais adequado informado pelo cliente]
+Times de Atendimento: BKO PIX
+Status Ticket: Aberto
+
+-----------------------
+
+
+
+Tainá
+
+
+eu usei conforme o indicado na bolsa 
+
+e derreteu o tecido da volta 
+
+
+
+
+85583057068 
+
+
+Tainá Stefani 
+
+
+13/05/2005 
+
+
+
+
+
+
+
+
+Cliente (Nome), informa que recebeu pedido com produto [avariado ou vencido]
+Pedido:
+Código e Nome do Produto:
+Detalhe do item recebido: [se avariado o que aconteceu / vencido, qual a data de vencimento]
+Horário para entrega:
+Observação: [cliente informa que o produto recebido está fechado/lacrado]
+Telefone / e-mail:
+F Registro no U-Bots:
+Tipo de Ticket: Produto Avariado
+Time de Atendimento: Nível 2
+Status: Aberto
+
+
+
+
+Cliente (Nome), formaliza reclamação do produto Panvel abaixo.
+**** colar reclamação ajustada e formatada ****
+Produto:
+Lote:
+Data de Fabricação/Validade:
+Telefone/E-mail cliente:
+Ticket de atendimento:
+F Registro no U-Bots:
+Tipo de Ticket: Reclamação Produto Panvel
+Time de Atendimento: BKO
+Status: Aberto
+
+
+----------------
+
+
+
+
+
+Isabel
+
+
+Preciso cancelar um pedido de dois colírios 
+
+
+
+
+
+Final 1668 
+
+
+CPF 14096277053
+
+
+
+Isabel Cristina Bermúdez Guedes 19/03/1953 
+
+
+
+Tel 51 984-370683, 51 3372-5607, email isabelguedes7@gmail.com, Av João Pessoa 1175 AP 209, CEP 90040-001 Porto Alegre RS 
+
+
+
+
+--------------
+
+92200400 
+
+
+Carla
+
+
+Está no endereço errado 
+
+
+Na hora de fazer pedido foi errado 
+
+carlamateusmauricio@gmail.com
+(51) 99514-0847
+
+
+
+Endereço para entrega na Henrique dias 700  canoas 
+
+
+00071047077 
+
+
+
+Cliente (Carla), deseja alterar endereço do pedido 317043844.
+Envio tele entrega, pedido já em rota de entrega. Endereço para o qual cliente quer a entrega:
+CEP:	92200400
+Rua:	Henrique dias 
+Número:	700
+Complemento:	
+Bairro:	Rio Branco
+Cidade:	 canoas 
+Estado:
+Telefone/e-mail:	(51) 99514-0847 / carlamateusmauricio@gmail.com
+
+
+
+F Registro no U-Bots:
+Tipo de Ticket: Endereço Errado
+Times de Atendimento: Nível 2
+Status Ticket: Aberto
+
+
+ 

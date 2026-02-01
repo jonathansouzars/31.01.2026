@@ -1,0 +1,4226 @@
+Pedido PIP podemos reagendar, mas não podemos por exemplo, abrir protocolo de erro de separação
+
+A cliente primeiro precisa entrar em contato com a loja e se a loja se negar a fazer a entrega então podemos abrir protocolo para o nível 2
+
+
+
+
+
+
+
+-----------
+
+
+
+
+Protocolo de reclamação não tem prazo para resposta
+por e-mail
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Pedido entregue, mas na receita diz um medicamento e o entregue é outro
+
+Ex. verutex e verutex b
+
+Abrir como receita para o setor responsável prosseguir com o atendimento
+
+obs.: Farmacêutico não poderia ter liberado
+
+
+
+
+
+
+----------------
+
+Coloquei no seu protocolo o melhor horário para a senhora, mas não posso dizer como está a demanda da loja 
+
+
+
+
+
+
+
+------------
+
+
+Número do pedido
+
+353939687
+
+
+
+
+
+
+
+13/01/2026 20:07:47 PEDIDO INICIADO
+PEDIDO REALIZADO
+ANA CLAUDIA MORAES FERREIRA
+13/01/2026 20:07:49 AGUARDANDO PAGAMENTO
+PEDIDO REALIZADO
+ANA CLAUDIA MORAES FERREIRA
+13/01/2026 20:09:30 INTERNET PENDENTE
+PEDIDO CONFIRMADO
+13/01/2026 20:10:00 IMPRESSO
+PEDIDO SENDO PREPARADO
+13/01/2026 20:19:30 PENDENTE EMISSAO CUPOM PDV
+
+
+
+Significa que por algum motivo a loja parou de registrar o pedido, por exemplo, falta de algum produto 
+PENDENTE EMISSAO CUPOM PDV
+
+
+
+---------------------------
+
+
+
+
+
+
+
+
+
+Número do pedido
+
+353859909
+
+
+
+Entrega Programada - R$ 6.90
+p/ frete grátis R$ 182.10
+FL 31 - Até 4 HORAS
+14/01/2026 das 09h ás 13h
+
+Entrega Rápida - R$ 9.90
+FL 397 - Até 50 MINUTOS
+
+
+
+Loja que faria entrega rápida estava fechada então pedido foi redirecionado para loja 31
+como entrega rápida mesmo que a loja 31 só fizesse entrega programada neste endereço
+
+
+
+
+
+
+
+
+
+
+
+------------------
+
+
+
+
+
+
+Caso a senhora acredite que ainda esteja demorando a senhora pode voltar a contactar o sac pelo whatsapp e também pode acionar a loja pelo whatsapp que passei
+
+
+
+
+
+
+---------
+
+
+
+
+
+Não sei o que aconteceu na loja, mas caso seja a falta estou tentando antecipar qualquer problema para que seu pedido seja entregue 
+
+
+
+
+
+
+
+
+
+
+
+----------------
+
+
+
+Certo, no caso o prazo de estorno é de acordo com o padrão de operação dos bancos! A Panvel cancela seu pedido, envia a solicitação de devolução para o adquirente do cartão e para o banco emissor, na qual fará o acerto em sua fatura, podendo ocorrer em até duas faturas. 
+
+
+
+
+
+
+
+
+--------------
+
+
+
+
+
+Como produto foi aberto e utilizado a loja não faria a troca, mas como a senhora afirma que é um problema na fabricação do produto, a responsabilidade é da fabricante
+
+
+
+
+
+
+-----------
+
+Seu pedido está em análise🕵️‍♀️
+Alguns pedidos passam por verificações adicionais (como análise de crédito e de cadastro) antes de serem aprovados. Esses critérios são definidos pelas administradoras, e infelizmente não temos acesso direto a essas informações.
+⏳ O prazo para o processamento é de até 48 horas úteis. Após esse período, o pedido será aprovado e seguirá normalmente ou será automaticamente cancelado.
+Caso o pedido não prossiga e o estorno não ocorra automaticamente em até 48 horas após o cancelamento, a senhora deverá entrar em contato conosco para realizar a solicitação. Nesses casos, o prazo para efetivação do estorno é de até duas faturas subsequentes, conforme a data de fechamento da sua fatura.
+
+O senhor deseja aguardar a análise ou prefere que cancelemos o pedido agora? Fico à disposição para seguir conforme sua preferência. 💬 
+
+
+
+
+
+
+Seu pedido está em análise🕵️‍♀️
+Alguns pedidos passam por verificações adicionais (como análise de crédito e de cadastro) antes de serem aprovados. Esses critérios são definidos pelas administradoras, e infelizmente não temos acesso direto a essas informações.
+⏳ O prazo para o processamento é de até 48 horas úteis. Após esse período, o pedido será aprovado e seguirá normalmente ou será automaticamente cancelado.
+Caso o pedido não prossiga e o estorno não ocorra automaticamente em até 48 horas após o cancelamento, a senhora deverá entrar em contato conosco para realizar a solicitação. Nesses casos, o prazo para efetivação do estorno é de até duas faturas subsequentes, conforme a data de fechamento da sua fatura.
+
+A senhora deseja aguardar a análise ou prefere que cancelemos o pedido agora? Fico à disposição para seguir conforme sua preferência. 💬 
+
+
+
+
+
+
+
+
+
+
+
+Caso o pedido não prossiga e o estorno não ocorra automaticamente em até 48 horas após o cancelamento, a senhora deverá entrar em contato conosco para realizar a solicitação. Nesses casos, o prazo para efetivação do estorno é de até duas faturas subsequentes, conforme a data de fechamento da sua fatura.
+
+
+
+
+
+------------
+
+
+
+
+
+
+PBM quer trocar de loja, não pode trocar, teria que cancelar e fazer novamente o pedido
+
+Exceção:
+Quando não precisa alterar endereço da cliente.
+o pedido é retirada balcão e está apenas como impresso então é possível alterar de loja
+
+
+
+
+
+
+
+
+
+----------------------
+
+
+
+
+
+Exemplo de débito online
+
+
+
+Número do pedido
+
+349671556
+
+
+
+
+
+
+
+
+
+
+
+
+---
+
+
+
+
+
+
+O sac pode diz para cliente ir na loja para poder fazer o vale troca,  assinar termo
+Mas caso seja tele entrega a loja pode oferecer um vale troca mesmo que a cliente não vá na loja presencialmente
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+---
+
+
+ex cliente tem dois vales trocas dentro do sistema
+ela pode usar um de deles e quando zerar, ela pode usar o outro
+mas não pode cumular os dois em uma única compra
+
+
+
+
+
+
+
+
+
+
+---
+
+sac das lojas não fazem logística reversa
+abrir para BKO
+
+
+ex:
+Número do pedido
+
+346279451
+
+
+
+
+
+
+
+
+
+---
+
+
+
+Pedido marketplace out do ifood vem do estoque da panvel, mas não é a panvel que entrega
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+---
+
+As únicas mini cd que não sai em separação são:
+
+
+
+Mini cd fica em separação
+
+as outras fica como impresso
+
+
+ex:
+
+14/12/2025 18:13:08 PEDIDO INICIADO
+PEDIDO REALIZADO
+14/12/2025 18:13:10 EM ANALISE MANUAL
+PEDIDO REALIZADO
+14/12/2025 18:13:13 PENDENTE
+PEDIDO REALIZADO
+14/12/2025 18:13:13 AGUARDANDO PAGAMENTO
+PEDIDO REALIZADO
+14/12/2025 18:14:10 EM SEPARACAO
+PEDIDO REALIZADO
+
+
+
+
+
+---
+
+
+local em SC que é feita a aplicação domiciliar
+
+APLICAÇÃO FERINJECT DOMIC TRANSUL-POA
+
+
+
+Balneario camburiu
+itajai
+itapema
+
+
+
+
+
+
+
+
+
+---
+
+
+Verificado que cliente (ALESSANDRO ) está com cadastro duplicado.
+Nome: ALESSANDRO PORTELLA
+CPF: 01319622054
+Telefone: 51981040642
+E-mail: ahportella@outlook.com
+
+Cliente quer reativar o convênio da CABERGS, no legado aparece dois cadastros e em um deles tem a opção deste convênio teria como unificar os cadastros para ele ter acesso ao convênio.
+
+
+
+Unificação de cadastro envia-se para BKO
+Neste caso em um dos cadastros o cliente tem convênio do cabergs e quer ter acesso a este convênio
+
+
+
+
+
+---
+
+
+
+
+A senhora tem cadastro no laboratório para ter o desconto de laboratório?
+
+
+
+
+
+
+
+
+
+---
+
+
+
+Desconto de laboratório
+inconsistência de valores
+
+
+é de até 2 faturas
+
+
+
+
+---
+
+
+
+
+
+
+Assim com em análise manual, internet pendente pedimos comprovante e podemos cancelar no omni
+
+
+
+
+
+
+
+
+
+---
+
+
+Ver esse caso para entender
+
+Ticket #3388413 - Pedido Baixou na Filial Errada - cliente precisa pra "ontem"
+ 
+
+
+
+
+
+---
+
+Protocolo de produto em falta
+
+
+
+28/11/2025 07:30:12 PEDIDO INICIADO
+PEDIDO REALIZADO
+28/11/2025 07:30:15 EM ANALISE MANUAL
+PEDIDO REALIZADO
+28/11/2025 07:30:17 PENDENTE
+PEDIDO REALIZADO
+28/11/2025 07:30:17 AGUARDANDO PAGAMENTO
+PEDIDO REALIZADO
+28/11/2025 07:31:00 AGUARDANDO REMESSA DO CD
+PEDIDO CONFIRMADO
+01/12/2025 16:17:54 RECEBIDO DO CD
+PEDIDO CONFIRMADO
+01/12/2025 16:18:05 IMPRESSO
+PEDIDO SENDO PREPARADO
+
+
+
+
+
+
+
+
+Verificado que a filial 739 possui o item em questão, solicito transferência do pedido e agenda para o mesmo horário 13h
+
+Pedido: 344737885
+
+Telefone e e-mail:  bennii.nascimento@hotmail.com (51) 98494-7118
+
+Filial 703 esta com erro, baixou D+N e ficou no impresso.
+
+
+
+O que significa D+N???
+
+
+
+
+
+
+
+
+
+---
+
+Código 3213 para poder acessar o endereço da cliente com receita no pedido
+
+
+
+
+
+
+---
+
+
+NO BKO PIX podem mandar comprovante de cancelamento
+Mesmo prazo de 3 dias úteis
+
+
+
+
+
+
+
+
+
+
+
+---
+
+O cliente caso tenha desconto de PBM tem direito a desconto em 2 mounjaro,
+
+
+Número do pedido
+
+342002151
+
+neste pedido o cliente comprou uma caixa, e queimou um dos descontos,
+caso cliente cancele o pedido, e faça um novo pedido com duas caixas uma vai ter desconto e a outra não.
+
+Há exceção se o laboratório liberar desconto em mais de duas caixas
+
+
+
+
+
+
+
+---
+
+
+
+
+
+
+Senhora, não consegui contato com a loja, uma das possibilidades é que haja falta de algum medicamento, caso esta possibilidade seja o motivo, como a senhora gostaria de proceder?
+Posso abrir um protocolo de atraso e colocar a condição de que um dos medicamentos é o principal e caso não tenha a senhora gostaria de fazer o cancelamento do pedido ou caso não tenha algum dos medicamentos, o que a loja tiver no estoque que seja estregue e nos demais seja feito estorno parcial?
+
+
+Como informei acima posso gerar um protocolo de atraso, só coloquei a opção de cancelamento total ou parcial, caso este seja o motivo para agilizar o procedimento
+
+
+
+
+
+
+
+
+
+---
+
+
+
+
+Não posso afirmar que há, apenas é uma possibilidade, como não consegui contato com a loja não tenho essa informação, mas posso colocar no protocolo o item que não pode faltar, caso tenha algum em falta, e caso não tenha a senhora, pode por exemplo, solicitar o cancelamento do pedido e ser informada pelo whatsapp
+
+
+
+
+
+
+
+
+
+
+
+
+---
+
+
+
+Não posso estabelecer um horário, mas coloquei no protocolo a sua disponibilidade para receber
+
+
+
+
+
+
+
+
+
+
+---
+
+
+
+13/11/2025 16:55:53 PEDIDO INICIADO
+PEDIDO REALIZADO
+13/11/2025 16:55:56 EM ANALISE MANUAL
+PEDIDO REALIZADO
+13/11/2025 16:59:03 AGUARDANDO PAGAMENTO
+PEDIDO REALIZADO
+
+
+
+
+Número do pedido
+
+341772375
+
+
+
+
+
+
+
+
+
+
+---
+
+3 dias úteis para receber a carta de estorno por e-mail quando o cliente solicita a carta de estorno
+
+e quando é o robô que faz?
+
+
+
+
+
+
+
+
+
+
+
+---
+
+
+Através do protocolo no marketplace, é possível conseguir uma estimativa de prazo de estorno, mas a pessoa que fez o pedido é somente a pessoa que pode gerar este protocolo
+
+
+
+
+
+
+
+
+---
+
+
+
+Senhora, não consegui contato com a loja, há possibilidade da loja ter registrado o pedido porque tinha estoque, mas para mim aparecer que está sem estoque, posso abrir protocolo de atraso com o setor responsável, e colocar a observação de que a senhora gostaria de um produto alternativo ou cancelamento do pedido, caso não tenha na loja?
+
+
+
+
+
+
+
+
+
+
+
+
+---
+
+
+
+Cliente (Ana), informa que recebeu pedido com item/produto errado.
+Pedido:341108688
+Item correto:	Do pedido com 3 caixas foram enviadas 2 caixas da bracepharma, mas cliente queria 3 caixas da EMS
+Horário para entrega: Hoje durante a tarde
+Telefone / e-mail:	51 99724-9385 / Anapatriciaa1977@gmail.com
+
+
+Observação: [cliente informa que o produto recebido está fechado/lacrado]
+
+Código na caixa no site não faz referência ao fabricante?
+
+
+
+
+
+
+
+
+---
+
+Cancelamento cartão online
+
+Caso ainda esteja constando o valor na fatura em até 3 dias úteis é enviado um comprovante por e-mail que a senhora pode apresentar ao banco para agilizar o processo de estorno
+
+
+
+questionar assistência
+
+
+
+
+
+
+
+---
+
+Número do pedido
+
+340718805
+
+Estudar esse caso, não aparece o nome do parceiro?
+
+
+
+
+
+
+
+
+
+
+
+---
+
+
+
+Número do pedido (original)
+
+340453820
+
+
+
+Número do pedido (criado pela loja com o produto que a receita libera)
+
+340476412
+
+Loja criou novo pedido com liberação de taxa e com forma de pagamento em dinheiro, mas a forma de pagamento continua sendo como o cliente escolheu no momento da compra
+
+
+
+
+
+
+---
+
+
+
+Senhora, não consegui contato com a loja, há possibilidade que haja falta de estoque de alguns produtos do seu pedido, posso abrir protocolo de atraso e caso haja falta de algum produto continuar com a entrega dos demais?
+
+
+
+
+
+
+---
+
+
+
+
+
+
+
+
+
+
+
+
+
+Se o senhor for na loja pode gerar este valor em vale troca porque é necessário assinar um termo para ficar em crédito que só pode ser utilizados na loja física, mas pode ser utilizado em qualquer loja física da panvel
+
+
+
+Somente pode gerar o vale troca a loja que vendeu o produto
+ex estorno parcial
+
+
+mas se for uma troca o cliente consegue fazer vale troca em qualquer loja?
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+---
+
+
+Pedido com tele entrega pode ser alterado para pedido retirada balcão em outra loja?
+
+
+
+
+
+
+
+
+
+---
+
+
+
+
+Somente abro os protocolos senhora, posso colocar no protocolo que a senhora quer uma resposta, mas acredito que o estorno seja mais importante por isso coloquei na lista de prioridade e informei minha supervisão
+
+
+
+
+
+
+
+
+---
+
+
+
+
+
+
+
+
+
+
+
+04/11/2025 10:20:40 PEDIDO INICIADO
+PEDIDO REALIZADO
+04/11/2025 10:20:41 AGUARDANDO PAGAMENTO
+PEDIDO REALIZADO
+04/11/2025 10:32:00 CANCELADO
+PEDIDO CANCELADO
+
+
+
+Número do pedido
+
+339903243
+
+Pagamento PIX
+
+
+
+
+
+
+---
+
+
+
+Pedido PIP quando é na mesma loja que entrega tem como mudar o endereço e reagendar no onhere
+
+Caso seja loja diferente, falar para o cliente ir a até a loja, mandar contato por whatsapp
+
+
+
+
+
+
+
+---
+
+até 7 dias arrependimento
+
+até 30 dias produto avariado
+
+
+Se fosse produto panvel produto com mais de 30 dias poderia ser aberto para troca ser feita com o fabricante dos produtos panvel
+
+
+
+e se foi enviado medicamento errado e a cliente percebeu depois dos 7 dias?
+qual o prazo?
+
+
+
+
+---
+
+
+
+Número do pedido
+
+339128011
+
+
+30/10/2025 20:27:15 PEDIDO INICIADO
+PEDIDO REALIZADO
+30/10/2025 20:27:16 AGUARDANDO PAGAMENTO
+PEDIDO REALIZADO
+
+
+Cobrança indevida no PIX
+
+
+
+
+
+
+
+
+
+
+
+---
+
+
+
+
+
+
+
+
+Abri protocolo para que seja entregue, mas não posso fazer afirmações sobre logística da loja com os seus motoboy
+
+
+
+
+
+
+
+Cliente questionou se haveria alguma resposta, retorno
+
+
+A princípio não, exceto se houver algum problema, o protocolo é para que a entrega seja feita o mais rápido possível
+
+
+
+
+
+
+
+
+
+
+
+---
+
+Caso que não tinha o medicamento e a cliente queria substituir por outro
+
+aguadadndo remessa
+
+cancela
+
+sendo cancelado e clonado ele cai para loja
+
+a loja registra o pedido e
+faz a devolução da nota
+e gera o crédito por devolução
+com esse crédito ela vai cobrir o produto de troca
+
+
+
+
+Caso que cliente queria dinheiro de volta para poder fazer a compra, mas pedido foi clonado para poder prosseguir e cliente receber o pedido)
+
+
+(Maneira mais rápida de conseguir)
+ligando para o elliot
+atendente informa a matrícula
+seleciona a opção 2
+ 
+envia comprovante de pagamento do cliente para poder comprovar pagamento e clonar pedido
+
+
+28/10/2025 19:36:17 PEDIDO INICIADO
+PEDIDO REALIZADO
+28/10/2025 19:36:18 AGUARDANDO PAGAMENTO
+PEDIDO REALIZADO
+28/10/2025 19:47:30 CANCELADO
+PEDIDO CANCELADO
+
+
+
+
+
+
+
+
+
+
+
+
+
+---
+
+28/10/2025 19:36:17 PEDIDO INICIADO
+PEDIDO REALIZADO
+28/10/2025 19:36:18 AGUARDANDO PAGAMENTO
+PEDIDO REALIZADO
+28/10/2025 19:47:30 CANCELADO
+PEDIDO CANCELADO
+
+
+
+Número do pedido
+
+338758938
+
+PIX cancelado pelo sistema
+
+
+
+
+
+
+
+
+
+
+
+---
+
+
+Pedido PIP
+
+Cliente comprou na loja e somente a loja pode fazer o cancelamento do pedido
+
+
+
+
+
+
+---
+
+
+
+
+
+
+Cartão de débito é de 7 a 15 dias úteis para estornar
+
+
+
+
+
+---
+
+
+Pedido com receita
+
+seja antibiótico ou não...
+
+não pode devolver ou trocar
+
+
+
+
+
+
+
+
+
+
+---
+
+
+30/09/2025 15:44:53 PEDIDO INICIADO
+PEDIDO REALIZADO
+30/09/2025 15:44:57 AGUARDANDO PAGAMENTO
+PEDIDO REALIZADO
+30/09/2025 15:45:02 PENDENTE
+PEDIDO REALIZADO
+30/09/2025 15:55:02 CANCELADO
+PEDIDO CANCELADO
+
+Market place IN, como não houve uma confirmação do pagamento, o próprio sistema cancelou o pedido
+Caso a cliente afirme que teve cobrança pedir um comprovante para abrir protocolo
+
+
+
+
+
+Senhora, essa é uma notificação, é somente na fatura que aparece se o valor saiu da compra, na notificação pode parecer que o valor foi emitido, mas na fatura não, o que significaria que o valor na saiu
+isto está certo?
+
+
+
+
+
+---
+
+
+
+05/10/2025 11:12:09 PEDIDO INICIADO
+PEDIDO REALIZADO
+05/10/2025 11:12:14 AGUARDANDO PAGAMENTO
+PEDIDO REALIZADO
+05/10/2025 11:12:15 PENDENTE
+PEDIDO REALIZADO
+05/10/2025 11:12:52 EM SEPARACAO
+PEDIDO REALIZADO
+05/10/2025 11:25:56 EMITINDO CUPOM
+PEDIDO SENDO PREPARADO
+06/10/2025 19:10:45 EMITINDO CUPOM
+PEDIDO SENDO PREPARADO
+06/10/2025 19:10:47 CUPOM IMPRESSO
+PEDIDO SENDO PREPARADO
+06/10/2025 19:10:47 EMITINDO CUPOM
+PEDIDO SENDO PREPARADO
+08/10/2025 22:16:26 EMITINDO ETIQUETA
+PEDIDO SENDO PREPARADO
+08/10/2025 22:16:28 ETIQUETA IMPRESSA
+PEDIDO SENDO PREPARADO
+09/10/2025 17:25:35 NA ENTREGA
+PEDIDO NA ENTREGA
+ROBERTA ROCHA GARCIA KOHN
+09/10/2025 17:25:35 EXPEDIDO
+PEDIDO NA ENTREGA
+ROBERTA ROCHA GARCIA KOHN
+14/10/2025 08:26:23 NAO ENTREGUE
+
+
+
+
+Entrega tentada pelo correio volta para correio e cliente tem 7 dias para fazer a retirada do pedido caso contrário volta para loja que enviou o pedido
+
+
+
+
+
+
+
+---
+
+
+
+
+08/10/2025 - 21:27h PEDIDO INICIADO
+PEDIDO REALIZADO
+08/10/2025 - 21:27h AGUARDANDO PAGAMENTO
+PEDIDO REALIZADO
+08/10/2025 - 21:27h PENDENTE
+PEDIDO REALIZADO
+
+
+
+Neste caso foi marketplace, o pendente significa que o parceiro está separando o produto,  o pagamento foi feito
+
+---------------
+
+
+
+Outro exemplo MarketPlace IN
+
+
+Número do pedido
+
+352916634
+
+
+
+
+08/01/2026 14:19:04 PEDIDO INICIADO
+PEDIDO REALIZADO
+08/01/2026 14:19:07 EM ANALISE MANUAL
+PEDIDO REALIZADO
+08/01/2026 14:19:11 AGUARDANDO PAGAMENTO
+PEDIDO REALIZADO
+08/01/2026 14:19:17 PENDENTE
+PEDIDO REALIZADO
+
+
+
+
+
+
+
+
+
+
+
+
+
+-----------
+
+
+
+
+
+
+
+
+
+Estorno de taxa de entrega
+
+PIX / Cartão online - estorno parcial
+Demais - taxa/frete
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+---
+
+
+2025-10-10T14:31:06 PEDIDO_INICIADO
+PEDIDO REALIZADO
+2025-10-10T14:31:10 EM_ANALISE_MANUAL
+PEDIDO REALIZADO
+2025-10-10T14:31:12 AGUARDANDO_PAGAMENTO
+PEDIDO REALIZADO
+2025-10-10T14:31:18 PENDENTE
+PEDIDO REALIZADO
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Urgente!
+Cliente (Deise) reclama da entrega em atraso, verificado pedido está atrasado.
+Pedido: 334954230
+Data e horário para entrega:    07/10/2025 19:12:00
+Endereço completo e ponto de referência:    AV. FERREIRA VIANA, 476 -
+PELOTAS - RS
+Telefone/E-mail:    53 999883117 / deisebbastos2015@gmail.com
+
+Cliente disse que informou o endereço de entrega para o atendente: Rua Professora Vanda da Silva Chagas 955 , mas no sistema consta o endereço da loja. Verificar se o atendente combinou a entrega por fora do sistema com o motoboy por que no sistema aparece que é um PIP Retirada balcão
+
+ 
+
+
+
+
+
+
+
+Internamente o setor responsável vai redirecionar o seu pedido para ser entregue pela loja responsável pelo seu endereço
+
+
+
+
+---
+
+
+
+
+
+07/10/2025 - 18:45h IMPRESSO
+PEDIDO SENDO PREPARADO
+07/10/2025 - 18:45h EMITINDO CUPOM
+PRONTO PARA RETIRADA NA LOJA
+07/10/2025 - 18:45h PEDIDO INICIADO
+PEDIDO REALIZADO
+07/10/2025 - 18:45h CUPOM IMPRESSO
+PRONTO PARA RETIRADA NA LOJA
+07/10/2025 - 18:45h EMITINDO CUPOM
+PRONTO PARA RETIRADA NA LOJA
+07/10/2025 - 18:51h TRANSFERENCIA IMPRESSA
+PEDIDO SENDO PREPARADO
+
+
+
+TRANSFERENCIA IMPRESSA é o Cupom impresso do PIP
+
+
+
+---
+
+
+
+
+Cliente (Luísa) solicita alterar filial de pedido com retirada balcão.
+Pedido original: 334471328 / Efetuada consulta de estoque no sistema [não constam] todos os itens do pedido
+na filial 005.
+Observação: [informe se gerou pedido, ou se direcionou para N2 (neste caso informar melhor contato do cliente se
+necessário for contatá-lo)]
+F Registro no U-Bots:
+Tipo de Ticket: Retirada Balcão
+Motivo do Contato: Cliente solicita retirar em outra filial
+
+
+Pedido está aguardando remessa do cd e cliente quer fazer uma retirada na loja, caso outra loja tenha o medicamento,
+na filial 31 aparece com 2 unidades tentei contato, mas não responderam
+
+
+
+
+
+Pedido em falta na loja, aguardando remessa, verificar outra loja para que a cliente retire
+
+abrir protocolo retirada balcão para nível 2 validar uma loja que tenha
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Senhora, estou aqui para auxiliar a resolver os problemas, posso auxiliar em algum outro assunto?
+
+
+
+
+
+Senhora, não posso informar horário de entrega por estou abrindo protocolo para que a loja faça a entrega, está outra parte da informação fica a cargo de outro setor responsável pela tarefa
+
+
+
+Um momento, por favor, peço desculpas, mas o sistema está tendo algumas instabilidade o que está gerando atraso no meu atendimentp
+
+
+
+
+
+Em até 30 minutos para o seu e-mail ser atualizado internamente no sistema
+
+
+
+---
+
+Histórico de pedido
+02/10/2025 - 15:28h PEDIDO INICIADO
+PEDIDO REALIZADO
+02/10/2025 - 15:28h EM ANALISE MANUAL
+PEDIDO REALIZADO
+02/10/2025 - 15:35h CANCELADO
+PEDIDO CANCELADO
+
+
+
+
+
+
+
+---
+
+
+
+
+
+
+
+
+Número do pedido
+
+332228512
+
+Caso etiqueta impressa SEDEX
+
+22/09/2025 - 19:26h PEDIDO INICIADO
+PEDIDO REALIZADO
+VITORIA RODRIGUES MARINHO
+22/09/2025 - 19:26h AGUARDANDO PAGAMENTO
+PEDIDO REALIZADO
+VITORIA RODRIGUES MARINHO
+22/09/2025 - 19:31h INTERNET PENDENTE
+PEDIDO CONFIRMADO
+22/09/2025 - 19:32h AGUARDANDO REMESSA DO CD
+PEDIDO CONFIRMADO
+24/09/2025 - 15:41h RECEBIDO DO CD
+PEDIDO CONFIRMADO
+24/09/2025 - 15:42h IMPRESSO
+PEDIDO SENDO PREPARADO
+24/09/2025 - 16:39h EMITINDO CUPOM
+PEDIDO SENDO PREPARADO
+NATHALY GONCALVES LOPES
+24/09/2025 - 16:39h CUPOM IMPRESSO
+PEDIDO SENDO PREPARADO
+24/09/2025 - 16:39h EMITINDO CUPOM
+PEDIDO SENDO PREPARADO
+25/09/2025 - 08:40h EMITINDO ETIQUETA
+PEDIDO SENDO PREPARADO
+25/09/2025 - 08:40h ETIQUETA IMPRESSA
+PEDIDO SENDO PREPARADO
+
+
+
+---
+
+
+
+
+Cliente (Davi), solicitou troca do item [Cylocort Solução Oftalmica 5ml] pelo motivo [Compra feito errado]. Pedido: [333250308]
+Ciente solicitou que a troca seja realizada por entrega, ciente da cobrança da taxa de entrega.
+Cliente informa que o produto está fechado/lacrado.
+Informe abaixo se terá valor de diferença entre os produtos para ser realizada a troca:
+Produto recebido: [486620 / Cylocort Solução Oftalmica 5ml / 	R$34.56]
+Produto solicitado: [555160 / CYLOCORT POMADA OFTALMICA 3,5G / R$35.16]
+Total de diferença a ser paga pelo cliente: [R$ 0,60]
+Tipo de entrega: Rápida/Programada - Valor da Entrega: XXXX
+Forma de pagamento da diferença: [Dinheiro / Cartão POS]
+Dia/Horário para a entrega:
+Telefone/E-mail:	51982121363 / Dcolet9@gamil.com
+
+Orientação de enviar para o nível 2
+Cliente enviou a receita com a descrição CYLOCORT POMADA, mas a compra do Cylocort Solução foi liberada para entrega, como regra não fazemos troca de produtos controlados,
+mas como foi liberada a compra mesmo com a descrição pomada na receita, neste caso é possível fazer a troca?
+
+
+
+
+
+
+
+
+---
+
+
+Caso de loja   atendente vendeu com a máquina de cartão POS, mas quando foi registrar pedido o sistema não estava aceitando por que o valor da loja é diferente
+
+Atendente vendeu produto com valor de site por isso o sistema não liberava
+
+Como resolver: Ligar para o alô panvel para que consiga gerar pedido com o preço do site
+
+Correto: Seria gerar o pedido na loja e depois fazer a cobrança
+
+Obs.: Caso o produto tivesse o mesmo valor que o sistema da loja, ele conseguiria gerar o pedido, mas o atendente fez o preço de site na máquina de cartão e o sistema não liberar o pedido com aquele valor
+
+
+
+
+
+
+
+
+---
+
+
+
+
+Senhora, não consegui contato com a loja, mas pode ser que haja problema no estoque do medicamento, como não tenho certeza estou abrindo um protocolo de atraso para que a loja responda
+
+
+
+
+
+
+
+
+
+---
+
+
+
+Dentro do melhor cenário possível fiz todas as requisições para que a senhora seja atendida.
+
+
+
+
+
+Senhora, não consegui contato com a loja, mas pode ser que haja falta de alguns produtos em estoque, caso algum produto não tenha a senhora gostaria de retirar os demais?
+
+
+Como não tive contato com a loja não posso afirmar certeza, mas pode ser os itens:
+
+93021 - Máscara De Cílios Lash Lift Peel Off Panvel Make Up 6ml
+
+
+90206 - Óleo De Limpeza Facial Demaquilante Principia Ol-01 200ml
+
+
+93021 - Máscara De Cílios Lash Lift Peel Off Panvel Make Up 6ml
+
+
+Estejam em falta
+
+
+
+
+Posso colocar nas observações que a loja tente conseguir estes itens e outra loja, mas caso não consiga continue com os itens que possui?
+
+
+
+
+Informei a cliente da possibilidade de não ter alguns produtos em estoque, a cliente pediu para ver se a loja consegue estes itens em outra loja, e a cliente vai querer continuar a compra
+com os itens que foram conseguidos.
+
+
+
+06226597909
+
+16:03
+Valéria Luciano Pasian
+
+16:03
+09/06/199
+
+16:03
+(44) 999970562
+
+16:03
+valeriapasian@gmail.com
+
+
+
+Cliente (Valéria) reclama da entrega em atraso, verificado pedido está atrasado.
+Pedido: 332702072
+Data e horário para entrega:	25/09/2025 14:13:30
+
+Endereço completo e ponto de referência: Retirada na loja
+Telefone/E-mail:	(44) 999970562 / valeriapasian@gmail.com
+
+
+Informei a cliente da possibilidade de não ter alguns produtos em estoque, a cliente pediu para ver se a loja consegue estes itens em outra loja, e a cliente vai querer continuar a compra
+com os itens que foram conseguidos.
+
+ 
+
+
+F Registro no U-Bots:
+Tipo de Ticket: Atraso na Entrega
+Time de Atendimento: Nível 2
+Status Ticket: Aberto
+
+
+
+---
+
+
+Perdido duplo é cancelamento
+
+Cobrança dupla de um só pedido é cobrança indevida
+
+
+---
+
+
+
+22/09/2025 - 14:16h PEDIDO INICIADO
+PEDIDO REALIZADO
+22/09/2025 - 14:16h AGUARDANDO PAGAMENTO
+PEDIDO REALIZADO
+22/09/2025 - 14:18h INTERNET PENDENTE
+PEDIDO CONFIRMADO
+
+Quase o mesmo que Em análise manual, em analise manual o banco retém o valor porque é um pedido suspeito, valor não é repassado para panvel
+
+Com internet pendente não é certo que o valor tenha sido enviado, pedir comprovante e abrir protocolo de cobrança indevida
+
+
+
+
+
+
+
+
+
+---
+
+
+Pedido retirada balcão que virou modalidade de entrega e permanece na mesma loja podemos nós do SAC podemos reagendar. ??
+
+
+
+829
+
+
+
+
+
+
+
+---
+
+Pedido gerado com falha
+
+
+16/09/2025 - 16:31h PEDIDO INICIADO
+PEDIDO REALIZADO
+16/09/2025 - 16:32h GERADO COM FALHA
+GERADO COM FALHA
+
+
+Cliente mandou um segundo print
+
+O comprovante estará disponível assim que a compra for processada
+
+
+
+é que na fatura consta o valor
+o valor pode sair da fatura em até 48h
+porque a compra não foi efetuada
+
+
+
+
+---
+
+
+
+PEDIDO DE TROCA DE ITEM EM PEDIDO QUE SERIA RETITRADO NO BALCÃO
+TEXTO DA PAGINA 264 COM TITULO DE PEDIDO RETIRADA BALCÃO
+
+
+Por questões de segurança, conforme a Lei Geral de Proteção de Dados, e para que possa localizar seu pedido da melhor forma, preciso validar as informações no sistema. Você pode me informar. Por favor.
+📌 CPF 03043636007
+📌 Nome completo Jessica de Vargas Leão Bamberg
+📌 Data de nascimento 12/09/92
+📌 Telefone 51996927808
+📌 E-mail
+📌 Endereço completo para entrega
+
+18:18
+Preciso trocar um medicamento de um pedido on-line
+
+145866 / Psorex Pomada 30g / 	R$50.72
+
+145874 / Psorex Creme 30g / 	R$49.35
+
+
+Cliente (Jessica), solicitou troca do item [Psorex Creme 30g] pelo motivo [Comprou errado]. Pedido: [331182082]
+Ciente solicitou que a troca seja realizada por entrega, ciente da cobrança da taxa de entrega.
+Cliente informa que o produto está fechado/lacrado.
+Informe abaixo se terá valor de diferença entre os produtos para ser realizada a troca:
+Produto recebido: [145874 / Psorex Creme 30g / 	R$49.35]
+Produto solicitado: [145866 / Psorex Pomada 30g / 	R$50.72]
+Total de diferença a ser paga pelo cliente: [R$ 1.37]
+Telefone/E-mail:	51996927808 /
+
+Cliente vai retirar pedido na loja.
+
+
+
+
+
+
+
+---
+
+
+Senhora, há a possibilidade dos produtos
+Sérum Facial Eucerin Anti-pigment Clareador Dual 30ml e Zella 150mg Gel 30g
+estarem em falta, ainda não consegui uma resposta da loja, caso algum ou ambos estejam em falta a senhora quer continuar com a entrega parcial do pedido?
+
+
+
+
+
+
+
+
+
+
+---
+
+
+
+Compra feita diretamente na loja a troca e devolução tem que ser feita na loja.
+
+
+
+
+
+
+Compra feita pelo site / app a troca pode ser feita em qualquer loja
+
+Troca pode ser feita em qualquer loja
+
+
+Devolução tem que ser feita na loja que foi feita a compra
+
+
+Obs.: Troca de produtos dermocosméticos geralmente a loja não troca quando comprado pelo app/site pela diferença de preço
+
+
+Obs.: Produtos comprados pelo site/app tem 7 dias para trocar,
+se este prazo passar geralmente a loja troca
+
+
+A cliente não precisa levar a nota fiscal, somente informar o cpf
+
+
+
+
+
+
+---
+
+
+Pedido
+330645266
+
+Por que não aparece como retirada balcão no omni, se o cliente comprou na loja?
+
+
+---
+
+Quando a loja é a mesma nós mesmos podemos trocar endereço e reagendar
+não precisa nesse caso abrir protocolo de endereço errado para o nível 2 fazer a troca
+
+
+---
+
+
+
+*************
+Loja se não tiver SAC, mandar para BKO
+Atraso correios
+
+
+
+Cliente (Nome), informa que seu pedido está em atraso (envio Correios).
+Verificado no site dos Correios (https://rastreamento.correios.com.br/app/index.php) pedido passou previsão de entrega.
+Número do Pedido: XXXXXXXX
+Objeto de Rastreio: XXXXXXXXXXXXX
+Endereço de envio do pedido:
+Previsão para a entrega:
+Confirmadas as informações acima para verificação junto aos Correios de Pedido de Informação / PI.
+Cliente ciente que receberá e-mail confirmando com as informações da solicitação de Pedido de Informação.
+E-mail atualizado:
+F Registro no U-Bots:
+Tipo de Ticket: Atraso Correios
+Time de Atendimento: BKO
+Status: Abert
+
+
+
+
+---
+
+
+
+Número da matrícula não é o código de desconto para OAB
+
+
+---
+
+
+
+
+Reclamação de Market place é direto na plataforma do marketplace
+
+
+
+---
+
+
+
+Diferença entre o pedido
+
+327874817 Market place ifood
+
+e
+
+327177125 Market place renner
+
+
+
+
+
+
+
+
+---
+
+
+Senhor, acredito que seu pedido é um furo no estoque do sistema, aparece com estoque zerado, a menos que a loja tenha separada o último item no estoque e esteja com a entrega atrasada. No momento não consegui contato com a loja, posso abrir um protocolo de cancelamento caso não queira esperar.
+
+
+
+
+---
+
+
+Olhar no onhere
+
+ex. receita com token inválido
+
+
+
+
+
+
+
+---
+
+
+Problemas com o login
+
+Seugestão
+Vou sugerir que tente pelo site da panvel.
+
+Clique em entrar no canto superior a direita
+
+e depois em login simplificado
+
+
+
+---
+
+
+
+Pedido finalizado sem entrega
+com texto de retirada balcão.
+
+Cliente (Jonathan) solicita verificar pedido que não foi retirado, mas consta como finalizado
+Pedido original: 327680691 / Efetuada consulta de estoque no sistema [constam] todos os itens do pedido na
+filial 427
+
+Obs.: Cliente afirma não ter retirado pedido, mas quando chegou na loja disseram que o pedido já havia sido retirado
+
+
+
+
+
+
+
+---
+
+ Se está como Expedido ou Na entrega, oriente o cliente a não receber o pedido para que retorne para a filial. Se estiver nestes status, já efetue o cancelamento do pedido em sistema e avise
+a filial pelo teams (Status do Ticket: Fechado).
+ Se foi já como Entregue; sinalize o cliente que o pedido deverá ser coletado para que possamos dar andamento ao cancelamento e devolução de valor (se necessário). Neste caso, repassar
+para Nível 2 contatar a filial e solicitar a coleta do pedido (Status do Ticket: Aberto).
+Observação: Se pedido entregue e pagamento com cartão, incluir uma observação de qual foi a máquina.
+* Texto padrão
+Cliente (Nome), deseja cancelar pedido devido [motivo do cancelamento].
+Número do Pedido: XXXXXXXX
+Forma de pagamento do Pedido:
+Telefone/E-mail:
+Status: [Entregue/Não Entregue]
+F Registro no U-Bots:
+Tipo de Ticket: Cancelamento
+Motivos de Cancelamentos: [incluir o motivo mais adequado informado pelo cliente]
+Times de Atendimento: Nível 2
+Status Ticket: Aberto/Fechado
+
+
+pedido 327655454
+
+Cancelei no omni, mas não pude cancelar no onhere que estava como expedido
+avisei o cliente para não receber
+
+
+
+
+
+---
+
+
+
+Acompanhar pedido tabulado no omni
+Pedido Marketplace out
+
+Cliente (Carlos), entra em contato referente ao pedido [Seller (NEXT)].
+Sinalizou: [outros].
+Nº Pedido na plataforma OmniAlô: 327611484
+CPF (que foi feito o pedido):    71175156353
+E-mail (atualizado):    cwesleylima@gmail.com
+Telefone ou WhatsApp:    51 99429-6725
+
+
+Cliente reclama de ter pago entrega rápida, as está dentro do prazo de entrega e tem a modalidade de envio PAC.
+
+
+
+
+
+
+---
+
+
+Para retirar o medicamento em nome da sua mãe a senhora precisa ser a responsável legal dela e um certidão registrada em cartório liberando você para retirar medicamentos em nome dela.
+
+
+
+
+
+---
+
+
+
+Não
+Existe a opção reagendar por falta de receita
+
+
+
+---
+
+Cliente fez compra na loja e quer cancelar tem que voltar na loja.
+
+ex pip entrega em casa loja não tem os produtos está aguardando remessa do cd e cancela o pedido
+cliente precisa resolver na loja
+
+
+
+
+
+---
+
+Caso exemplo
+
+Um cônjuge pode fazer a reclamação que o outro tenha passado caso tenha presenciado a situação com os seus próprios dados cadastrais.
+
+---
+
+
+Devolução de item x Estorno parcial
+
+Cliente está com o produto
+
+Cliente não recebeu um produto
+
+
+---
+
+
+
+Caso  marketplaceOUT
+pedido 327611484
+
+---
+
+
+
+Impresso
+
+Em separação
+
+
+Nestes casos o pedido foi aceito e começou o processo dentro do sistema
+
+
+
+
+
+---
+
+
+
+
+
+
+Cliente (ANA), formaliza reclamação de atendimento na filial 57 / Endereço: AV. JULIO DE CASTILHOS, 1970 -
+CAXIAS DO SUL - RS
+
+Quero registrar uma reclamação quanto ao atendimento da funcionária Jordana da Panvel da Visconde.
+Fiquei um bom tempo esperando atendimento, a outra atendente tocou duas vezes a campainha até outra pessoa vir atender, tinha uma fila com 4 pessoas aguardando.
+Ela não foi nada prestativa desde o primeiro momento, mas quando deu a divergência na receita, ao invés de me comunicar educadamente, falou com a farmacêutica e me disse que como a prescrição estava divergente, ela só poderia me vender uma caixa com 10 comprimidos. Como na consulta a médica me disse que teria que tomar de 8 em 8h e inclusive prescreveu 14 comprimidos, eu disse que teria que verificar antes qual a real posologia. Aí ela falou que eu teria que cancelar o pedido, aí expliquei que estava em cima da hora pra consulta com a psicóloga, se ela poderia ir fazendo o procedimento e eu retornava depois. Ela disse que não, que eu teria que ir em loja, mas que o cancelamento eu poderia fazer pelo whats. Me explicar o procedimento, tudo bem! É procedimento e eu entendo - afinal, sou servidora pública e estou acostumada com protocolos.
+
+Saí de lá e fui pra terapia, na volta passei lá, ela estava no balcão, mas mandou outro funcionário me atender. Como ela estava do lado e livre, falei que tinha voltado porque a médica confirmou que era de 12 em 12h, então eu iria levar a caixa com 10 comprimidos - mas ela disse: explica tudo pra ele. Só pra me dar o "troco" de alguma forma porque falei que eu não podia esperar antes! Com tom e olhar de desprezo. O funcionário em treinamento foi fazendo o procedimento, aí ela me confirmou que o cancelamento teria que ser pelo 0800, mas foi ríspida em tudo que eu perguntei. Ao final pedi o nome dela pra registrar, porque quem trabalha com atendimento tem que ser cordial. Sou cliente da Panvel há anos e anos, sempre opto por comprar tudo na Panvel justamente porque sempre sou bem atendida, e hoje saí de lá chateada. Então estou fazendo essa reclamação pra que seja registrado, pois o atendimento de um funcionário mancha a reputação da empresa.
+Não vou parar de comprar na Panvel, mas não irei mais nessa unidade.
+Quero acrescentar que não me foi dado opção de marca, só quando questionei que falaram que só tinha aquele em loja, depois de já ter cadastrado o medicamento sem me falar absolutamente nada.
+Poderia ter falado que não queria, pois tem opções mais baratas, talvez em outras filiais, mas o atendimento foi feito com má vontade do início ao fim por parte dela.
+
+
+Telefone/E-mail cliente:	54 997096668 / contato.apalmeida@gmail.com
+
+
+
+
+
+02366097000
+ANA PAULA ALMEIDA
+54 997096668
+contato.apalmeida@gmail.com
+
+
+
+
+F Registro no U-Bots:
+Tipo de Ticket: Reclamação de Atendimento
+Time de Atendimento: BKO
+Status: Aberto
+
+
+Quero registrar uma reclamação quanto ao atendimento da funcionária Jordana da Panvel da Visconde.
+Fiquei um bom tempo esperando atendimento, a outra atendente tocou duas vezes a campainha até outra pessoa vir atender, tinha uma fila com 4 pessoas aguardando.
+Ela não foi nada prestativa desde o primeiro momento, mas quando deu a divergência na receita, ao invés de me comunicar educadamente, falou com a farmacêutica e me disse que como a prescrição estava divergente, ela só poderia me vender uma caixa com 10 comprimidos. Como na consulta a médica me disse que teria que tomar de 8 em 8h e inclusive prescreveu 14 comprimidos, eu disse que teria que verificar antes qual a real posologia. Aí ela falou que eu teria que cancelar o pedido, aí expliquei que estava em cima da hora pra consulta com a psicóloga, se ela poderia ir fazendo o procedimento e eu retornava depois. Ela disse que não, que eu teria que ir em loja, mas que o cancelamento eu poderia fazer pelo whats. Me explicar o procedimento, tudo bem! É procedimento e eu entendo - afinal, sou servidora pública e estou acostumada com protocolos.
+
+Saí de lá e fui pra terapia, na volta passei lá, ela estava no balcão, mas mandou outro funcionário me atender. Como ela estava do lado e livre, falei que tinha voltado porque a médica confirmou que era de 12 em 12h, então eu iria levar a caixa com 10 comprimidos - mas ela disse: explica tudo pra ele. Só pra me dar o "troco" de alguma forma porque falei que eu não podia esperar antes! Com tom e olhar de desprezo. O funcionário em treinamento foi fazendo o procedimento, aí ela me confirmou que o cancelamento teria que ser pelo 0800, mas foi ríspida em tudo que eu perguntei. Ao final pedi o nome dela pra registrar, porque quem trabalha com atendimento tem que ser cordial. Sou cliente da Panvel há anos e anos, sempre opto por comprar tudo na Panvel justamente porque sempre sou bem atendida, e hoje saí de lá chateada. Então estou fazendo essa reclamação pra que seja registrado, pois o atendimento de um funcionário mancha a reputação da empresa.
+Não vou parar de comprar na Panvel, mas não irei mais nessa unidade.
+Quero acrescentar que não me foi dado opção de marca, só quando questionei que falaram que só tinha aquele em loja, depois de já ter cadastrado o medicamento sem me falar absolutamente nada.
+Poderia ter falado que não queria, pois tem opções mais baratas, talvez em outras filiais, mas o atendimento foi feito com má vontade do início ao fim por parte dela.
+
+716
+
+Rua Visconde de Pelotas, 819
+
+
+
+
+---
+
+Pedido retirada balcão - cliente queria retirar o produto, mas a loja estava fechada.
+
+Pedido impresso, ou seja, não registrado
+
+Cliente (Juliana) solicita alterar filial de pedido com retirada balcão.
+Pedido original: 326981196 / Efetuada consulta de estoque no sistema [constam] todos os itens do pedido
+na filial 182.
+
+F Registro no U-Bots:
+Tipo de Ticket: Retirada Balcão
+Motivo do Contato: Cliente solicita retirar em outra filial
+Time de Atendimento: Nível 2/Suporte
+Status Ticket: Aberto/Fechado
+
+
+
+
+Pedido clonado 326981196 para ser retirado em outra loja
+
+
+
+
+---
+
+
+
+
+
+Às vezes o pedido Marketplace out não aparece o pedido no omni, nem onhere
+Abrimos para o Market place
+
+
+Cliente (Laura), entra em contato referente ao pedido [Seller (Ifood)].
+Sinalizou: [atraso na entrega ].
+Nº Pedido na plataforma OmniAlô: Não tem
+CPF (que foi feito o pedido):07390457929
+E-mail (atualizado):	lauradsdc@gmail.com
+Telefone ou WhatsApp:	49 999319396
+
+
+Número do pedido no ifood: 3743
+
+
+
+
+
+
+
+
+---
+
+
+Cliente (Nome) informa que não recebeu seu pedido, verifico sistema e consta Finalizado/Entregue.
+Pedido: XXXXXXXXX
+Informar data efetiva da entrega: [registrar dia/horário informados no Onhere]
+Endereço confirmado está [correto/incorreto].
+Observação: [registrar informações se conseguiu contato com loja / se resolvido ou não]
+Telefone/E-mail:
+F Registro no U-Bots:
+Tipo de Ticket: Pedido Finalizado Sem entrega
+Time de Atendimento: Nível 2
+Status Ticket: Aberto
+
+
+
+Caso a filial que vai entregar o pedido tiver sac, colocar para o sac
+
+Nesse caso foi um pip finalizado sem entrega
+pedido 326621254
+
+
+
+
+
+
+---
+
+Cupom de desconto não aplicado
+
+nesse caso uma pbm
+
+
+
+Cliente (Luís), identificou valor sem desconto em seu pedido 326594840 feito no [Site]. Pedido [não entregue]
+Cód. / Nome do Produto:	649810 / LIPIDIL 160MG 30 COMPRIMIDOS REVESTIDOS
+Valor Lançado x Valor Correto:	R$158.14 x 126,51
+Telefone / E-mail: 54 99635 8892 / luismachado68@yahoo.com.br
+Observação: Identificado que [não houve] lançamento de desconto corretamente.
+
+F Registro no U-Bots:
+Tipo de Ticket: Inconsistência de Valor
+Times de Atendimento: Nível 2
+Status Ticket: Aberto/Fechado
+
+Obs.: Cliente não aplicou a pnm
+
+vale também caso cliente queria acrescentar um produto, por exemplo, um produto a mais é uma venda em pack que pode dar desconto se for acrescentado e cliente quer para reduzir o valor da unidade.
+
+
+
+
+
+---
+
+Alteração do texto - Pedido retirada balcão (está opção não existe, texto alterado para atender está necessidade específica.)
+
+pedido
+324996519
+
+Cliente (Liana) solicita verificar o pedido feito na filial com retirada balcão.
+Pedido original: 324996519 / Efetuada consulta de estoque no sistema [constam] todos os itens do pedido
+na filial 137.
+
+
+Obs.: Cliente não retirou o produto e a filial finalizou o pedido como se tivesse sido retirado. Cliente quer saber se ainda pode fazer a retirada do produto?
+
+
+
+
+
+
+
+
+
+
+---
+
+
+Caso cliente comprou na loja e a loja afirmou que não precisaria pagar a entrega, mas quando a entrega é feita o valor da entrega é cobrado
+Resolver direto na loja
+
+
+---
+
+
+Anti fraude é o análise manual - anti fraude
+
+Gerado com falha e pendente, o valor pode ter sido trancado pelo banco
+
+
+
+Cancelamos manualmente o análise manual caso o cliente queira cancelar no omni e onhere
+
+
+
+
+---
+
+
+Se o pedido estava em análise manual e foi cancelado
+pedir para o cliente comprovante caso o cliente reclame de cobrança e abrir como cobrança indevida
+
+
+
+
+
+Pendente
+Gerado com falha
+Internet pendente
+
+Precisa pedir comprovante
+e abrir como cobrança indevida
+
+
+Exceção marketplace não precisa
+
+
+
+
+---
+
+
+
+Pedido 326489172
+
+Devolução de pedido com retirada balcão o cliente devolve na loja que comprou
+Nesse caso o cliente comprou pelo site e quer devolver
+
+
+
+
+---
+
+Item controlado, aberto - não troca
+
+
+
+compra em loja , pode ser feita a troca caso a loja que foi realizada a compra aceitar , não é garantido pelo CDC
+
+e compras para fora do estabelecimento , pode trocar em qualquer loja panvel com iten fechado, nota e dentro dos 7 dias de arrependimento
+
+
+
+Avaria na loja do pedido que foi vendido o item
+
+
+
+
+
+---
+
+
+
+Pedido 326497015
+
+Feito em loja?
+
+
+
+
+
+
+
+
+---
+
+
+
+Pedido 326073253
+
+Marketplace out que não está aparecendo o PARCEIRO?????
+
+
+
+
+---
+
+Pedido retira balcão.
+Quando cliente quer tele dessa entrega, verificar qual a loja está registrada para entrega no endereço registrado da cliente.
+
+Obs.: O pedido retirada balção foi feito pelo cliente em uma loja, que pode não ser a loja responsável pela entrega conforme o endereço que o cliente quiser a tele.
+
+
+
+
+
+
+
+
+
+
+---
+
+Cliente (Nome), entra em contato referente ao pedido [Seller (Parceiro)].
+Sinalizou: [item em falta / erro de separação / rastreio / atraso na entrega / solicita alteração de endereço / devolução / produto Avariado / outros].
+Nº Pedido na plataforma OmniAlô: XXXXXXXXXX
+CPF (que foi feito o pedido):
+E-mail (atualizado):
+Telefone ou WhatsApp:
+F Registro no U-Bots:
+Tipo de Ticket: [incluir a natureza conforme a situação do contato feito pelo cliente]
+Times de Atendimento: Marketplace Out
+Status Ticket: Aberto
+
+
+
+Pedido MEVO podemos reagendar - Reagendamos e deixamos fechado
+
+Se fosse outro parceiro não poderíamos reagendar
+
+ [item em falta / erro de separação / rastreio / atraso na entrega / solicita alteração de endereço / devolução / produto Avariado / outros]
+
+Reagendamento de outros parceiros entra em [outros]
+e irá para Marketplace OUT
+
+
+
+
+
+
+
+
+---
+
+Caso 326295120
+
+
+
+
+
+
+
+
+
+---
+
+
+
+
+Pedido PIP - SAC pode reagendar, nesse caso a cliente agendou para entregar em casa
+
+MAS qualquer outro pedido, que NÃO for PIP, a responsabilidade é com a loja.
+
+---
+
+
+
+
+No procedimento de reagendamento, caso seja o segundo protocolo de reagendamento aberto abrir para nível 2.
+
+Fazemos o reagendamento no onhere.
+
+
+Cliente (Mayara) informa que não recebeu seu pedido. No sistema consta: ENDEREÇO ERRADO.
+Cliente deseja reagendar seu pedido.
+Pedido nº 325829470 reagendado para entrega no dia 20/08 e horário 22:00 no OnHere. (Entrega rápida)
+Endereço completo e ponto de referência:Avenida Antônio Giudice n 230, passarela L, morro Santana, Porto Alegre
+É atrás do bar do planeta, logo que entra na rua é uma escada e é uma casa verde com portões brancos
+Telefone/E-mail:	51992367184 / mayaradilelioadv@gmail.com
+
+
+Obs.: Cliente afirma que estava em casa, acredito que a falta de referência pode ter causado dúvida no endereço de entrega.
+
+
+Nesse caso entrega programada foi reagendada como entrega rápida
+
+
+---
+
+
+
+
+Caso:
+
+326193731
+
+desconto PBM
+
+
+
+
+
+
+
+NOTA PIP GERAR MANUAL
+PEDIDO SENDO PREPARADO
+
+Quando a nota pip é gerada manualmente os próximos status só podem ser vistos no onhere
+
+caso:
+
+325926269
+
+
+
+
+---
+
+
+
+
+Para pedir notas fiscais mandar para privacidade?
+
+
+ 
+
+---
+
+Cliente (Nome), deseja alterar endereço do pedido XXXXXXXX.
+Envio tele entrega, pedido ainda em loja. Endereço para o qual cliente quer a entrega:
+CEP:
+Rua:
+Número:
+Complemento:
+Bairro:
+Cidade:
+Estado:
+Telefone/e-mail:
+F Registro no U-Bots:
+Tipo de Ticket: Endereço Errado
+Times de Atendimento: Nível 2
+Status Ticket: Aberto
+
+
+Cliente (Nome), deseja alterar endereço do pedido XXXXXXXX.
+Envio tele entrega, pedido já em rota de entrega. Endereço para o qual cliente quer a entrega:
+CEP:
+Rua:
+Número:
+Complemento:
+Bairro:
+Cidade:
+Estado:
+Telefone/e-mail:
+F Registro no U-Bots:
+Tipo de Ticket: Endereço Errado
+Times de Atendimento: Nível 2
+Status Ticket: Aberto
+
+
+
+Obs.: Dá pra implementa melhor os momentos da rota, ex pedido ainda em loja.
+
+
+
+
+
+
+---
+
+
+
+Caso:
+
+324104872
+
+
+---
+
+Endereço errado cliente comprou no app com endereço errado e pede para alterar endereço, não paga pela segunda tele
+
+Somente troca de item escolhido errado paga pela tele
+
+
+
+
+
+
+
+
+---
+
+
+
+
+
+
+Pedido PIP
+cliente quer trocar o endereço de entrega, se é a mesma loja que atende o endereço diferente podemos avisar a loja
+
+se muda de loja, cliente tem que retornar na loja. Não conseguimos mudar pelo sistema.
+
+
+
+---
+
+Caso:
+
+Pedido 325439101
+
+Dinheiro/troca
+
+
+---
+
+Pagamento com convênio não é possível fazer troca?
+
+
+
+
+---
+
+
+Caso o endereço não esteja no banco de dados dos correios, não conseguimos corrigir o endereço no omni
+sugestão a cliente fazer a compra pelo alô panvel e colocar o endereço nas observações.
+
+
+
+---
+
+Caso: uma retirada balcão em um endereço, mas cliente quer que seja feita uma tele entrega, mas a tele entrega do pedido da cliente é de outra filial, não é a mesma onde seria retirado o pedido???
+
+
+
+
+---
+
+pedido Market place in, não abre no onhere , pq???
+
+
+Cliente (Maria), entra em contato referente ao pedido [Seller (Amobeleza)].
+Sinalizou: [Pedido finalizado sem entrega].
+Nº Pedido na plataforma OmniAlô: 323484524
+CPF (que foi feito o pedido):	11294628976
+E-mail (atualizado):	mariafer.salvador2015@gmail.com
+Telefone ou WhatsApp:	41996386126
+
+
+
+---
+
+Quando a mesma loja que entrega o pedido quando muda de endereço, alteramos o endereço no onhere e reagendamos para replicar o endereço para o omni, por que no omni pode aparecer o endereço antigo da entrega que estava errado
+ou que o cliente quis mudar.
+
+Obs.: A loja que entrega continuar a mesma do novo endereço.
+
+
+
+---
+
+
+
+Filial 739 sac atende até as 16h
+
+
+
+---
+
+
+
+Na filial 780 Não aparece a opção turbo, mas só tem a opção turbo,
+na tela aparece que tem rápida, mas não possuem motoboy na loja.
+
+---
+
+
+Sac da 701 é até as 19h.
+
+
+
+
+
+---
+
+
+O setor interno está seguindo procedimento para que a loja correspondente a área de entrega do seu endereço consiga fazer a entrega.
+
+Essa informação de disponibilidade vai para outro setor que vai agendar, por isso preciso da informação de qual o melhor horário do dia.
+Preciso que a pessoa entenda que é um range do grande do dia.
+
+
+
+Temos setores independentes cada um com a sua própria função por este motivo não posso definir um prazo de resposta, mas o setor responsável através de canais internos está cobrando a entrega.
+
+Temos setores independentes cada um com a sua própria função, a senhor pode continuar aqui comigo, mas o seu processo continua com o setor responsável sendo resolvido por canais internos.
+
+
+
+O setor responsável através de canais internos está cobrando a entrega.
+
+
+Senhora, foi adicionado ao protocolo que a senhora quer uma resposta independente do meio de contato.
+
+
+Senhora, estou abrindo protocolo para o setor responsável que através de canais internos vai verificar a disponibilidade do produto.
+
+
+
+
+Posso colocar na observação que seja hoje, mas durante o processo algum imprevisto pode acontecer, por isso adiciono no protocolo um segundo momento possível.
+
+
+Senhor, tentei contato com a loja, mas não tive sucesso, estou encaminhando para o setor responsável que através de canais internos vai cobrar a entrega.
+
+
+Gostaria que de uma resposta por ligação telefônica ou mensagem por whatsapp?
+
+
+
+
+Senhora, o setor responsável está fazendo contato com a loja.
+
+
+
+
+
+Preciso validar as informações para poder verificar no sistema.
+
+
+
+
+Um momento, preciso analisar o pedido
+
+
+
+
+A loja e o setor interno responsável pela análise e continuidade do seu protocolo foram notificados para que o seu atendimento prossiga e sua solicitação CONFORME O PEDIDO POSSA SER atendida.
+
+
+
+
+Caso haja algum problema, definimos uma possibilidade um pouco maior para a entrega.
+
+
+
+Setor interno primeira verifica o que houve, valida o erro e depois conforme a validação faz a entrega.
+
+
+
+
+
+Analisar pedido
+
+324880473
+
+
+
+
+
+
+---
+
+
+
+Nesse caso não é produto vencido
+
+Produto que vence em 1 mês
+Troca de item
+
+Obs.: Cliente não paga pela tele
+
+
+
+
+
+
+
+
+
+
+
+
+---
+
+
+No Canal de venda Alô
+
+11/08/2025 - 19:45h AGUARDANDO PAGAMENTO
+PEDIDO REALIZADO
+
+11/08/2025 - 19:45h PEDIDO INICIADO
+PEDIDO REALIZADO
+
+
+Forma de pagamento CARTÃO
+
+Depois que o pagamento é identificado aparece: Forma de pagamento CARTÃO ONLINE
+
+Obs.: Só acontece no alô panvel
+
+
+
+
+---
+
+Cliente (Bruno) informou cobrança indevida no PIX. Localizada a cobrança no SITEF.
+Data da cobrança/Data do pedido:
+Pedido (se gerou no sistema):
+Valor:
+Forma de pagamento do Pedido: PIX
+Chave PIX:
+Telefone/E-mail:
+
+ 
+
+
+
+
+---
+
+
+pedido 324628363
+
+Filiais SEM TELE
+
+ex, mandou uber para enderço errado
+cliente comprou pelo app
+
+
+Ver com a loja se ela pode mandar novamente.
+
+Exceção (A loja aceitar fazer uma tele entrega depois da primeira é uma exceção)
+Quando a loja envia uber, nesse caso de não ter tele entrega
+a nova tele entrega não é cobrada.
+Nesse caso o cliente colocou o endereço errado no sistema
+
+Obs.: A loja manda um novo uber antes de recolher o produto entregue no outro endereço
+O inverso da regra que é buscar o pedido antes de entregar no endereço correto
+
+Obs.: O uber estorna o valor da corrida anterior.
+
+
+
+
+
+FILIAL COM TELE
+
+Foi de programada, se vai novamente vai de rápida
+
+Se a loja não tiver rápida vai de programada de novo.
+
+
+Se o pedido foi de uber (depende)
+Se a loja tiver motoboy pode mandar de motoboy senão manda de uber
+
+
+
+
+
+
+
+
+---
+
+
+Quando cliente quer cancelar pedido enviado pelo correio é somente não receber o pedido
+
+Abrir protocolo da cancelamento.
+
+
+
+
+
+
+
+
+
+
+---
+
+Caso
+
+Pedido 323194177
+
+
+---
+
+
+
+
+
+
+
+
+
+---
+
+Caso
+
+pedido 324001915	MarketPlace IN
+
+
+Pedido vendido e entregue por um parceiro
+
+Anderson não sabe porque aparece o número da loja no OMNI
+
+
+Cliente (Nome), entra em contato referente ao pedido [Seller (Parceiro)].
+Sinalizou: [item em falta / erro de separação / rastreio / atraso na entrega / solicita alteração de endereço / devolução / produto Avariado / outros].
+Nº Pedido na plataforma OmniAlô: XXXXXXXXXX
+CPF (que foi feito o pedido):
+E-mail (atualizado):
+Telefone ou WhatsApp:
+F Registro no U-Bots:
+Tipo de Ticket: [incluir a natureza conforme a situação do contato feito pelo cliente]
+Times de Atendimento: Marketplace In N2
+Status Ticket: Aberto
+
+Finalizado sem entrega
+
+
+
+---
+
+Cliente vai pagar o pedido na entrega
+motoboy saiu para a entrega
+
+qual natureza
+
+troca de item
+estorno parcial
+devolução
+
+
+Cliente (Ana) solicita devolver item do pedido 324129591 pelo motivo Arrependimento.
+Item Cód./Nome:	846610 / MIOFLEX A 12 COMPRIMIDOS
+A embalagem do item está: [fechada\lacrada]
+Telefone/E-mail:	051 991028052 / ananair58@hotmail.com
+
+
+
+
+
+
+
+Caso a cobrança já tivesse sido feita, seria estorno parcial
+
+
+---
+
+
+
+---
+
+caso
+Pedido
+
+323797391
+
+
+PIP
+Número	Carrinho	Lote	Canal	Filial Tele	Filial Cobrança	Situação	Motivo Cancelamento	Data
+
+323797391 Historico do pedido	172905322		PIP	353	336	NOTA PIP GERADA		07/08/2025 19:44
+
+
+
+---
+
+Se o pedido estiver registrado o estorno pix será com interação humana ex. Cupom impresso, conta 12h dia útil (6 dias úteis)
+
+Alinhamento correto: Mesmo que seja por interação humana são 3 dias úteis (inclui dia e noite) exceto feriados, sábados e domingos
+
+
+Se não estiver registrado, o estorno pix é pelo bot, conta 24h dia útil (3 dias úteis)
+
+
+---
+
+A loja recebeu uma notificação e o setor responsável também vai cobrar uma informação.
+
+Senhora, a resposta vem da loja ou setor interno responsável.
+
+Qual seria o melhor horário do dia para fazer a entrega?
+
+É um procedimento para ajudar o setor financeiro para estorno, mas não tem problema caso a senhora não queria informar.
+
+Preciso fazer a validação dos dados acima para poder prosseguir com o protocolo.
+
+Por questões de segurança, fazemos a validação dos dados conforme a lei geral de proteção de dados.
+
+
+Nós não temos controle sobre a entrega ou maiores informações do que o senhor, temos as mesmas informações que o senhor no código de rastreamento.
+
+Um momento, por favor, enquando estou abrindo seu protocolo.
+
+A cliente quer uma resposta por whatsapp para saber se o pedido está a caminho.
+ 
+
+
+Caso o motoboy tente entregar o seu pedido, vou pedir que recuse a entrega.
+
+Senhor, está é um mensagem padrão que informamos, caso o senhor queria continuar com o pedido posso entrar em contato com a loja.
+
+
+
+
+
+
+
+
+
+E agora que faço?
+Posso te ajudar em mais algum outro assunto?
+Vão mandar meus remédios?
+Posso incluir que o senhor receba uma mensagem por whatsapp ou telefone.
+
+
+
+
+---
+
+Marketplace MEVO enquanto estiver com status não registrado é possível alterar endereço de entrega.
+
+
+Pedido Market place vai para o Market place nível 2
+
+
+---
+
+
+Cliente que recusa o item, por exemplo, item de geladeira por ter ficado fora da geladeira muito tempo.
+
+No sistema reagendar é para cliente ausente ou endereço errado.
+
+
+
+Cliente (VITOR) informa que não recebeu seu pedido em conformidade.
+Cliente deseja reagendar seu pedido.
+Pedido nº 323616078 reagendado para entrega no dia 07/08 e horário 20h ás 23h no OnHere.
+Endereço completo e ponto de referência:	Rua Antônio Carlos da Fonseca, 310, Jardim da saúde
+Telefone/E-mail:	11998117647 / vitor.de.lima97@gmail.com
+
+Motivos: cliente ausente, endereço errado, endereço incompleto, cliente não poderá receber no horário da entrega
+
+
+---
+
+RETIRADA BALCÃO
+
+O cliente quer os itens que pediu, mas a loja não tem estoque e o cliente vai aguardar
+
+Cliente (Rafael) ciente de produto em falta.
+Cliente quer esperar os produtos para retirar na loja.
+Pedido: 322800535
+Telefone/E-mail:	49991282647 / contato@rvdente.com.br
+
+Obs.: Cliente quer ser avisado quando os produtos chegarem na loja para poder fazer a retirada.
+
+
+
+
+---
+
+Pedidos PIX cancelados
+
+323911395
+
+323697861
+
+
+Pedidos pix que deram problema no sistema.
+
+Cobrança indevida
+
+Nesse caso no ubots fica cobrança indevida no cartão de crédito
+
+Verificar com o cliente se o banco estornou o valor automaticamente quando foi cancelado no sistema (erro sistêmico)
+
+Texto do manual aterado... para fazer com o pix.
+
+---
+
+
+Pedido Marketplace MEVO
+
+Caso a pessoa queira retirar na loja, ela pode, mas tem que enviar uma mensagem pelo teams a loja para não enviar o pedido pela tele.
+
+---
+
+Cupom de desconto não aplicado ???
+
+Site/app protocolo verifica a promoção/desconto na data afirmada pelo cliente que não conseguiu o desconto/promoção
+
+
+Na loja, a loja que resolve se naquela data havia desconto/promoção por que não temos controle sobre os valores de desconto/promoção da loja
+
+
+
+
+---
+
+
+Como funciona produto para troca com entrega via sedex?
+
+Se for o mesmo valor faz a troca, (envia para bko)
+
+se for tiver diferença de valor faz estorno parcial
+
+
+
+Troca de item via sedex vai para o bko (correios)
+
+
+
+
+
+---
+
+
+05/08/2025 - 12:04h PEDIDO INICIADO
+PEDIDO REALIZADO
+05/08/2025 - 12:04h AGUARDANDO PAGAMENTO
+PEDIDO REALIZADO
+05/08/2025 - 12:16h CANCELADO
+PEDIDO CANCELADO
+
+
+BKO pode clonar
+
+
+---
+
+
+
+
+Caso:
+
+Loja com SAC não respondia se tinha pelo menos um item do pedido
+cliente queria pelo menos parte do pedido
+
+Enviei texto de estorno parcial para ser tratado diretamente pelo loja que possui SAC
+
+Regra: Nós abrimos o protocolo com os dados completos
+
+exceção loja com sac
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+---
+
+
+Antibiótico até 10 dias para retirar com a receita.
+
+Controlados até 30 dias para retirar.
+
+
+
+
+
+
+
+
+
+---
+
+caso
+
+Pedido 323133009
+
+
+---
+
+
+caso
+
+pedido 323110985
+
+---
+
+
+Caso
+cpf 40039293068
+Pedido:	322748142
+
+erro de digitação, se o valor da diferença do produto for muito alta o cliente paga a diferença.
+
+
+
+
+---
+
+
+Caso
+cpf 03705344099
+
+pedido 322659525
+
+Protocolo 2938783 - Desconto de Laboratório
+
+Sempre é feita uma simulação de acerto gerando um pedido com o desconto de PBM ????
+
+PEDIDO 322677304 de acerto, coloca no protocolo
+
+
+---
+Impresso, em separação, emitindo cupom quando não tem o medicamento fica parado nestes 3 estados, mas às vezes a loja registra mesmo sem ter o medicamento.
+
+
+
+
+---
+
+
+Cliente queria produto de outra loja, mas na loja que comprou não tinha o item, logo foi instruído a fazer uma vale troca para utilizar na outra loja.
+
+
+Tabulação vale troca não tem, utilizar Informação Telefone / Endereço / Horário Filial
+
+
+
+
+---
+
+Cancelamento, quando o status for Em análise manual, gerado com falha não gerou pedido não tem o que cancelar no omni, nem no onhere, não precisa informar a loja no teams
+
+Somente quando o cancelamento gerou pedido para a loja.
+
+
+
+
+
+
+---
+
+
+Lojas com sac conseguem fazer alteração do pedido
+por exemplo cliente só pode retirar duas caixas, mas fez compra pelo app com 3 caixas.
+
+
+Quando tem um remédio controlado nós temos que cancelar
+
+
+
+
+
+
+
+
+
+
+---
+
+
+
+
+Alguns pedido ifood não geram número de pedido para nós,
+
+Precisamos dos 4 dígitos para abrir cancelamento para o marketplace
+
+
+
+
+
+---
+
+Caso:
+
+Cliente simulou a compra do produto e na simulação, o que fez com o que o desconto fosse marcado como utilizado, mas como a compra não foi finalizada
+Após 24h as tentativas o cupom de desconto volta a vigorar.
+
+
+No sistema não apareceu nenhum pedido, nem no legado.
+Na consulta pelo CPF em sistema dos assistentes apareceu as tentativas.
+
+
+Eu não fiz o pedido só uma simulação e consta no laboratório lilly como compra de 2 caixas de monjauro 5.0 mg
+Assim bloqueando meu desconto do laboratório
+
+
+Após 24h o desconto retorna porque a compra não foi finalizada somente simulada.
+
+
+O desconto volta a vigorar para comprar em qualquer farmácia.
+
+
+
+---
+
+Quando não conseguir carregar o pedido para alterar dados do cliente,
+clicar no nome no topo da tela para abrir os dados, forma alternativa caso não consiga pelo carregamento do pedido.
+
+
+
+
+
+---
+
+Primeiro reagendamento nós fazemos
+
+reagendamos no onhere e mandamos teams para loja
+
+no segundo mandamos para o nível 2
+
+
+
+
+
+
+
+---
+
+Cobrança Indevida no Cartão de Crédito
+é sobre um pedido de loja, com cobrança na loja esta aberto ao BKO só que o BKO não trata esses casos, somente o que for de cobrança online PIX ou cartão.
+ 
+a orientação cliente ver com a loja e se a loja não esta resolvendo N2
+ 
+
+Pagamentos feito na loja vai para nível 2
+
+
+esse caso eu já vou estar cobrando da loja mas se cai na fila do BKO eles vão reclamar que esta aberto errado
+
+---
+
+
+Caso:
+Cliente estava esperando produto aguardando remessa do cd
+Mas foi cancelado pela loja
+
+Cliente quer receber o produto, logo pedido foi clonado,
+
+Cliente vai aguardar o produto chegar no estoque,
+Aberto para nível 2 caso a loja não responda.
+
+Natureza coloquei refazer pedido não tinha outra natureza mais próxima do assunto.
+
+Tabulação Pedido refeito
+
+---
+
+
+
+Produto enviado errado por sedex segue o mesmo erro de separação.
+
+
+BKO???
+
+
+
+
+---
+
+
+Pedido de loja não cancelamos pedidos que a loja cancele e faça o estorno pela loja??????
+
+
+
+
+---
+
+Cancelamento POS já estava registrado - cancelei no omni mas não cancelou no onhere, então cancelei no onhere também
+
+
+
+
+
+
+---
+a
+
+
+Senhor, como é um valor alto, o banco não está liberando o pagamento. O senhor pode fazer uma compra pelo alô panvel no 32189000 com pagamento na entrega, ou esperar 24h para fazer nova tentativa de pagamento pelo app.
+
+Tipo Cartão Não Autorizado
+na tabulação não tinha correspondente, marquei usabilidade
+
+
+- Cliente acata a informação e encerra o atendimento:
+Não localizada Cobrança no sistema:
+✓ Não localizada a cobrança no Sitef, informar ao cliente que não houve a cobrança.
+✓ Caso cliente informar que quer refazer o pedido, orientar ao mesmo para efetuar nova tentativa com outro cartão de sua titularidade ou caso não tenha outro, contatar a
+administradora do cartão para informações mais detalhadas.
+✓ Se mesmo com a informação repassada o cliente informar que foi cobrado o valor, siga para a próxima etapa: B3.3 (encaminhando os dados para o BKO).
+
+Cliente (Nome) informa que pedido foi cancelado.
+Verificado que pedido cancelado motivo de cartão não autorizado.
+Cliente ciente que não houve cobrança em seu cartão de crédito.
+F Registro no U-Bots:
+Tipo de Ticket: Cartão Não Autorizado
+Times de Atendimento: Suporte
+Status Ticket: Fechado
+
+
+pág 126
+
+---
+
+
+
+status gerado com falha nas 3 tentativas
+
+
+Senhora, vou pedir que tente usar outra plataforma para a compra, por exemplo, o site, ou faça uma compra com pagamento na entrega.
+
+Pedido 322417900
+
+
+Nesse caso o pedido gerado com falha gerou cobrança.
+Analisar próximos pedidos para ver se em análise manual........... Para a panvel não entrou o valor. valor está com o banco?
+
+
+
+
+---
+
+
+Estou abrindo protocolo para o setor responsável, gostaria que o contato fosse por telefone ou whatsapp?
+
+
+
+
+---
+
+
+
+Além de cancelar no onhere, a loja precisa cancelar o cupom fiscal para que seja possível fazer a clonagem do pedido para outra loja.
+
+
+
+
+Clonagem de entrega programada vira entrega rápida.
+Mudar endereço no onhere, Reagendar endereço no onhere caso a loja não visualize o teams com as informações do novo endereço.
+
+
+
+Obs.: Convênio não precisa cancelar e fazer clonagem , se tiver saldo só faz nova compra e valor anterior é estornado.
+
+
+
+
+---
+
+Qual é o prazo de estorno do convênio?
+
+
+24h para estorno de convênio cobrado
+
+a partir de cupom impresso está registrado e teve cobrança.
+
+
+
+---
+
+
+
+
+
+---
+
+
+
+
+Os dados podem demorar um pouco para serem replicados no sistema, uns 30 minutos no máximo.
+
+email telefone
+
+
+---
+
+
+Quando um pedido é reagendado o a teams e enviado para loja que foi feita a compra ou para aquela que vai entregar o pedido?
+
+
+
+
+
+No pip a loja que entrega é a mais próxima ou a que possui os produtos?
+
+
+
+
+
+Exemplo entrega da 382 e parece que na 782 tem os produtos.
+A entrega que aparece no omni é pela loja que entrega dentro da tela onde aparece a entrega rápida. etc.....
+
+
+
+
+---
+
+impresso = em separação em algumas lojas
+
+Status cunpom impresso sugere que a loja possui o estoque, mas há lojas que não passam para este status mesmo sem ter os medicamentos.
+
+Loja não foi possível ser contatado eu pelo teams ou assistentes celular da loja
+
+Abrir com atraso na entrega, mesmo não tendo podido validar o estoque
+
+
+
+
+Encaminhar para nível 2 validar com a loja, a consulta do estoque e haver uma resposta por whatsapp ou ligação.
+
+
+
+
+
+
+---
+
+Não localizamos o comprovante do pagamento do item cancelado
+ 
+CARTAO DE DEBITO
+
+CIELO VISA
+
+
+Neste caso passei para o número do contato certo da cliente para a loja, não consigo acesso a um extrato como é possível com um comprovante pix
+
+---
+
+Importante!
+Alteração de endereço: Precisamos que cliente informe o CEP no atendimento
+Pedido Ifood: É de extrema importância solicitar o número do pedido com 4 dígitos e o nº da filial
+ 
+
+ 
+
+
+
+
+---
+
+D16.7 - PIP com Status de entrega “Cliente ausente, endereço errado” ou cliente quer reagendar:
+
+>>>>>>>>>Quando cliente solicitar reagendamento do pedido PIP para receber em casa ou quando tivermos retorno nos sistemas Onhere ou Ubots de cliente ausente ou endereço errado; você deverá
+reagendar na ferramenta Onhere.
+
+LEMBRE-SE ANTES DE REAGENDAR A ENTREGA DO PEDIDO:
+Cliente ausente e Endereço Errado, pedido já está na loja.
+Cliente solicita reagendamento, pedido pode estar em rota de entrega, verifique o andamento no sistema On-Here: https://onhere.com.br/panvelsecure/ antes de reagendar a entrega. Se
+estiver na entrega, e cliente for aguardar registre conforme modelo - clique aqui.
+Solicitar sempre que o cliente confirme o endereço de entrega.
+Atenção: Não devemos cancelar o pedido PIP.
+
+Cliente (Nome), informa que fez pedido em loja para receber em sua casa.
+Pedido XXXXXXXXXX reagendado devido a motivo: [cliente ausente / endereço errado / cliente solicitou reagendar]
+Ciente de reagendamento para entregar: [registrar dia e horário agendados com cliente].
+
+Tipo de Ticket: Pedido PIP (Recebe em Casa)
+Time de Atendimento: Suporte
+Status: Fechado
+
+
+
+
+Em separação pode cancelar - neste caso a loja tem ou não tem coletor?
+
+Emitindo cupom
+Aguardando remessa do cd
+Impresso
+
+qualquer um dos 3 pode cancelar.
+
+
+---
+
+Quando a receita não é aceita por algum problema, ela não precisa ser dispensada no sistema, porque nem contabilizada foi no sistema.
+
+
+---
+
+Gerado com falha é pedido não registrado e cobrança indevida.
+
+
+
+---
+
+
+Quando não aparece retirada balcão a pessoa comprou diretamente na loja
+
+ex, pedido 299632714
+
+
+---
+
+Quando for ifood não aparece marketplace
+
+ex, pedido, 320630669
+
+
+---
+
+Casos em que o produto seja comprado na loja, a orientação é trocar na loja, exceção o cliente não aceita trocar em loja.
+
+
+
+
+---
+
+Pedido em análise manual não baixou e pode ser cancelado no omni.
+
+
+Pedido feito diretamente em loja, pip retirada balcão, pip tele entrega não podemos trocar o pedido de loja.
+
+
+
+Loja com aguardando remessa cd é feita a baixa no sistema para que caso haja estoque o pedido continue a tramitação, caso não seja possível tem que clonar o pedido.
+
+
+Se a cliente enviar a receita para loja por foto e pagou previamente, mesmo que a receita vença a cliente tem direito a receber o produto
+
+
+---
+
+A cliente acertou o número antigo do telefone, mas não informou o e-mail antigo, que seria luizafadf@gmail.com. Foi dado uma dica que o e-mail antigo é do gmail, caso a cliente a acerte é feita a atualização do cadastro, conforme nova orientação da assistência e supervisão.
+
+
+---
+
+
+Ao clicar no botão forma de entrega abre uma janela:
+
+Forma de entrega - Entregar em casa
+
+Onde é possível ver qual filial será responsável pela entrega do pedido, caso o endereço seja alterado
+
+---
+
+
+Correios
+
+tem texto próprio.
+
+ex.: Atraso correios vai para o BKO
+
+
+Peço também que a senhora faça uma manifestação no site dos correios, já que o produto está em posse dos correios, e a responsabilidade de entrega seja dos correios.
+
+
+
+
+pág 296
+
+---
+
+A loja precisa fazer a verificação, por exemplo, a questão do estoque
+
+
+Senhora, estou esperando uma resposta da loja com relação ao estoque do produto, vou pedir que a senhora espere o contato da loja pelo seu telefone.
+
+Este caso é um exemplo do tempo para a pessoa querer retirar e a loja poder validar se fez ou não errado a separação
+---
+
+
+Senhor, pedi alinhamento ao meu supervisor, o pedido de autorização de retirada por terceiro é possível, mas só durante o momento da compra.
+
+
+
+Site, app, retirada balcão no momento da compra pode autorizar
+
+
+
+---
+
+
+Pedidos clonados são agendados pela loja, informar a loja quando o cliente quer a entrega
+
+Caso o pedido não tenha a tele paga a loja cobra o valor na entrega.
+
+
+
+
+
+---
+
+Alterar endereço de entrega (Endereço errado)
+pág 29
+
+
+
+
+Troca de endereço para outro com troca de loja de entrega
+
+página 37
+
+
+
+
+Pedido envio Tele Entrega - Pedido não saiu para entrega:
+pág, 275
+
+
+Obs.: No ubots só tem alterar endereço e não endereço errado
+
+
+
+
+
+
+---
+
+
+Alguns pedidos marketplace out o pedido não aparece no sistema omni
+
+pedimos o número do pedido do cliente e abrimos com este número
+
+
+
+---
+
+
+
+
+
+Avaria em produto de outra marca
+
+Cliente (Nome), informa que recebeu pedido com produto [avariado ou vencido]
+Pedido:
+Código e Nome do Produto:
+Detalhe do item recebido: [se avariado o que aconteceu / vencido, qual a data de vencimento]
+Horário para entrega:
+Observação: [cliente informa que o produto recebido está fechado/lacrado]
+Telefone / e-mail:
+
+Tipo de Ticket: Produto Avariado
+Time de Atendimento: Nível 2
+Status: Aberto
+
+
+Avaria em produto panvel
+
+Cliente (Nome), formaliza reclamação do produto Panvel abaixo.
+**** colar reclamação ajustada e formatada ****
+Produto:
+Lote:
+Data de Fabricação/Validade:
+Telefone/E-mail cliente:
+Ticket de atendimento:
+
+Tipo de Ticket: Reclamação Produto Panvel
+Time de Atendimento: BKO
+Status: Aberto
+
+
+
+
+
+
+
+
+(Produto alternativo - Devolução do valor)
+
+Cliente (Nome) ciente de produto em falta.
+Aceitou envio do item/produto alternativo.
+Pedido: XXXXXXX
+Código/Nome do item alternativo:
+Enviar pedido entre (horário) e (horário) horas.
+
+Tipo de Ticket: Produto em Falta
+Código do Item em Falta: [incluir o código do item em falta]
+Nome do Item em Falta: [incluir nome do item em falta, se houver mais de um incluir nome ao lado e também quantidade] - retirar do sistema OmniAlô
+Time de Atendimento: Nível 2
+Status: Aberto
+
+
+(Produto em falta - Devolução do valor)
+
+Cliente (Nome) pede a devolução do valor do item em falta.
+Pedido: XXXXXXX
+Código/Nome do Item em falta:
+Valor: R$
+Enviar pedido entre (horário) e (horário) horas.
+
+Tipo de Ticket: Produto em Falta
+Código do Item em Falta: [incluir o código do item em falta]
+Nome do Item em Falta: [incluir nome do item em falta, se houver mais de um incluir nome ao lado e também quantidade] - retirar do sistema OmniAlô
+Time de Atendimento: Nível 2
+Status: Aberto
+
+
+(Produto em falta - Cliente quer a entrega do produto) - Verificar com a loja a possibilidade apoio pelo teams e se alguma loja próxima possui o produto
+
+Cliente (Nome) pede a devolução do valor do item em falta.
+Pedido: XXXXXXX
+Código/Nome do Item em falta:
+Valor: R$
+Enviar pedido entre (horário) e (horário) horas.
+
+Obs.: A loja pede apoio a outra loja.
+
+
+Tipo de Ticket: Produto em Falta
+Código do Item em Falta: [incluir o código do item em falta]
+Nome do Item em Falta: [incluir nome do item em falta, se houver mais de um incluir nome ao lado e também quantidade] - retirar do sistema OmniAlô
+Time de Atendimento: Nível 2
+Status: Aberto
+
+
+
+
+
+
+(Reagendamento)
+
+Cliente (NOME) solicita informações sobre seu pedido. Informa que não poderá receber o pedido na data/horário agendados e
+solicita o Reagendamento do Pedido.
+Pedido nº XXXXXX reagendado para entrega no dia XX e horário XX no OnHere.
+Endereço completo e ponto de referência:
+F Registro no U-Bots:
+Tipo de Ticket: Reagendar Entrega
+Time de Atendimento: Suporte
+Status Ticket: Fechado
+
+
+
+Entrega programada, pode virar entrega rápida se no Omni liberar e se a loja aceitar, caso não vai para programada do outro dia.
+
+
+Gerado com falha, verificar se cliente efetuou o pagamento para estorno.
+Como ocorreu um problema na compra, indicamos que o cliente faça a compra de outra forma, por exemplo, no alô panvel.
+
+
+Cliente estava, motoboy foi é atraso, reagendamento, ????
+
+
+
+
+
+
+
+(Cancelamento PIX)
+
+Cliente (Nome), deseja cancelar pedido devido [motivo do cancelamento].
+Chave PIX:
+Data do Pagamento:
+Valor:
+Número do Pedido: XXXXXXXX
+Forma de pagamento do Pedido: PIX
+Status: [Entregue/Não Entregue]
+Telefone/E-mail:
+
+Tipo de Ticket: Cancelamento PIX
+Motivos de Cancelamentos: [incluir o motivo mais adequado informado pelo cliente]
+Times de Atendimento: BKO PIX
+Status Ticket: Aberto
+
+
+
+
+Pedido Registrado (Pagamento Cartão de Crédito):
+
+ Verificar se o andamento do pedido.
+ Se está como Expedido ou Na entrega, oriente o cliente a não receber o pedido para que retorne para a filial e possa ser realizado o cancelamento.
+ Se foi já como entregue; sinalize o cliente que o pedido deverá ser coletado para que possamos dar andamento ao cancelamento.
+
+Cliente (Nome), deseja cancelar pedido devido [motivo do cancelamento].
+Forma de pagamento do Pedido: Pagamento Online
+Pedido: XXXXXXXX
+Valor: R$XXXX
+Número do Cartão (6 primeiros / 4 últimos dígitos):
+Autorização:
+Telefone/E-mail:
+Status: [Entregue/Não Entregue]
+
+Tipo de Ticket: Cancelamento
+Motivos de Cancelamentos: [incluir o motivo mais adequado informado pelo cliente]
+Times de Atendimento: Nível 2
+Status Ticket: Aberto
+
+
+ Pedido Não Registrado (Pagamento Cartão de Crédito):
+
+ Se pedido não foi registrado pela loja (status Impresso); já efetue o cancelamento do pedido no sistema e, também cancelar no On-Here (e incluir o registro)
+
+Cliente (Nome), deseja cancelar pedido devido [motivo do cancelamento].
+Forma de pagamento do Pedido: Pagamento Online
+Pedido: XXXXXXXX
+Valor: R$XXXX
+Número do Cartão (6 primeiros / 4 últimos dígitos):
+Autorização:
+Telefone/E-mail:
+Status: [não registrado pela filial]
+
+Tipo de Ticket: Cancelamento
+Motivos de Cancelamentos: [incluir o motivo mais adequado informado pelo cliente]
+Times de Atendimento: BKO
+Status Ticket: Aberto
+
+
+
+- Pedido Registrado (Pagamento Débito On-Line Banrisul (Site/App):
+
+ Verificar se o andamento do pedido.
+ Se está como Expedido ou Na entrega, oriente o cliente a não receber o pedido para que retorne para a filial e possa ser realizado o cancelamento.
+ Se foi já como entregue; sinalize o cliente que o pedido deverá ser coletado para que possamos dar andamento ao cancelamento.
+* Texto padrão
+Cliente (Nome), deseja cancelar pedido devido [motivo do cancelamento].
+Número do Pedido: XXXXXXXX
+Forma de pagamento do Pedido: Pagamento Débito Online Banrisul
+Telefone/E-mail:
+Status: [Entregue/Não Entregue]
+
+Tipo de Ticket: Cancelamento
+Motivos de Cancelamentos: [incluir o motivo mais adequado informado pelo cliente]
+Times de Atendimento: Nível 2
+Status Ticket: Aberto
+
+Obs.: Até 15 dias úteis para o estorno.
+
+
+
+ Pedido Não Registrado (Pagamento Débito On-Line Banrisul (Site/App):
+
+ Se pedido não foi registrado pela loja (status Impresso); já efetue o cancelamento do pedido no sistema e, também cancelar no On-Here (e incluir o registro)
+
+Cliente (Nome), deseja cancelar pedido devido [motivo do cancelamento].
+Número do Pedido: XXXXXXXX
+Forma de pagamento do Pedido: Pagamento Débito Online Banrisul
+Telefone/E-mail:
+Status: [não registrado pela filial]
+
+Tipo de Ticket: Cancelamento
+Motivos de Cancelamentos: [incluir o motivo mais adequado informado pelo cliente]
+Times de Atendimento: BKO
+Status Ticket: Aberto
+
+
+Obs.: Até 15 dias úteis para o estorno.
+
+
+
+
+
+
+Pedido Não Registrado (Pagamento Dinheiro, POS Crédito e Débito):
+
+Se pedido não foi registrado pela loja (status Impresso); já efetue o cancelamento do pedido no sistema e, também cancelar no On-Here (e incluir o registro)
+* Texto padrão
+Cliente (Nome), deseja cancelar pedido devido [motivo do cancelamento].
+Número do Pedido: XXXXXXXX
+Forma de pagamento do Pedido:
+Telefone/E-mail:
+Status: [não registrado pela filial]
+
+Tipo de Ticket: Cancelamento
+Motivos de Cancelamentos: [incluir o motivo mais adequado informado pelo cliente]
+Times de Atendimento: Suporte
+Status Ticket: Fechado
+
+
+
+
+Pedido Registrado (Pagamento Dinheiro, POS Crédito e Débito):
+
+ Verificar se o andamento do pedido.
+ Se está como Expedido ou Na entrega, oriente o cliente a não receber o pedido para que retorne para a filial. Se estiver nestes status, já efetue o cancelamento do pedido em sistema e avise
+a filial pelo teams (Status do Ticket: Fechado).
+ Se foi já como Entregue; sinalize o cliente que o pedido deverá ser coletado para que possamos dar andamento ao cancelamento e devolução de valor (se necessário). Neste caso, repassar
+para Nível 2 contatar a filial e solicitar a coleta do pedido (Status do Ticket: Aberto).
+Observação: Se pedido entregue e pagamento com cartão, incluir uma observação de qual foi a máquina.
+
+
+Cliente (Nome), deseja cancelar pedido devido [motivo do cancelamento].
+Número do Pedido: XXXXXXXX
+Forma de pagamento do Pedido:
+Telefone/E-mail:
+Status: [Entregue/Não Entregue]
+
+Tipo de Ticket: Cancelamento
+Motivos de Cancelamentos: [incluir o motivo mais adequado informado pelo cliente]
+Times de Atendimento: Nível 2
+Status Ticket: Aberto/Fechado
+
+
+Obs.: Nível 2 ou sac da loja / status aberto é para casos de convênio para o valor do convênio ser estornado pela loja
+
+
+
+Quando status ainda não foi registrado exemplo, emitindo cupom, não houve cobrança no saldo do convênio, logo não precisa estornar valor algum
+
+
+
+
+
+
+
+
+(Pagamento Convênio - Pedido Registrado):
+
+ Verificar se o andamento do pedido.
+ Se está como Expedido ou Na entrega, oriente o cliente a não receber o pedido para que retorne para a filial e possa ser realizado o cancelamento.
+ Se foi já como Entregue; sinalize o cliente que o pedido deverá ser coletado para que possamos dar andamento ao cancelamento.
+
+Cliente (Nome), deseja cancelar pedido devido [motivo do cancelamento].
+Número do Pedido: XXXXXXXX
+Forma de pagamento do Pedido: Convênio
+Telefone/E-mail:
+Status: [Entregue/Não Entregue]
+
+Tipo de Ticket: Cancelamento
+Motivos de Cancelamentos: [incluir o motivo mais adequado informado pelo cliente]
+Times de Atendimento: Nível 2
+Status Ticket: Aberto
+
+
+Obs.: Caso o pedido já tenha sido entregue, deve ser coletado para que possa dar andamento ao cancelamento.
+      Caso o pedido esteja Expedido ou Na entrega, oriente o cliente a não receber o pedido para que retorne para a filial e possa ser realizado o cancelamento.
+
+
+
+
+(Pagamento Convênio - Pedido Não Registrado)
+
+
+ Se pedido não foi registrado pela loja (status Impresso); já efetue o cancelamento do pedido no sistema e, também cancelar no On-Here (e incluir o registro)
+
+
+Cliente (Nome), deseja cancelar pedido devido [motivo do cancelamento].
+Número do Pedido: XXXXXXXX
+Forma de pagamento do Pedido: Convênio
+Telefone/E-mail:
+Status: [não registrado pela filial]
+
+Tipo de Ticket: Cancelamento
+Motivos de Cancelamentos: [incluir o motivo mais adequado informado pelo cliente]
+Times de Atendimento: suporte
+Status Ticket: Fechado
+
+
+
+
+
+
+
+
+
+
+Estorno parcial - Segue as regras de cada tipo de pagamento
+
+
+Cliente (Zelinda), informa que deseja o estorno parcial devido [Receita não foi aceita para retirar o produto]
+Forma de pagamento do Pedido: Pagamento Online
+Pedido: 305367887
+Medicamento: HEMITARTARATO ZOLPIDEM 10MG 30 CP REVESTIDOS NOVARTIS GENÉRICO B1 [não entregue]
+Valor: R$34.23
+Número do Cartão (6 primeiros / 4 últimos dígitos):
+Telefone/E-mail:    48984190129 / zelribeiro04@gmail.com
+
+
+
+Obs.: No estorno parcial a loja somente precisa fazer a nota de desistência.
+
+Mas se a compra for diretamente na loja, ..... mesmo que não tenha um SAC na loja?
+
+
+
+
+
+>>>>>Cupom fiscal que a loja cancela para clonar o pedido para outra loja é a mesma coisa que a nota de desistência????????
+
+---
+
+(Erro de digitação)
+
+Cliente (Nome), informa que recebeu pedido com item/produto errado.
+Pedido:
+Item incorreto:
+Item correto:
+Telefone / e-mail:
+Observação: [cliente informa que o produto recebido está fechado/lacrado]
+
+Tipo de Ticket: Erro de Digitação
+Time de Atendimento: Nível 2
+Status: Aberto
+
+
+
+Ex.: Produto divergente do produto pedido no alô panvel, caso a cliente não tenha aberto o produto se procede a troca,
+mas estando aberto é feita escuta para saber se a cliente pediu o produto que afirma que pediu, sendo verdade, o produto
+é trocado, mesmo estando aberto.
+
+
+
+
+
+
+
+
+
+Alterar endereço de entrega (endereço errado)
+
+Pedido envio Tele Entrega - Pedido não saiu para entrega:
+
+Cliente (Nome), deseja alterar endereço do pedido XXXXXXXX.
+Envio tele entrega, pedido ainda em loja. Endereço para o qual cliente quer a entrega:
+CEP:
+Rua:
+Número:
+Complemento:
+Bairro:
+Cidade:
+Estado:
+Telefone/e-mail:
+
+Tipo de Ticket: Endereço Errado
+Times de Atendimento: Nível 2
+Status Ticket: Aberto
+
+
+
+Alterar endereço de entrega (endereço errado)
+
+Pedido envio Tele Entrega - Pedido já saiu para entrega:
+
+Cliente (Nome), deseja alterar endereço do pedido XXXXXXXX.
+Envio tele entrega, pedido já em rota de entrega. Endereço para o qual cliente quer a entrega:
+CEP:
+Rua:
+Número:
+Complemento:
+Bairro:
+Cidade:
+Estado:
+Telefone/e-mail:
+
+Tipo de Ticket: Endereço Errado
+Times de Atendimento: Nível 2
+Status Ticket: Aberto
+
+Obs.: Nos dois casos acima verifica-se se o assistente pode alterar o endereço no onhere, caso contrário passar para o nível 2.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Como a senhora quer cancelar o pedido, peço que se caso o motoboy chegue na sua residência que não aceite a entrega.
+
+
+
+
+
+
+Um momento, por favor, preciso gerar um protocolo de atendimento.
+
+
+
+
+
+(Cliente Ausente ou Endereço Errado - Pedido saiu da loja):
+
+
+Cliente (NOME) informa que não recebeu seu pedido. No sistema consta: ENDEREÇO ERRADO ou CLIENTE AUSENTE.
+Cliente deseja reagendar seu pedido.
+Pedido nº XXXXXX reagendado para entrega no dia XX e horário XX no OnHere.
+Endereço completo e ponto de referência:
+Telefone/E-mail:
+
+Tipo de Ticket: Reagendar Entrega
+Time de Atendimento: Suporte
+Status Ticket: Fechado
+
+
+Obs.: Se consta retorno para filial no status, solicite ao cliente que confirme o endereço para a entrega e reagende a entrega do pedido com o cliente, pedido só pode ser reagendado quando o pedido retorna a loja.
+
+Depois do produto voltar o pedido pode ser reagendado.
+
+
+(Cliente quer reagendar entrega - Não vai estar disponível - Pedido não saiu da loja):
+
+Cliente (NOME) solicita informações sobre seu pedido. Informa que não poderá receber o pedido na data/horário agendados e
+solicita o Reagendamento do Pedido.
+Pedido nº XXXXXX reagendado para entrega no dia XX e horário XX no OnHere.
+Endereço completo e ponto de referência:
+
+Tipo de Ticket: Reagendar Entrega
+Time de Atendimento: Suporte
+Status Ticket: Fechado
+
+Antes do pedido sair o pedido pode ser reagendado
+
+---
+
+
+
+Cliente (Nome), solicita a devolução da taxa devido a atraso na entrega do pedido: XXXXXXXX
+Horário para devolução: entre 00h00m e 00h00m
+Telefone/E-mail:
+
+Tipo de Ticket: Frete / Taxa de Entrega
+Times de Atendimento: Nível 2
+Status Ticket: Aberto
+
+
+Obs.: Horário de devolução, caso o motoboy faça o estorno para o cliente
+      Compra feita na loja ou pagamento na entrega, dinheiro ou cartão - A loja que devolve - mesmo dia a loja tem que fazer estorno pela máquina, nos demais pode por dinheiro.
+      Compras online site, app vai para nível 2
+
+
+
+
+
+Dinheiro
+
+Cliente (Nome), solicita a devolução da taxa devido a atraso na entrega do pedido: XXXXXXXX
+Horário para devolução: entre 00h00m e 00h00m
+Telefone/E-mail:
+F Registro no U-Bots:
+Tipo de Ticket: Frete / Taxa de Entrega
+Times de Atendimento: Nível 2
+Status Ticket: Aberto
+
+
+Estorno parcial para valores pix, cartão
+
+
+
+---
+
+Manual pág 261
+
+Troca de item
+
+ex. Cliente quer um produto que está aguardando remessa de cd, outro produto é ofertado para a troca, no ubots em motivos não tem a opção para esse caso
+
+
+
+
+
+Cliente (NOME) reclama da entrega em atraso, verificado pedido está atrasado.
+Pedido: XXXXXXX
+Data e horário para entrega:
+Endereço completo e ponto de referência:
+Telefone/E-mail:
+F Registro no U-Bots:
+Tipo de Ticket: Atraso na Entrega
+Time de Atendimento: Nível 2
+Status Ticket: Aberto
+
+---
+
+
+
+Pedido atrasado, reagendamento???
+
+Tem pedido atrasado	(procurar)
+
+e reagendamento de pedido atrasado	(procurar)
+
+
+
+
+
+
+---
+
+Erro de separação, é tratado aqui dentro da panvel, demais casos vão para o ifood
+A loja é notificada para fazer a troca do erro de sepação
+
+Demais casos abrimos protocolo para setor marketplace enviar email para cliente com passo a passo de como abrir protocolo no parceiro
+
+
+
+
+
+
+
+Senhora, posso abrir protocolo para que o nosso setor enviei um e-mail do passo a passo de como abrir protocolo na plataforma do ifood
+
+
+
+---
+
+
+
+alteração de email vc alteração de cadastro ???
+
+---
+
+Emitindo cupom
+
+Cupom impresso
+
+Emitindo cupom
+
+Nesse erro sistêmico o pedido está registrado, mas voltou a exibir o status anterior
+
+---
+
+
+<label for="mat-radio-7-input"> 51 993319993
+</label>
+
+
+
+
+
+
+<input type="radio" class="mdc-radio\_\_native-control" id="mat-radio-6-input" name="mat-radio-group-3" value="10972409" tabindex="-1">
+
+
+
+<label for="mat-radio-5-input"> 49 991748348
+</label>
+
+<label for="mat-radio-6-input"> 46 984218503
+</label>
+
+
+
+06130958986
